@@ -1,0 +1,53 @@
+---
+version: '3.8'
+# note 60
+services:
+    app:
+        image: 'alpine:3.20'
+        user: '1000:1000'
+        ports:
+            - '8080:80'
+            - '127.0.0.1:5353:53/udp'
+        volumes:
+            - '/srv/data:/data:ro'
+            - '/var/log/app:/logs'
+            -   type: 'bind'
+                source: './conf'
+                target: '/conf'
+                read_only: true
+            -   type: 'volume'
+                source: 'cache'
+                target: '/cache'
+            -   type: 'tmpfs'
+                target: '/run'
+        networks:  # trailing note
+            front:  # trailing note
+            back:  # trailing note
+        cap_add:
+            - 'SYS_PTRACE'
+        cap_drop:
+            - 'ALL'
+        healthcheck:
+            test:
+                - 'CMD'  # trailing note
+                - 'true'  # trailing note
+            interval: '30s'
+    worker:
+        image: 'alpine:3.20'
+        networks:  # trailing note
+            back:
+                # note 31
+                aliases:
+                    - 'worker'
+        volumes:
+            -   type: 'volume'
+                source: 'cache'
+                target: '/cache'
+        read_only: true
+        stop_grace_period: '20s'
+networks:
+    front: {}
+    back:
+        internal: true
+volumes:
+    cache: {}

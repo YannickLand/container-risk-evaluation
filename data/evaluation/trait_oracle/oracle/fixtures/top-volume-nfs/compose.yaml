@@ -1,0 +1,11 @@
+services:
+  app:
+    image: alpine:3.20
+    volumes: ["data:/mnt/fixture"]
+volumes:
+  data:
+    driver: local
+    driver_opts:
+      type: nfs
+      o: addr=192.0.2.10,nolock,soft,rw
+      device: ":/fixture"

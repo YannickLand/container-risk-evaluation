@@ -1,0 +1,14 @@
+{
+ "compared": 451,
+ "equal": 451,
+ "skipped": {
+  "extension fields": 15,
+  "extends": 13,
+  "include": 18,
+  "profiles": 15,
+  "interpolation": 27,
+  "interpolation in file": 1,
+  "invalid": 18
+ },
+ "deviations": []
+}

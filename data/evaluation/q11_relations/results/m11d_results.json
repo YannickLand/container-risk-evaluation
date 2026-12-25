@@ -1,0 +1,600 @@
+{
+ "d1": [
+  {
+   "dockerfiles": [
+    "fixtures/F1/analyzer.dockerfile"
+   ],
+   "img1": {
+    "db": "Unknown",
+    "web": "Unknown"
+   },
+   "order": [
+    "web",
+    "db"
+   ],
+   "probe": "d1-web-db-one",
+   "service_field_in_source_details": [
+    "\"web\""
+   ],
+   "traits": {
+    "db": [],
+    "web": [
+     "dockerfile_analyzed",
+     "dockerfile_unpinned_packages"
+    ]
+   }
+  },
+  {
+   "dockerfiles": [
+    "fixtures/F1/analyzer.dockerfile"
+   ],
+   "img1": {
+    "db": "Unknown",
+    "web": "Unknown"
+   },
+   "order": [
+    "db",
+    "web"
+   ],
+   "probe": "d1-db-web-one",
+   "service_field_in_source_details": [
+    "\"db\""
+   ],
+   "traits": {
+    "db": [
+     "dockerfile_analyzed",
+     "dockerfile_unpinned_packages"
+    ],
+    "web": []
+   }
+  },
+  {
+   "dockerfiles": [
+    "fixtures/F1/analyzer.dockerfile",
+    "m11d/inputs/d1_clean.dockerfile"
+   ],
+   "img1": {
+    "db": "Satisfied",
+    "web": "Unknown"
+   },
+   "order": [
+    "web",
+    "db"
+   ],
+   "probe": "d1-web-db-two",
+   "service_field_in_source_details": [
+    "\"db\"",
+    "\"web\""
+   ],
+   "traits": {
+    "db": [
+     "dockerfile_analyzed",
+     "dockerfile_no_findings"
+    ],
+    "web": [
+     "dockerfile_analyzed",
+     "dockerfile_unpinned_packages"
+    ]
+   }
+  },
+  {
+   "dockerfiles": [
+    "fixtures/F1/analyzer.dockerfile",
+    "m11d/inputs/d1_clean.dockerfile"
+   ],
+   "img1": {
+    "db": "Unknown",
+    "web": "Satisfied"
+   },
+   "order": [
+    "db",
+    "web"
+   ],
+   "probe": "d1-db-web-two",
+   "service_field_in_source_details": [
+    "\"db\"",
+    "\"web\""
+   ],
+   "traits": {
+    "db": [
+     "dockerfile_analyzed",
+     "dockerfile_unpinned_packages"
+    ],
+    "web": [
+     "dockerfile_analyzed",
+     "dockerfile_no_findings"
+    ]
+   }
+  },
+  {
+   "dockerfiles": [
+    "fixtures/F1/analyzer.dockerfile",
+    "m11d/inputs/d1_clean.dockerfile"
+   ],
+   "img1": {
+    "app": "Unknown"
+   },
+   "order": [
+    "app"
+   ],
+   "probe": "d1-one-service-two",
+   "service_field_in_source_details": [
+    "\"app\""
+   ],
+   "traits": {
+    "app": [
+     "dockerfile_analyzed",
+     "dockerfile_unpinned_packages"
+    ]
+   }
+  }
+ ],
+ "d2": [
+  {
+   "analyzed_details": {
+    "error_count": 0,
+    "info_count": 0,
+    "service": "analyzer",
+    "tool": "hadolint",
+    "total_findings": 1,
+    "warning_count": 1
+   },
+   "hadolint_visible": true,
+   "img1": "Satisfied",
+   "probe": "d2-hadolint",
+   "traits": [
+    "dockerfile_analyzed",
+    "dockerfile_unpinned_packages"
+   ]
+  },
+  {
+   "analyzed_details": {
+    "available": false,
+    "service": "analyzer",
+    "tool": "hadolint"
+   },
+   "hadolint_visible": false,
+   "img1": "Satisfied",
+   "probe": "d2-no-hadolint",
+   "traits": [
+    "dockerfile_analyzed"
+   ]
+  },
+  {
+   "analyzed_details": {
+    "available": false,
+    "service": "analyzer",
+    "tool": "hadolint"
+   },
+   "hadolint_visible": false,
+   "img1": "Satisfied",
+   "probe": "d2-native",
+   "traits": [
+    "dockerfile_analyzed"
+   ]
+  },
+  {
+   "analyzed_details": {
+    "error_count": 0,
+    "info_count": 0,
+    "service": "app",
+    "tool": "hadolint",
+    "total_findings": 0,
+    "warning_count": 0
+   },
+   "hadolint_visible": true,
+   "img1": "Satisfied",
+   "probe": "d2-clean-hadolint",
+   "traits": [
+    "dockerfile_analyzed",
+    "dockerfile_no_findings"
+   ]
+  },
+  {
+   "analyzed_details": {
+    "available": false,
+    "service": "app",
+    "tool": "hadolint"
+   },
+   "hadolint_visible": false,
+   "img1": "Unknown",
+   "probe": "d2-clean-no-hadolint",
+   "traits": [
+    "dockerfile_analyzed"
+   ]
+  }
+ ],
+ "d3": [
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-k-dash"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-k-underscore"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-k-iri"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-k-lower"
+  },
+  {
+   "changed": {
+    "NET-1": "Satisfied",
+    "NET-2": "Satisfied",
+    "NET-3": "Satisfied",
+    "NET-4": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-k-category"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-k-category-lower"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-v-lower"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-v-upper"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-v-padded"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-v-invalid"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-v-empty"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-unknown-key"
+  },
+  {
+   "error": "tring>\", line 1, column 1:\n    {\"NET-2\": \"Satisfied\"\n    ^\nexpected ',' or '}', but got '<stream end>'\n  in \"<unicode string>\", line 1, column 22:\n    {\"NET-2\": \"Satisfied\"\n                         ^\n",
+   "exit_status": 1,
+   "probe": "d3-malformed-json"
+  },
+  {
+   "error": "Usage: -c generate-factsheet [OPTIONS] COMPOSE_FILE\nTry '-c generate-factsheet --help' for help.\n\nError: Invalid value for '--overrides': File '{\"NET-2\":\"Satisfied\"}' does not exist.\n",
+   "exit_status": 2,
+   "probe": "d3-inline-cli"
+  },
+  {
+   "changed": {
+    "NET-1": "Satisfied",
+    "NET-2": "Dissatisfied",
+    "NET-3": "Satisfied",
+    "NET-4": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-p-cat-then-id"
+  },
+  {
+   "changed": {
+    "NET-1": "Satisfied",
+    "NET-2": "Dissatisfied",
+    "NET-3": "Satisfied",
+    "NET-4": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-p-id-then-cat"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-p-dash-then-underscore"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-p-underscore-then-dash"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-p-iri-then-dash"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-p-dash-then-iri"
+  },
+  {
+   "changed": {
+    "NET-1": "Satisfied",
+    "NET-2": "Dissatisfied",
+    "NET-3": "Satisfied",
+    "NET-4": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-f-inline-as-json-file"
+  },
+  {
+   "changed": {
+    "NET-1": "Satisfied",
+    "NET-2": "Dissatisfied",
+    "NET-3": "Satisfied",
+    "NET-4": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-f-json-file"
+  },
+  {
+   "changed": {
+    "NET-1": "Satisfied",
+    "NET-2": "Dissatisfied",
+    "NET-3": "Satisfied",
+    "NET-4": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-f-yaml-file"
+  },
+  {
+   "changed": {
+    "NET-1": "Satisfied",
+    "NET-2": "Dissatisfied",
+    "NET-3": "Satisfied",
+    "NET-4": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-f-conf-file"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-f-json-in-conf"
+  },
+  {
+   "error": "ctsheet/cli.py\", line 46, in _load_overrides\n    return {str(k): str(v) for k, v in raw.items()}\n                                       ^^^^^^^^^\nAttributeError: 'str' object has no attribute 'items'\n",
+   "exit_status": 1,
+   "probe": "d3-f-conf-in-json"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-c-inline_comment"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-c-line_comment"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-c-spaces"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-c-quoted"
+  },
+  {
+   "changed": {
+    "NET-1": "Satisfied",
+    "NET-2": "Satisfied",
+    "NET-3": "Satisfied",
+    "NET-4": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-c-crlf"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-c-bom"
+  },
+  {
+   "changed": {
+    "NET-2": "Dissatisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-c-duplicate"
+  },
+  {
+   "changed": {},
+   "exit_status": 0,
+   "probe": "d3-c-colon"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-c-trailing_space"
+  },
+  {
+   "changed": {
+    "NET-2": "Satisfied"
+   },
+   "exit_status": 0,
+   "probe": "d3-c-lowercase_value"
+  }
+ ],
+ "d4": [
+  {
+   "probe": "d4-case7",
+   "scenario": "Mixed Scenario"
+  },
+  {
+   "probe": "d4-case7-swapped",
+   "scenario": "Mixed Scenario"
+  },
+  {
+   "probe": "d4-case8",
+   "scenario": "Hardened Scenario"
+  },
+  {
+   "probe": "d4-case8-swapped",
+   "scenario": "Hybrid Cloud Scenario"
+  }
+ ],
+ "d5": {
+  "raw output differs from base": 242,
+  "service order differs from base": 104,
+  "service order follows input order": 389,
+  "trait order differs from base": 213,
+  "variants": 389
+ },
+ "d6": [
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F1-container",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F1-native",
+   "raw_equal": false,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F2-container",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F2-native",
+   "raw_equal": false,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F3-container",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F3-native",
+   "raw_equal": false,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F4-container",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F4-native",
+   "raw_equal": false,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F5-container",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-F5-native",
+   "raw_equal": false,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-cwd-root",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-cwd-fixture",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-lc-all-c",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-tz",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-bom-container",
+   "raw_equal": true,
+   "raw_equal_after_newline_normalisation": true
+  },
+  {
+   "content_equal": true,
+   "exit_status": 0,
+   "probe": "d6-bom-native",
+   "raw_equal": false,
+   "raw_equal_after_newline_normalisation": true
+  }
+ ],
+ "exposure": {
+  "mentions_override": false,
+  "mentions_tie": false
+ }
+}

@@ -1,0 +1,3 @@
+results/** -text whitespace=cr-at-eol
+demo/*.sh text eol=lf
+demo/*.yml text eol=lf

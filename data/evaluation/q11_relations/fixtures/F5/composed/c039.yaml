@@ -1,0 +1,61 @@
+networks:
+  front: {}
+  back:
+    internal: true
+version: "3.9"
+volumes:
+  cache: {}
+services:
+  app:
+    ports:
+    - target: 53
+      published: "5353"
+      host_ip: "127.0.0.1"
+      protocol: udp
+    - target: 80
+      published: "8080"
+      protocol: tcp
+      mode: ingress
+    networks:
+      front:
+      back:
+    cap_add:
+    - SYS_PTRACE
+    cap_drop:
+    - ALL
+    image: "alpine:3.20"
+    volumes:
+    - type: bind
+      source: /var/log/app
+      target: /logs
+    - type: volume
+      source: cache
+      target: /cache
+    - type: bind
+      source: /srv/data
+      target: /data
+      read_only: true
+    - type: tmpfs
+      target: /run
+    - type: bind
+      source: ./conf
+      target: /conf
+      read_only: true
+    user: "1000:1000"
+    healthcheck:
+      test:
+      - CMD
+      - "true"
+      interval: "30s"
+  worker:
+    networks:
+      back:
+        aliases:
+        - worker
+    read_only: true
+    volumes:
+    - type: volume
+      source: cache
+      target: /cache
+    image: "alpine:3.20"
+    container_name: worker-ctr

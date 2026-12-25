@@ -1,0 +1,5 @@
+version: "3.8"
+# note 78
+networks: {front: {}, back: {internal: true}, lan: {driver: macvlan, driver_opts: {parent: eth0}}, ext: {external: true, name: shared-net}}
+volumes: {db: {}}
+services: {api: {image: "alpine:3.20", user: "1000:1000", networks: {back: {aliases: [api]}, ext: null}, expose: ["8000"]}, db: {cap_drop: [CAP_ALL], image: "alpine:3.20", networks: [back], volumes: ["./conf:/conf", "/srv/backup:/backup:ro", "db:/var/lib/data"], user: "999:999"}, edge: {networks: [lan], cap_drop: [CAP_AlL], image: "alpine:3.20", cap_add: [CAP_net_RaW, CAP_NET_ADMIN]}, web: {cap_drop: [CAP_ALL], image: "nginx:1.27-alpine", cap_add: [CAP_net_bind_service], networks: [front, back], ports: ["127.0.0.1:8443:443/tcp", "80:80"], read_only: true}}

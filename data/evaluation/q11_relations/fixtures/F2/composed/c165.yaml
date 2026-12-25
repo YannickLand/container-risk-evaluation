@@ -1,0 +1,28 @@
+---
+services:
+    app:
+        image: "alpine:3.20"  # trailing note
+        # note 26
+        user: "10001:10001"
+        read_only: true
+        # note 24
+        cap_drop:  # trailing note
+            - ALL
+        security_opt:
+            - "no-new-privileges:true"
+        networks:
+            - backend
+        expose:
+            - "8080"
+        # note 9
+        tmpfs:
+            - /tmp
+        volumes:
+            # note 27
+            - "data:/data"  # trailing note
+        restart: "no"
+networks:
+    backend:
+        internal: true
+volumes:
+    data: {}

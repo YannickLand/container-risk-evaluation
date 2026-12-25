@@ -1,0 +1,32 @@
+---
+# note 42
+x-base1: &base1
+  read_only: true
+  volumes: [{type: volume, source: cache, target: /cache}]
+  networks:
+    back:  # trailing note
+      aliases: [worker]
+version: "3.8"
+networks:  # trailing note
+  front: {}
+  back:
+    internal: true
+services:
+  app:
+    networks:
+      front:
+      back:
+    # note 9
+    image: "alpine:3.20"
+    # note 98
+    volumes: [{type: volume, source: cache, target: /cache}, {type: bind, source: ./conf, target: /conf, read_only: true}, {type: bind, source: /srv/data, target: /data, read_only: true}, {type: tmpfs, target: /run}, {type: bind, source: /var/log/app, target: /logs}]
+    user: "1000:1000"
+    ports: [{target: 80, published: "8080", protocol: tcp, mode: ingress}, {target: 53, published: "5353", host_ip: "127.0.0.1", protocol: udp}]
+    cap_drop: [CAP_all]
+    cap_add: [CAP_Sys_pTrAce]
+  worker:
+    <<: *base1
+    image: "alpine:3.20"
+# note 54
+volumes:
+  cache: {}

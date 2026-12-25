@@ -1,0 +1,175 @@
+{
+ "Chapter 5 example, with its overrides": {
+  "counters": {
+   "l1_actions": 6,
+   "l1_required_listed": 6,
+   "l1_resolvable": 6,
+   "l2_dockerfile": 2,
+   "l2_dockerfile_line": 1,
+   "l2_service_key": 8,
+   "l2_traits": 10,
+   "l3_derived_reproduced": 3,
+   "l3_derived_states": 5,
+   "l3_no_verifier": 39,
+   "l3_no_verifier_unknown": 27,
+   "l3_states": 45,
+   "l3_verifier_reproduces": 4,
+   "l3_with_verifier": 6,
+   "l4_profile_listed": 1,
+   "l4_score_listed": 0,
+   "l4_services": 1,
+   "l6_complete": 143,
+   "l6_pruning_text": 0,
+   "l6_treatments": 143,
+   "services": 1
+  },
+  "examples": {},
+  "provenance": {
+   "states": 45,
+   "truth_artefact": 3,
+   "truth_default": 28,
+   "truth_override": 14,
+   "unique_artefact": 0,
+   "unique_default": 0,
+   "unique_from_factsheet": 14,
+   "unique_override": 14
+  }
+ },
+ "F1--F5, no overrides": {
+  "counters": {
+   "l1_actions": 26,
+   "l1_required_listed": 26,
+   "l1_resolvable": 26,
+   "l2_checked": 61,
+   "l2_checked_ok": 61,
+   "l2_engine_default": 41,
+   "l2_service_key": 61,
+   "l2_traits": 102,
+   "l3_derived_reproduced": 24,
+   "l3_derived_states": 24,
+   "l3_no_verifier": 351,
+   "l3_no_verifier_unknown": 351,
+   "l3_states": 405,
+   "l3_verifier_reproduces": 54,
+   "l3_with_verifier": 54,
+   "l4_profile_listed": 9,
+   "l4_score_listed": 0,
+   "l4_services": 9,
+   "l6_complete": 859,
+   "l6_pruning_text": 0,
+   "l6_treatments": 859,
+   "services": 9
+  },
+  "examples": {},
+  "provenance": {
+   "states": 405,
+   "truth_artefact": 24,
+   "truth_default": 381,
+   "unique_artefact": 0,
+   "unique_default": 0,
+   "unique_from_factsheet": 0
+  }
+ },
+ "Held-out, headline sample (no overrides)": {
+  "counters": {
+   "l1_actions": 429,
+   "l1_required_listed": 429,
+   "l1_resolvable": 429,
+   "l2_checked": 1193,
+   "l2_checked_ok": 874,
+   "l2_engine_default": 5640,
+   "l2_service_key": 1193,
+   "l2_traits": 6833,
+   "l3_derived_reproduced": 443,
+   "l3_derived_states": 443,
+   "l3_no_verifier": 16341,
+   "l3_no_verifier_unknown": 16341,
+   "l3_states": 18855,
+   "l3_verifier_reproduces": 2514,
+   "l3_with_verifier": 2514,
+   "l4_profile_listed": 419,
+   "l4_score_listed": 0,
+   "l4_services": 419,
+   "l6_complete": 15336,
+   "l6_pruning_text": 0,
+   "l6_treatments": 15336,
+   "services": 419
+  },
+  "examples": {
+   "L2": "influxdb: external_network cites {'services': {'influxdb': {'networks': ['default']}}}"
+  },
+  "provenance": {
+   "states": 18855,
+   "truth_artefact": 443,
+   "truth_default": 18412,
+   "unique_artefact": 0,
+   "unique_default": 0,
+   "unique_from_factsheet": 0
+  }
+ },
+ "M1.3a probes (no overrides)": {
+  "counters": {
+   "l1_actions": 38,
+   "l1_required_listed": 38,
+   "l1_resolvable": 38,
+   "l2_dockerfile": 17,
+   "l2_dockerfile_line": 3,
+   "l2_engine_default": 475,
+   "l2_service_key": 55,
+   "l2_traits": 547,
+   "l3_derived_reproduced": 56,
+   "l3_derived_states": 56,
+   "l3_no_verifier": 1521,
+   "l3_no_verifier_unknown": 1521,
+   "l3_states": 1755,
+   "l3_verifier_reproduces": 234,
+   "l3_with_verifier": 234,
+   "l4_profile_listed": 39,
+   "l4_score_listed": 0,
+   "l4_services": 39,
+   "l6_complete": 1361,
+   "l6_pruning_text": 0,
+   "l6_treatments": 1361,
+   "services": 39
+  },
+  "examples": {},
+  "provenance": {
+   "states": 1755,
+   "truth_artefact": 56,
+   "truth_default": 1699,
+   "unique_artefact": 0,
+   "unique_default": 0,
+   "unique_from_factsheet": 0
+  }
+ },
+ "Q2.1 sweep on F1 (complete overrides)": {
+  "counters": {
+   "l1_actions": 138,
+   "l1_required_listed": 138,
+   "l1_resolvable": 138,
+   "l2_service_key": 184,
+   "l2_traits": 184,
+   "l3_derived_reproduced": 29,
+   "l3_derived_states": 100,
+   "l3_no_verifier": 897,
+   "l3_no_verifier_unknown": 411,
+   "l3_states": 1035,
+   "l3_verifier_reproduces": 48,
+   "l3_with_verifier": 138,
+   "l4_profile_listed": 23,
+   "l4_score_listed": 0,
+   "l4_services": 23,
+   "l6_complete": 3137,
+   "l6_pruning_text": 0,
+   "l6_treatments": 3137,
+   "services": 23
+  },
+  "examples": {},
+  "provenance": {
+   "states": 1035,
+   "truth_override": 1035,
+   "unique_from_factsheet": 576,
+   "unique_override": 576
+  }
+ }
+}

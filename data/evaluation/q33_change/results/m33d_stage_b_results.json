@@ -1,0 +1,63 @@
+{
+ "regenerated_base_equals_shipped_base": true,
+ "tool_change_after_regeneration": {
+  "records": [
+   [
+    "ContainerPtraceProcessDiscovery",
+    "HostProcessInformationDisclosure"
+   ]
+  ],
+  "parts": {
+   "exploitability": 1,
+   "likelihood": 1,
+   "treatments": 1
+  },
+  "scenario_changed": false,
+  "states_changed": []
+ },
+ "calculator_change_after_regeneration": {
+  "records": [
+   [
+    "ContainerPtraceProcessDiscovery",
+    "HostProcessInformationDisclosure"
+   ]
+  ],
+  "parts": {
+   "exploitability": 1,
+   "likelihood": 1,
+   "treatments": 1
+  },
+  "scenario_changed": false,
+  "states_changed": []
+ },
+ "tool_equals_calculator_after_regeneration": true,
+ "stage_a_tool_change_without_regeneration": {
+  "records": [
+   [
+    "ContainerPtraceProcessDiscovery",
+    "HostProcessInformationDisclosure"
+   ]
+  ],
+  "parts": {
+   "treatments": 1
+  },
+  "scenario_changed": false,
+  "states_changed": []
+ },
+ "stage_a_calculator_change": {
+  "records": [
+   [
+    "ContainerPtraceProcessDiscovery",
+    "HostProcessInformationDisclosure"
+   ]
+  ],
+  "parts": {
+   "exploitability": 1,
+   "likelihood": 1,
+   "treatments": 1
+  },
+  "scenario_changed": false,
+  "states_changed": []
+ },
+ "same_changed_records_as_stage_a_calculator_expectation": true
+}

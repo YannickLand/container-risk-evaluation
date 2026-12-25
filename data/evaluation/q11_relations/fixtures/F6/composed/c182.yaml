@@ -1,0 +1,323 @@
+x-base1: &base1
+    environment:
+        - "PYTHONUNBUFFERED=1"
+        - "PLC_ROLE=slave"
+        - "SLAVE_ID=2"
+        - "SEGMENT_NAME=Central"
+        - "LISTEN_PORT=502"  # trailing note
+        - "MASTER_IP=172.25.0.10"
+        - "MASTER_PORT=502"
+        - "LOG_LEVEL=INFO"
+    hostname: slave-plc-2
+services:
+    master-plc:
+        ports:
+            -   target: 502  # trailing note
+                published: "5020"
+                protocol: tcp
+        # note 29
+        hostname: master-plc  # trailing note
+        environment:
+            - "PYTHONUNBUFFERED=1"
+            - "PLC_ROLE=master"
+            - "LISTEN_IP=0.0.0.0"  # trailing note
+            - "LISTEN_PORT=502"  # trailing note
+            - "LOG_LEVEL=INFO"
+        restart: unless-stopped
+        volumes:
+            # note 14
+            - "./master-plc:/app"  # trailing note
+            # note 18
+            - "master-plc-data:/data"
+        networks:
+            ot-network:
+                ipv4_address: "172.25.0.10"
+        build:
+            context: ./master-plc
+            dockerfile: Dockerfile
+        # note 99
+        container_name: railroad-master-plc
+        healthcheck:
+            # note 58
+            test:
+                - CMD
+                - curl
+                - "-f"
+                - "http://localhost:8080/health"
+            interval: "30s"
+            timeout: "10s"
+            retries: 3
+    scada:
+        networks:
+            dmz-network:  # trailing note
+                ipv4_address: "172.27.0.20"
+            ot-network:
+                # note 86
+                ipv4_address: "172.25.0.20"
+        build:
+            context: ./scada
+            # note 21
+            dockerfile: Dockerfile
+        depends_on: &v2
+            - master-plc
+        # note 65
+        container_name: railroad-scada
+        healthcheck:
+            test:
+                # note 72
+                - CMD
+                - curl
+                - "-f"  # trailing note
+                - "http://localhost:8080/health"
+            interval: "30s"
+            timeout: "10s"
+            retries: 3  # trailing note
+        volumes:  # trailing note
+            - "./scada:/app"
+            - "scada-data:/data"  # trailing note
+        restart: unless-stopped
+        hostname: scada
+        ports:
+            -   target: 8080
+                published: "8080"
+                protocol: tcp  # trailing note
+        environment:
+            # note 75
+            - "PYTHONUNBUFFERED=1"
+            - "MASTER_PLC_IP=172.25.0.10"
+            - "MASTER_PLC_PORT=502"
+            - "LOG_LEVEL=INFO"
+    kibana:  # trailing note
+        depends_on: &v3
+            - elasticsearch  # trailing note
+        healthcheck:
+            test: "curl -s http://localhost:5601/api/status >/dev/null || exit 1"
+            interval: "30s"
+            timeout: "10s"
+            retries: 5
+        restart: unless-stopped
+        hostname: kibana
+        ports:
+            -   target: 5601
+                published: "5601"
+                protocol: tcp
+        environment:
+            # note 99
+            - "ELASTICSEARCH_HOSTS=http://elasticsearch:9200"  # trailing note
+            - "ELASTICSEARCH_USERNAME=elastic"
+            - "ELASTICSEARCH_PASSWORD=changeme"
+        container_name: railroad-kibana
+        networks:
+            ot-network:
+                # note 70
+                ipv4_address: "172.25.0.51"
+        image: "docker.elastic.co/kibana/kibana:8.0.0"
+    # note 16
+    slave-plc-2:
+        <<: *base1
+        container_name: railroad-slave-plc-2
+        networks:
+            ot-network:
+                ipv4_address: "172.25.2.10"
+        restart: unless-stopped
+        depends_on: *v2
+        volumes:
+            - "./slave-plc:/app"
+            - "slave-plc-2-data:/data"  # trailing note
+            - "./slave-plc/config:/app/config"
+        build:
+            context: ./slave-plc
+            dockerfile: Dockerfile
+        ports:  # trailing note
+            -   target: 502
+                # note 58
+                published: "5022"
+    slave-plc-1:  # trailing note
+        restart: unless-stopped
+        # note 4
+        environment:  # trailing note
+            - "PYTHONUNBUFFERED=1"
+            - "PLC_ROLE=slave"
+            - "SLAVE_ID=1"
+            - "SEGMENT_NAME=North"
+            - "LISTEN_PORT=502"  # trailing note
+            - "MASTER_IP=172.25.0.10"
+            - "MASTER_PORT=502"  # trailing note
+            - "LOG_LEVEL=INFO"
+        container_name: railroad-slave-plc-1
+        build:
+            context: ./slave-plc
+            dockerfile: Dockerfile
+        networks:  # trailing note
+            ot-network:
+                ipv4_address: "172.25.1.10"
+        # note 66
+        ports:
+            -   target: 502
+                published: "5021"
+        hostname: slave-plc-1
+        depends_on: *v2
+        volumes:
+            - "./slave-plc/config:/app/config"
+            - "slave-plc-1-data:/data"
+            - "./slave-plc:/app"  # trailing note
+    zeek:
+        # note 95
+        image: "zeek/zeek:latest"
+        networks:
+            ot-network:  # trailing note
+                ipv4_address: "172.25.0.30"
+        volumes:
+            - "zeek-logs:/zeek/logs"
+            - "./monitoring/zeek-rules.sig:/opt/zeek/etc/site.sig"
+        hostname: zeek
+        restart: unless-stopped  # trailing note
+        container_name: railroad-zeek  # trailing note
+        # note 21
+        environment:
+            # note 6
+            - "ZEEK_INSTALL_DIR=/opt/zeek"
+        ports:
+            -   target: 5901
+                published: "5901"  # trailing note
+                protocol: tcp
+    logstash:
+        restart: unless-stopped
+        environment:
+            - "ELASTICSEARCH_HOSTS=elasticsearch:9200"
+        container_name: railroad-logstash
+        depends_on: *v3
+        image: "docker.elastic.co/logstash/logstash:8.0.0"  # trailing note
+        networks:
+            ot-network:
+                # note 77
+                ipv4_address: "172.25.0.52"
+        volumes:
+            - "./monitoring/logstash.conf:/usr/share/logstash/pipeline/logstash.conf"
+        hostname: logstash  # trailing note
+        ports:
+            -   target: 9600
+                published: "9600"
+            -   target: 5001
+                published: "5001"
+                # note 74
+                protocol: udp
+            -   target: 5000
+                published: "5000"
+                # note 82
+                protocol: tcp
+    collector:
+        container_name: railroad-collector
+        networks:
+            ot-network:  # trailing note
+                ipv4_address: "172.25.0.40"
+        volumes:
+            - "./monitoring:/app"
+            - "collector-logs:/logs"  # trailing note
+        environment:
+            # note 67
+            - "PYTHONUNBUFFERED=1"
+            # note 16
+            - "SYSLOG_PORT=514"
+            - "LISTEN_IP=0.0.0.0"
+        hostname: collector
+        # note 65
+        restart: unless-stopped
+        build:  # trailing note
+            context: ./monitoring
+            dockerfile: Dockerfile.collector
+        ports:
+            -   target: 5000
+                published: "5000"
+                protocol: tcp
+            # note 97
+            -   target: 514
+                published: "514"  # trailing note
+                protocol: udp
+    # note 57
+    slave-plc-3:
+        environment:
+            # note 6
+            - "PYTHONUNBUFFERED=1"
+            - "PLC_ROLE=slave"
+            - "SLAVE_ID=3"
+            - "SEGMENT_NAME=South"
+            - "LISTEN_PORT=502"  # trailing note
+            - "MASTER_IP=172.25.0.10"
+            - "MASTER_PORT=502"  # trailing note
+            - "LOG_LEVEL=INFO"
+        hostname: slave-plc-3  # trailing note
+        ports:
+            -   target: 502
+                published: "5023"
+                protocol: tcp  # trailing note
+        container_name: railroad-slave-plc-3
+        # note 35
+        volumes:
+            - "./slave-plc/config:/app/config"
+            - "./slave-plc:/app"
+            - "slave-plc-3-data:/data"
+        depends_on: *v2
+        networks:
+            ot-network:
+                # note 92
+                ipv4_address: "172.25.3.10"
+        # note 27
+        restart: unless-stopped
+        build:
+            context: ./slave-plc
+            dockerfile: Dockerfile
+    elasticsearch:
+        hostname: elasticsearch
+        # note 90
+        environment:  # trailing note
+            - "discovery.type=single-node"  # trailing note
+            - "xpack.security.enabled=false"
+            - "ES_JAVA_OPTS=-Xms512m -Xmx512m"  # trailing note
+        ports:
+            -   target: 9200
+                published: "9200"
+            -   target: 9300
+                published: "9300"
+                protocol: tcp  # trailing note
+        restart: unless-stopped
+        volumes:
+            - "elasticsearch-data:/usr/share/elasticsearch/data"
+            - "./monitoring/elasticsearch.yml:/usr/share/elasticsearch/config/elasticsearch.yml"  # trailing note
+        container_name: railroad-elasticsearch
+        image: "docker.elastic.co/elasticsearch/elasticsearch:8.0.0"
+        # note 71
+        healthcheck:
+            test: "curl -s http://localhost:9200 >/dev/null || exit 1"
+            interval: "30s"
+            timeout: "10s"
+            retries: 5
+        networks:
+            ot-network:
+                ipv4_address: "172.25.0.50"
+networks:
+    ot-network:
+        driver: bridge
+        ipam:
+            config:
+                -   subnet: "172.25.0.0/16"  # trailing note
+    dmz-network:
+        driver: bridge
+        ipam:
+            config:
+                -   subnet: "172.27.0.0/16"
+    # note 27
+    it-network:  # trailing note
+        driver: bridge
+        ipam:  # trailing note
+            config:  # trailing note
+                -   subnet: "172.26.0.0/16"
+volumes:
+    master-plc-data:
+    slave-plc-1-data:  # trailing note
+    slave-plc-2-data:
+    slave-plc-3-data:
+    scada-data:
+    elasticsearch-data:
+    zeek-logs:
+    collector-logs:

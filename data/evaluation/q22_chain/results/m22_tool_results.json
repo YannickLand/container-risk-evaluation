@@ -1,0 +1,223 @@
+{
+ "filtering": {
+  "equal_expected": 24390,
+  "risks": 24390
+ },
+ "filtering_discriminating": {
+  "risks": 24024,
+  "tool_equals_deployment_rule": 24024,
+  "tool_equals_matched_profile_rule": 0
+ },
+ "sets": [
+  {
+   "counts": {
+    "actions": 138,
+    "actions_with_treatment": 132,
+    "export_listed": 4646,
+    "lists": 138,
+    "lists_in_export_order": 138,
+    "lists_sorted_by_weight": 10,
+    "lists_with_unequal_weights": 130,
+    "nonzero_total": 3137,
+    "pruned": 1509,
+    "risks": 138,
+    "services": 23,
+    "treatments": 3137,
+    "with_assumption": 3137,
+    "with_effect": 3137,
+    "with_state": 3137,
+    "with_weights": 3137
+   },
+   "label": "F1, 22 scenario profiles and all-Unknown (sweep)",
+   "per_action": {
+    "max": 37,
+    "mean": 22.7,
+    "median": 23.5,
+    "min": 0,
+    "n": 138
+   },
+   "per_service": {
+    "max": 45,
+    "mean": 30.3,
+    "median": 35,
+    "min": 0,
+    "n": 23
+   }
+  },
+  {
+   "counts": {
+    "actions": 24390,
+    "actions_with_treatment": 24377,
+    "export_listed": 821130,
+    "lists": 24390,
+    "lists_in_export_order": 24390,
+    "lists_sorted_by_weight": 1365,
+    "lists_with_unequal_weights": 23891,
+    "nonzero_total": 553402,
+    "pruned": 267728,
+    "risks": 24390,
+    "services": 4065,
+    "treatments": 553402,
+    "with_assumption": 553402,
+    "with_effect": 553402,
+    "with_state": 553402,
+    "with_weights": 553402
+   },
+   "label": "F1, Q2.1 tool sample (all runs)",
+   "per_action": {
+    "max": 37,
+    "mean": 22.7,
+    "median": 23.0,
+    "min": 0,
+    "n": 24390
+   },
+   "per_service": {
+    "max": 45,
+    "mean": 30.3,
+    "median": 31,
+    "min": 0,
+    "n": 4065
+   }
+  },
+  {
+   "counts": {
+    "actions": 622,
+    "actions_with_treatment": 622,
+    "export_listed": 21636,
+    "lists": 622,
+    "lists_in_export_order": 622,
+    "lists_sorted_by_weight": 0,
+    "lists_with_unequal_weights": 622,
+    "nonzero_total": 21515,
+    "pruned": 121,
+    "risks": 622,
+    "services": 434,
+    "treatments": 21515,
+    "with_assumption": 21515,
+    "with_effect": 21515,
+    "with_state": 21515,
+    "with_weights": 21515
+   },
+   "label": "Development pilot, headline sample (no overrides)",
+   "per_action": {
+    "max": 36,
+    "mean": 34.6,
+    "median": 36.0,
+    "min": 31,
+    "n": 622
+   },
+   "per_service": {
+    "max": 43,
+    "mean": 38.4,
+    "median": 36.0,
+    "min": 0,
+    "n": 434
+   }
+  },
+  {
+   "counts": {
+    "actions": 1247,
+    "actions_with_treatment": 1247,
+    "export_listed": 43264,
+    "lists": 1247,
+    "lists_in_export_order": 1247,
+    "lists_sorted_by_weight": 0,
+    "lists_with_unequal_weights": 1247,
+    "nonzero_total": 42992,
+    "pruned": 272,
+    "risks": 1247,
+    "services": 841,
+    "treatments": 42992,
+    "with_assumption": 42992,
+    "with_effect": 42992,
+    "with_state": 42992,
+    "with_weights": 42992
+   },
+   "label": "Development pilot, all files (no overrides)",
+   "per_action": {
+    "max": 36,
+    "mean": 34.5,
+    "median": 36,
+    "min": 31,
+    "n": 1247
+   },
+   "per_service": {
+    "max": 43,
+    "mean": 38.7,
+    "median": 36,
+    "min": 0,
+    "n": 841
+   }
+  },
+  {
+   "counts": {
+    "actions": 26,
+    "actions_with_treatment": 26,
+    "export_listed": 881,
+    "lists": 26,
+    "lists_in_export_order": 26,
+    "lists_sorted_by_weight": 0,
+    "lists_with_unequal_weights": 26,
+    "nonzero_total": 859,
+    "pruned": 22,
+    "risks": 26,
+    "services": 9,
+    "treatments": 859,
+    "with_assumption": 859,
+    "with_effect": 859,
+    "with_state": 859,
+    "with_weights": 859
+   },
+   "label": "Fixtures F1--F5, no overrides",
+   "per_action": {
+    "max": 44,
+    "mean": 33.0,
+    "median": 33.0,
+    "min": 25,
+    "n": 26
+   },
+   "per_service": {
+    "max": 44,
+    "mean": 29.6,
+    "median": 36,
+    "min": 0,
+    "n": 9
+   }
+  },
+  {
+   "counts": {
+    "actions": 6,
+    "actions_with_treatment": 6,
+    "export_listed": 202,
+    "lists": 6,
+    "lists_in_export_order": 6,
+    "lists_sorted_by_weight": 0,
+    "lists_with_unequal_weights": 6,
+    "nonzero_total": 143,
+    "pruned": 59,
+    "risks": 6,
+    "services": 1,
+    "treatments": 143,
+    "with_assumption": 143,
+    "with_effect": 143,
+    "with_state": 143,
+    "with_weights": 143
+   },
+   "label": "Chapter 5 example, with its overrides",
+   "per_action": {
+    "max": 28,
+    "mean": 23.8,
+    "median": 24.0,
+    "min": 21,
+    "n": 6
+   },
+   "per_service": {
+    "max": 32,
+    "mean": 32.0,
+    "median": 32,
+    "min": 32,
+    "n": 1
+   }
+  }
+ ]
+}

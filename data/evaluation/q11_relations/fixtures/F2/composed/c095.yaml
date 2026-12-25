@@ -1,0 +1,4 @@
+---
+networks: {backend: {internal: true}}
+volumes: {data: {}}
+services: {app: {security_opt: ["no-new-privileges:true"], tmpfs: [/tmp], expose: ["8080"], read_only: true, volumes: ["data:/data"], user: "10001:10001", image: "alpine:3.20", cap_drop: [ALL], networks: [backend], restart: "no"}}

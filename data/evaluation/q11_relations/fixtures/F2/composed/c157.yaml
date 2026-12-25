@@ -1,0 +1,23 @@
+x-base1: &base1
+  user: "10001:10001"  # trailing note
+  expose: ["8080"]
+  read_only: true
+networks:
+  backend:
+    internal: true  # trailing note
+services:
+  app:  # trailing note
+    # note 60
+    <<: *base1
+    # note 92
+    networks: ["backend"]
+    security_opt: ["no-new-privileges:true"]
+    volumes: ["data:/data"]
+    image: "alpine:3.20"
+    tmpfs: ["/tmp"]
+    cap_drop: ["ALL"]
+    healthcheck:
+      test: ["CMD", "true"]
+      interval: "30s"
+volumes:
+  data: {}

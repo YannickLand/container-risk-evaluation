@@ -1,0 +1,4 @@
+services: {app: {security_opt: ["no-new-privileges:true"], user: "10001:10001", read_only: true, networks: [backend], image: "alpine:3.20", tmpfs: [/tmp], expose: ["8080"], volumes: ["data:/data"], cap_drop: [ALL], container_name: app-ctr}}
+# note 76
+networks: {backend: {internal: true}}
+volumes: {data: {}}

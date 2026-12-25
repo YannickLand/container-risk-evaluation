@@ -1,0 +1,32 @@
+---
+services:
+  tool:
+    cgroup: host
+    cap_add:
+    - sys_ptrace
+    - sys_module
+    - net_admin
+    - sys_admin
+    - net_bIND_sERViCE
+    devices:
+    - "/dev/sda:/dev/xvda"
+    privileged: true
+    uts: host
+    volumes:
+    - type: bind
+      source: /var/run/docker.sock
+      target: /var/run/docker.sock
+    - type: bind
+      source: /etc
+      target: /host_etc
+      read_only: true
+    - type: bind
+      source: /
+      target: /host
+    pid: host
+    network_mode: host
+    image: "alpine:3.20"
+    sysctls:
+      net.core.somaxconn: "1024"
+    restart: always
+    ipc: host

@@ -1,0 +1,25 @@
+---
+x-base1: &base1  # trailing note
+    cap_drop:
+    - CAP_ALL
+    pid: host  # trailing note
+    volumes:
+    -   type: bind
+        source: /var
+        target: /host-var  # trailing note
+services:
+    analyzer:
+        <<: *base1
+        image: "analyzer:latest"
+        user: "1001:1001"
+        ports:
+        - "3000:3000"
+        cgroup: host
+        cap_add:  # trailing note
+        - SYs_ptrAcE  # trailing note
+        networks:
+        - reverse-proxy
+# note 3
+networks:
+    reverse-proxy:
+        external: true

@@ -1,0 +1,562 @@
+{
+ "pilot_repository_share_with_derived_state": {
+  "123Arp/railroad-north-distributed-plc-lab": 0.0,
+  "MatrixEditor/ics-docker": 0.0625,
+  "MohitSingh-2335/DePIN-Guard": 0.0,
+  "Mustry-Solutions/mustry-perspective-component-module": 0.0,
+  "NexKernelSecurity/NexWarden": 0.0,
+  "Virtual-Path/virtual-path-mes": 0.0,
+  "apache/plc4x": 0.25,
+  "apache/streampipes": 0.0,
+  "eclipse-basyx/basyx-java-server-sdk": 0.015037593984962405,
+  "eclipse-ditto/ditto": 0.1,
+  "edgexfoundry/edgex-compose": 0.9640102827763496,
+  "eris-ot/marlinspike": 0.25,
+  "factorysemantics/factorysemantics-mes": 0.0,
+  "foikwuogu/aipir": 0.2,
+  "hendrikpriemer/ferrion-gateway": 0.0,
+  "murat-suer/pdm-predictive-maintenance": 0.0,
+  "mushorg/conpot": 0.0,
+  "nilres/OpenECraft": 0.0,
+  "riclolsen/json-scada": 0.0,
+  "virtual-robotic/virtual-robotic": 0.0
+ },
+ "summaries": [
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 1302,
+     "unknown": 1302
+    },
+    "CIC": {
+     "states": 2604,
+     "unknown": 2604
+    },
+    "CRM": {
+     "states": 1736,
+     "unknown": 1736
+    },
+    "HIS": {
+     "states": 1302,
+     "unknown": 1302
+    },
+    "IMG": {
+     "states": 2604,
+     "unknown": 2604
+    },
+    "MON": {
+     "states": 3472,
+     "unknown": 3472
+    },
+    "NET": {
+     "states": 1736,
+     "unknown": 1302
+    },
+    "RTS": {
+     "states": 3038,
+     "unknown": 2731
+    },
+    "SCM": {
+     "states": 1736,
+     "unknown": 1736
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 432,
+     "Satisfied": 2
+    },
+    "RTS-1": {
+     "Satisfied": 130
+    },
+    "RTS-2": {
+     "Satisfied": 175
+    },
+    "RTS-3": {
+     "Dissatisfied": 2
+    }
+   },
+   "services": 434,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 434,
+   "services_with_derived_state_beyond_default_network": 181,
+   "set": "Public corpus, development pilot, headline sample",
+   "states": {
+    "Dissatisfied": 434,
+    "Satisfied": 307,
+    "Unknown": 18789
+   },
+   "unknown_per_service": {
+    "max": 44,
+    "median": 44.0,
+    "min": 42
+   },
+   "unknown_share": 0.9620583717357911
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 2523,
+     "unknown": 2523
+    },
+    "CIC": {
+     "states": 5046,
+     "unknown": 5046
+    },
+    "CRM": {
+     "states": 3364,
+     "unknown": 3364
+    },
+    "HIS": {
+     "states": 2523,
+     "unknown": 2523
+    },
+    "IMG": {
+     "states": 5046,
+     "unknown": 5046
+    },
+    "MON": {
+     "states": 6728,
+     "unknown": 6728
+    },
+    "NET": {
+     "states": 3364,
+     "unknown": 2523
+    },
+    "RTS": {
+     "states": 5887,
+     "unknown": 5220
+    },
+    "SCM": {
+     "states": 3364,
+     "unknown": 3364
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 839,
+     "Satisfied": 2
+    },
+    "RTS-1": {
+     "Satisfied": 290
+    },
+    "RTS-2": {
+     "Satisfied": 375
+    },
+    "RTS-3": {
+     "Dissatisfied": 2
+    }
+   },
+   "services": 841,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 841,
+   "services_with_derived_state_beyond_default_network": 382,
+   "set": "Public corpus, development pilot, all files",
+   "states": {
+    "Dissatisfied": 841,
+    "Satisfied": 667,
+    "Unknown": 36337
+   },
+   "unknown_per_service": {
+    "max": 44,
+    "median": 44,
+    "min": 42
+   },
+   "unknown_share": 0.9601532567049809
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 15,
+     "unknown": 15
+    },
+    "CIC": {
+     "states": 30,
+     "unknown": 30
+    },
+    "CRM": {
+     "states": 20,
+     "unknown": 20
+    },
+    "HIS": {
+     "states": 15,
+     "unknown": 15
+    },
+    "IMG": {
+     "states": 30,
+     "unknown": 30
+    },
+    "MON": {
+     "states": 40,
+     "unknown": 40
+    },
+    "NET": {
+     "states": 20,
+     "unknown": 15
+    },
+    "RTS": {
+     "states": 35,
+     "unknown": 25
+    },
+    "SCM": {
+     "states": 20,
+     "unknown": 20
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 3,
+     "Satisfied": 2
+    },
+    "RTS-1": {
+     "Satisfied": 3
+    },
+    "RTS-2": {
+     "Satisfied": 2
+    },
+    "RTS-3": {
+     "Dissatisfied": 1,
+     "Satisfied": 4
+    }
+   },
+   "services": 5,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 5,
+   "services_with_derived_state_beyond_default_network": 5,
+   "set": "Q1.1 base fixtures F1--F5",
+   "states": {
+    "Dissatisfied": 4,
+    "Satisfied": 11,
+    "Unknown": 210
+   },
+   "unknown_per_service": {
+    "max": 43,
+    "median": 42,
+    "min": 41
+   },
+   "unknown_share": 0.9333333333333333
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 1833,
+     "unknown": 1833
+    },
+    "CIC": {
+     "states": 3666,
+     "unknown": 3666
+    },
+    "CRM": {
+     "states": 2444,
+     "unknown": 2444
+    },
+    "HIS": {
+     "states": 1833,
+     "unknown": 1833
+    },
+    "IMG": {
+     "states": 3666,
+     "unknown": 3666
+    },
+    "MON": {
+     "states": 4888,
+     "unknown": 4888
+    },
+    "NET": {
+     "states": 2444,
+     "unknown": 1833
+    },
+    "RTS": {
+     "states": 4277,
+     "unknown": 4248
+    },
+    "SCM": {
+     "states": 2444,
+     "unknown": 2444
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 560,
+     "Satisfied": 51
+    },
+    "RTS-1": {
+     "Satisfied": 7
+    },
+    "RTS-2": {
+     "Satisfied": 2
+    },
+    "RTS-3": {
+     "Dissatisfied": 10,
+     "Satisfied": 10
+    }
+   },
+   "services": 611,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 611,
+   "services_with_derived_state_beyond_default_network": 77,
+   "set": "Trait-oracle fixtures (555 files)",
+   "states": {
+    "Dissatisfied": 570,
+    "Satisfied": 70,
+    "Unknown": 26855
+   },
+   "unknown_per_service": {
+    "max": 44,
+    "median": 44,
+    "min": 41
+   },
+   "unknown_share": 0.9767230405528278
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 3,
+     "unknown": 3
+    },
+    "CIC": {
+     "states": 6,
+     "unknown": 6
+    },
+    "CRM": {
+     "states": 4,
+     "unknown": 4
+    },
+    "HIS": {
+     "states": 3,
+     "unknown": 3
+    },
+    "IMG": {
+     "states": 6,
+     "unknown": 6
+    },
+    "MON": {
+     "states": 8,
+     "unknown": 8
+    },
+    "NET": {
+     "states": 4,
+     "unknown": 3
+    },
+    "RTS": {
+     "states": 7,
+     "unknown": 5
+    },
+    "SCM": {
+     "states": 4,
+     "unknown": 4
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 1
+    },
+    "RTS-1": {
+     "Satisfied": 1
+    },
+    "RTS-3": {
+     "Satisfied": 1
+    }
+   },
+   "services": 1,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 1,
+   "services_with_derived_state_beyond_default_network": 1,
+   "set": "Chapter 5 example, Compose only, no overrides",
+   "states": {
+    "Dissatisfied": 1,
+    "Satisfied": 2,
+    "Unknown": 42
+   },
+   "unknown_per_service": {
+    "max": 42,
+    "median": 42,
+    "min": 42
+   },
+   "unknown_share": 0.9333333333333333
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 3,
+     "unknown": 3
+    },
+    "CIC": {
+     "states": 6,
+     "unknown": 6
+    },
+    "CRM": {
+     "states": 4,
+     "unknown": 4
+    },
+    "HIS": {
+     "states": 3,
+     "unknown": 3
+    },
+    "IMG": {
+     "states": 6,
+     "unknown": 6
+    },
+    "MON": {
+     "states": 8,
+     "unknown": 8
+    },
+    "NET": {
+     "states": 4,
+     "unknown": 3
+    },
+    "RTS": {
+     "states": 7,
+     "unknown": 5
+    },
+    "SCM": {
+     "states": 4,
+     "unknown": 4
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 1
+    },
+    "RTS-1": {
+     "Satisfied": 1
+    },
+    "RTS-3": {
+     "Satisfied": 1
+    }
+   },
+   "services": 1,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 1,
+   "services_with_derived_state_beyond_default_network": 1,
+   "set": "Chapter 5 example, Compose and Dockerfile, no overrides",
+   "states": {
+    "Dissatisfied": 1,
+    "Satisfied": 2,
+    "Unknown": 42
+   },
+   "unknown_per_service": {
+    "max": 42,
+    "median": 42,
+    "min": 42
+   },
+   "unknown_share": 0.9333333333333333
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 3,
+     "unknown": 3
+    },
+    "CIC": {
+     "states": 6,
+     "unknown": 0
+    },
+    "CRM": {
+     "states": 4,
+     "unknown": 4
+    },
+    "HIS": {
+     "states": 3,
+     "unknown": 3
+    },
+    "IMG": {
+     "states": 6,
+     "unknown": 0
+    },
+    "MON": {
+     "states": 8,
+     "unknown": 8
+    },
+    "NET": {
+     "states": 4,
+     "unknown": 2
+    },
+    "RTS": {
+     "states": 7,
+     "unknown": 4
+    },
+    "SCM": {
+     "states": 4,
+     "unknown": 4
+    }
+   },
+   "derived_assumptions": {
+    "CIC-1": {
+     "Satisfied": 1
+    },
+    "CIC-2": {
+     "Satisfied": 1
+    },
+    "CIC-3": {
+     "Satisfied": 1
+    },
+    "CIC-4": {
+     "Satisfied": 1
+    },
+    "CIC-5": {
+     "Dissatisfied": 1
+    },
+    "CIC-6": {
+     "Satisfied": 1
+    },
+    "IMG-1": {
+     "Satisfied": 1
+    },
+    "IMG-2": {
+     "Satisfied": 1
+    },
+    "IMG-3": {
+     "Satisfied": 1
+    },
+    "IMG-4": {
+     "Satisfied": 1
+    },
+    "IMG-5": {
+     "Satisfied": 1
+    },
+    "IMG-6": {
+     "Satisfied": 1
+    },
+    "NET-1": {
+     "Dissatisfied": 1
+    },
+    "NET-2": {
+     "Dissatisfied": 1
+    },
+    "RTS-1": {
+     "Satisfied": 1
+    },
+    "RTS-3": {
+     "Satisfied": 1
+    },
+    "RTS-4": {
+     "Dissatisfied": 1
+    }
+   },
+   "services": 1,
+   "services_below_41_unknown": 1,
+   "services_with_derived_state": 1,
+   "services_with_derived_state_beyond_default_network": 1,
+   "set": "Chapter 5 example, with its overrides",
+   "states": {
+    "Dissatisfied": 4,
+    "Satisfied": 13,
+    "Unknown": 28
+   },
+   "unknown_per_service": {
+    "max": 28,
+    "median": 28,
+    "min": 28
+   },
+   "unknown_share": 0.6222222222222222
+  }
+ ]
+}

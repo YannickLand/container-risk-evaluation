@@ -1,0 +1,4 @@
+# note 50
+services: {app: {image: "alpine:3.20", user: "1000:1000", ports: ["8080:80", "127.0.0.1:5353:53/udp"], volumes: [{type: "bind", source: "/srv/data", target: "/data", read_only: true}, {type: "bind", source: "/var/log/app", target: "/logs"}, {type: "bind", source: "./conf", target: "/conf", read_only: true}, {type: "volume", source: "cache", target: "/cache"}, {type: "tmpfs", target: "/run"}], networks: {front: null, back: null}, cap_add: ["SYS_PTRACE"], cap_drop: ["ALL"]}, worker: {image: "alpine:3.20", networks: {back: {aliases: ["worker"]}}, volumes: [{type: "volume", source: "cache", target: "/cache"}], read_only: true}}
+networks: {front: {}, back: {internal: true}}
+volumes: {cache: {}}

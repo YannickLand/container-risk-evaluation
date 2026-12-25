@@ -1,0 +1,7 @@
+services:
+  app:
+    image: alpine:3.20
+    volumes_from: ["peer:ro"]
+  peer:
+    image: alpine:3.20
+    volumes: ["./data/../data:/mnt/fixture"]

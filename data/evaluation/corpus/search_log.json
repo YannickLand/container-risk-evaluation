@@ -1,0 +1,221 @@
+{
+ "search_date": "2026-12-18",
+ "pushed_since": "2025-12-18",
+ "queries": [
+  {
+   "query": "topic:iiot fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 634,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:industrial-iot fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 855,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:scada fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 1378,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:opc-ua fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 588,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:modbus fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 2471,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:industry-4-0 fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 392,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:industry40 fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 42,
+   "retrieved": 42
+  },
+  {
+   "query": "topic:plc fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 1710,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:industrial-automation fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 2374,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:industrial-control-systems fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 138,
+   "retrieved": 138
+  },
+  {
+   "query": "topic:ics-security fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 329,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:digital-twin fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 3598,
+   "retrieved": 300
+  },
+  {
+   "query": "topic:asset-administration-shell fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 37,
+   "retrieved": 37
+  },
+  {
+   "query": "topic:bacnet fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 180,
+   "retrieved": 180
+  },
+  {
+   "query": "topic:dnp3 fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 81,
+   "retrieved": 81
+  },
+  {
+   "query": "topic:iec61850 fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 69,
+   "retrieved": 69
+  },
+  {
+   "query": "topic:iec-61850 fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 39,
+   "retrieved": 39
+  },
+  {
+   "query": "topic:profinet fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 59,
+   "retrieved": 59
+  },
+  {
+   "query": "topic:fieldbus fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 48,
+   "retrieved": 48
+  },
+  {
+   "query": "topic:mqtt-sparkplug fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 2,
+   "retrieved": 2
+  },
+  {
+   "query": "topic:ot-security fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "topic",
+   "total_count": 465,
+   "retrieved": 300
+  },
+  {
+   "query": "SCADA docker compose in:readme fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "text",
+   "total_count": 3341,
+   "retrieved": 300
+  },
+  {
+   "query": "OPC UA docker compose in:readme fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "text",
+   "total_count": 2599,
+   "retrieved": 300
+  },
+  {
+   "query": "Modbus docker compose in:readme fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "text",
+   "total_count": 4629,
+   "retrieved": 300
+  },
+  {
+   "query": "industrial IoT docker compose in:readme fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "text",
+   "total_count": 4568,
+   "retrieved": 300
+  },
+  {
+   "query": "industrial edge docker compose in:readme fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "text",
+   "total_count": 6372,
+   "retrieved": 300
+  },
+  {
+   "query": "ICS honeypot docker in:readme fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "text",
+   "total_count": 736,
+   "retrieved": 300
+  },
+  {
+   "query": "OT cyber range docker in:readme fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "text",
+   "total_count": 359,
+   "retrieved": 300
+  },
+  {
+   "query": "PLC simulator docker compose in:readme fork:false archived:false is:public pushed:>=2025-12-18",
+   "kind": "text",
+   "total_count": 1353,
+   "retrieved": 300
+  },
+  {
+   "query": "named pilot candidate edgexfoundry/edgex-compose",
+   "kind": "named",
+   "found": true
+  },
+  {
+   "query": "named pilot candidate eclipse-basyx/basyx-java-server-sdk",
+   "kind": "named",
+   "found": true
+  },
+  {
+   "query": "named pilot candidate apache/streampipes",
+   "kind": "named",
+   "found": true
+  },
+  {
+   "query": "named pilot candidate riclolsen/json-scada",
+   "kind": "named",
+   "found": true
+  },
+  {
+   "query": "named pilot candidate arrowhead-f/core-java-spring",
+   "kind": "named",
+   "found": true
+  },
+  {
+   "query": "named pilot candidate apache/plc4x",
+   "kind": "named",
+   "found": true
+  },
+  {
+   "query": "named pilot candidate eclipse-ditto/ditto",
+   "kind": "named",
+   "found": true
+  },
+  {
+   "query": "named pilot candidate mushorg/conpot",
+   "kind": "named",
+   "found": true
+  }
+ ],
+ "requests": 77
+}

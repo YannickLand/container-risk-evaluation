@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  analyzer:
+    # note 1
+    image: 'analyzer:latest'
+    user: '1001:1001'
+    ports: [{target: 3000, published: '3000'}]
+    pid: 'host'
+    cgroup: 'host'
+    cap_drop: ['ALL']  # trailing note
+    cap_add: ['SYS_PTRACE']
+    networks:  # trailing note
+      reverse-proxy:
+    volumes: ['/var:/host-var']  # trailing note
+networks:
+  reverse-proxy:
+    external: true

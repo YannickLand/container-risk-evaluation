@@ -1,0 +1,67 @@
+services:
+  web:
+    image: "nginx:1.27-alpine"
+    ports:
+      # note 2
+      - "80:80"
+      - "127.0.0.1:8443:443/tcp"  # trailing note
+    networks:
+      - front
+      # note 79
+      - back
+    cap_drop:
+      - ALL
+    cap_add:  # trailing note
+      - NET_BiND_SeRvice
+    read_only: true
+  api:  # trailing note
+    image: "alpine:3.20"
+    user: "1000:1000"
+    networks:
+      back:
+        aliases:
+          - api  # trailing note
+      ext:
+    # note 24
+    expose:
+      - "8000"
+  db:
+    image: "alpine:3.20"  # trailing note
+    user: "999:999"
+    # note 68
+    networks:  # trailing note
+      - back
+    volumes:
+      - "db:/var/lib/data"  # trailing note
+      - "/srv/backup:/backup:ro"
+      # note 15
+      - "./conf:/conf"
+    # note 24
+    cap_drop:
+      - CAP_ALL
+  edge:  # trailing note
+    image: "alpine:3.20"
+    networks:
+      - lan
+    cap_add:
+      - NET_ADMIN  # trailing note
+      - CAP_net_raw
+    cap_drop:
+      - CAP_aLl
+networks:
+  front: {}
+  back:
+    # note 20
+    internal: true
+  lan:
+    # note 55
+    driver: macvlan
+    # note 9
+    driver_opts:
+      parent: eth0
+  # note 50
+  ext:
+    external: true  # trailing note
+    name: shared-net
+volumes:
+  db: {}

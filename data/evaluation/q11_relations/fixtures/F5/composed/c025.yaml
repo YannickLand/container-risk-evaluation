@@ -1,0 +1,58 @@
+networks:
+  front: {}
+  back:
+    # note 63
+    internal: true
+volumes:  # trailing note
+  cache: {}
+services:
+  worker:
+    image: "alpine:3.20"
+    networks:
+      back:
+        aliases:
+        - worker
+    volumes:
+    - type: volume  # trailing note
+      source: cache  # trailing note
+      target: /cache
+    read_only: true
+    healthcheck:
+      test:
+      - CMD
+      - "true"
+      interval: "30s"  # trailing note
+  # note 96
+  app:
+    # note 44
+    cap_drop:  # trailing note
+    - CAP_ALL
+    user: "1000:1000"  # trailing note
+    image: "alpine:3.20"
+    cap_add:  # trailing note
+    - sys_PtRaCE
+    volumes:
+    - type: bind
+      source: ./conf
+      target: /conf
+      read_only: true
+    - type: bind
+      source: /var/log/app
+      target: /logs
+    - type: volume
+      source: cache
+      target: /cache  # trailing note
+    # note 25
+    - type: bind
+      source: /srv/data
+      target: /data
+      read_only: true
+    - type: tmpfs
+      target: /run
+    networks:
+      front:
+      back:
+    ports:
+    - "127.0.0.1:5353:53/udp"
+    - "8080:80"
+    stop_grace_period: "20s"  # trailing note

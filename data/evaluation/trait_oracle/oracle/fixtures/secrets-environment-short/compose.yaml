@@ -1,0 +1,7 @@
+services:
+  app:
+    image: alpine:3.20
+    secrets: [data]
+secrets:
+  data:
+    environment: ORACLE_SECRET_VALUE

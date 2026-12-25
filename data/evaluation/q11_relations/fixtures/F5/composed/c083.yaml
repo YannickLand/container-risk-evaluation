@@ -1,0 +1,50 @@
+version: "3"
+services:
+  worker:
+    image: "alpine:3.20"
+    volumes:
+    - type: volume
+      source: cache
+      target: /cache
+    networks:
+      back:
+        aliases:
+        - worker
+    read_only: true
+  app:
+    networks:
+      front:
+      back:
+    cap_drop:
+    - all
+    volumes:
+    - type: bind
+      source: ./conf
+      target: /conf
+      read_only: true
+    - "/var/log/app:/logs"
+    - type: tmpfs
+      target: /run
+    - type: volume
+      source: cache
+      target: /cache
+    - "/srv/data:/data:ro"
+    image: "alpine:3.20"
+    user: "1000:1000"
+    cap_add:
+    - CAP_SYS_PTRACE
+    ports:
+    - target: 80
+      published: "8080"
+      protocol: tcp
+      mode: ingress
+    - target: 53
+      published: "5353"
+      host_ip: "127.0.0.1"
+      protocol: udp
+volumes:
+  cache: {}
+networks:
+  front: {}
+  back:
+    internal: true

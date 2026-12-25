@@ -1,0 +1,2018 @@
+{
+ "set": "development",
+ "rules": "classify.py (fixed before the tool run)",
+ "counts": {
+  "service-level": 29,
+  "irrelevant": 92,
+  "modelled-other": 17,
+  "identical": 9,
+  "unresolved": 7,
+  "modelled-relevant": 1
+ },
+ "pairs": [
+  {
+   "id": "P0024",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "ai-service.volumes changed",
+    "service added: backend",
+    "service added: frontend",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0025",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "ai-service.networks changed",
+    "ai-service.volumes changed",
+    "service added: auth-service",
+    "backend.extra_hosts changed",
+    "backend.networks changed",
+    "backend.volumes changed",
+    "frontend.networks changed",
+    "frontend.ports changed",
+    "top-level networks changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0026",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0027",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "ai-service.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0028",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "ai-service.ports changed",
+    "backend.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0029",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "ai-service.ports changed",
+    "backend.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0030",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0031",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: iot-simulator"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0032",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0033",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "ai-service.networks changed",
+    "ai-service.ports changed",
+    "ai-service.volumes changed",
+    "service removed: auth-service",
+    "backend.extra_hosts changed",
+    "backend.networks changed",
+    "backend.volumes changed",
+    "frontend.networks changed",
+    "frontend.ports changed",
+    "service removed: iot-simulator",
+    "top-level networks changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0034",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "ai-service.networks changed",
+    "ai-service.ports changed",
+    "ai-service.volumes changed",
+    "service added: auth-service",
+    "backend.extra_hosts changed",
+    "backend.networks changed",
+    "backend.volumes changed",
+    "frontend.networks changed",
+    "frontend.ports changed",
+    "service added: iot-simulator",
+    "top-level networks changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0035",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "auth-service.volumes changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0036",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0037",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: ai-service",
+    "auth-service.volumes changed",
+    "service added: iot",
+    "service removed: iot-simulator",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0038",
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: auth-service",
+    "backend.volumes changed",
+    "iot.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0039",
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "gateway.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0040",
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: init"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0041",
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0042",
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0043",
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "gateway.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0044",
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0045",
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0046",
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0047",
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "path": "docker-compose.yml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "gateway.volumes changed (interpolated)"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": true
+   }
+  },
+  {
+   "id": "P0067",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.dev.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: mes-auth"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0068",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.dev.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0069",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.dev.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "influxdb.volumes changed",
+    "mes-gateway.ports changed",
+    "service removed: nacos",
+    "service removed: seata",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0070",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.dev.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0071",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.dev.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: influxdb",
+    "mes-auth.ports changed",
+    "mes-dashboard.ports changed",
+    "mes-gateway.ports changed",
+    "mes-process.ports changed",
+    "mes-quality.ports changed",
+    "mes-workorder.ports changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0072",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.prod.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0073",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.prod.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "mes-ai-service.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0074",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0075",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0076",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "kafka.networks changed",
+    "mysql.networks changed",
+    "redis.networks changed",
+    "zookeeper.networks changed",
+    "top-level networks changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0077",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0078",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: emqx"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0079",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "kafka.volumes changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0080",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0081",
+   "repo": "Virtual-Path/virtual-path-mes",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0083",
+   "repo": "apache/plc4x",
+   "path": "docker-compose.yaml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "builder.volumes changed (interpolated)"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": true
+   }
+  },
+  {
+   "id": "P0084",
+   "repo": "apache/plc4x",
+   "path": "docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0085",
+   "repo": "apache/plc4x",
+   "path": "docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0086",
+   "repo": "apache/plc4x",
+   "path": "docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0087",
+   "repo": "apache/plc4x",
+   "path": "docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0088",
+   "repo": "apache/plc4x",
+   "path": "plc4go/tests/integration/bacnetip/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "bacnet-device.expose changed",
+    "bacnet-device.network_mode changed",
+    "bacnet-device.networks changed",
+    "bacnet-device decision-relevant traits: +[] -['host_network']",
+    "service added: test-runner",
+    "top-level networks changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0089",
+   "repo": "apache/plc4x",
+   "path": "tools/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0090",
+   "repo": "apache/plc4x",
+   "path": "tools/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0091",
+   "repo": "apache/plc4x",
+   "path": "tools/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0092",
+   "repo": "apache/plc4x",
+   "path": "tools/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0093",
+   "repo": "apache/plc4x",
+   "path": "tools/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0094",
+   "repo": "apache/plc4x",
+   "path": "tools/docker-compose.yaml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "releaser.user changed (interpolated)"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": true
+   }
+  },
+  {
+   "id": "P0095",
+   "repo": "apache/streampipes",
+   "path": ".devcontainer/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0096",
+   "repo": "apache/streampipes",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0097",
+   "repo": "apache/streampipes",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: mosquitto"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0098",
+   "repo": "apache/streampipes",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0099",
+   "repo": "apache/streampipes",
+   "path": "installer/cli/deploy/standalone/backend/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0100",
+   "repo": "apache/streampipes",
+   "path": "installer/cli/deploy/standalone/grafana/docker-compose.dev.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0101",
+   "repo": "apache/streampipes",
+   "path": "installer/cli/deploy/standalone/mosquitto/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0102",
+   "repo": "apache/streampipes",
+   "path": "installer/cli/deploy/standalone/mosquitto/docker-compose.yml",
+   "class": "modelled-relevant",
+   "reason": "",
+   "details": [
+    "mosquitto.volumes changed",
+    "mosquitto decision-relevant traits: +['privileged_host_volume'] -[]"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0103",
+   "repo": "apache/streampipes",
+   "path": "installer/cli/deploy/standalone/opcua/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "opcua.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0104",
+   "repo": "apache/streampipes",
+   "path": "installer/cli/deploy/standalone/postgis/docker-compose.dev.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0105",
+   "repo": "apache/streampipes",
+   "path": "installer/cli/deploy/standalone/redis/docker-compose.dev.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0106",
+   "repo": "apache/streampipes",
+   "path": "installer/cli/deploy/standalone/ui/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0107",
+   "repo": "apache/streampipes",
+   "path": "installer/compose/docker-compose.minimal.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0108",
+   "repo": "apache/streampipes",
+   "path": "installer/compose/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0109",
+   "repo": "apache/streampipes",
+   "path": "streampipes-client-e2e/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "kafka.volumes changed",
+    "kafka decision-relevant traits: +[] -['privileged_host_volume']",
+    "service removed: zookeeper",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0111",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "basyx.aasregistry/docker-compose/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0112",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "basyx.submodelservice/basyx.submodelservice.component/example/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "keycloak.ports changed",
+    "keycloak.volumes changed",
+    "service added: nginx-proxy",
+    "submodel-service-auth.extra_hosts changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0113",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "ci/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: configuration-sm-repo"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0114",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "ci/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "configuration-sm-repo.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0115",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "ci/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: akhq"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0116",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxDynamicRBAC/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0117",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxMinimal/docker-compose-cd-repo.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0118",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxMinimal/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0119",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxMinimal/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0120",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxMinimal/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: aas-web-ui",
+    "service removed: aas-web-ui_v2"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0121",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxOperationDelegation/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0122",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxOperationDelegation/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0123",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxOperationDelegation/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0124",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxQueryLanguage/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0125",
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "path": "examples/BaSyxSecured/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "aas-discovery.extra_hosts changed",
+    "aas-env.extra_hosts changed",
+    "aas-registry.extra_hosts changed",
+    "aas-web-ui.extra_hosts changed",
+    "service added: keycloak-healthcheck",
+    "service added: nginx-proxy",
+    "sm-registry.extra_hosts changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0126",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "swagger-ui.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0127",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0128",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0129",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0130",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0131",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0132",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0133",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0134",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0135",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: concierge"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0136",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0137",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0138",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0139",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0140",
+   "repo": "eclipse-ditto/ditto",
+   "path": "deployment/docker/docker-compose.yml",
+   "class": "unresolved",
+   "reason": "not parsable",
+   "details": []
+  },
+  {
+   "id": "P0141",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "docker-compose-arm64.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0142",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "docker-compose-no-secty-arm64.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0143",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "docker-compose-no-secty-with-app-sample-arm64.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0144",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "docker-compose-no-secty.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0145",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "docker-compose-zero-trust-arm64.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0146",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "docker-compose-zero-trust.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0147",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0148",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "taf/docker-compose-taf-arm64.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0149",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "taf/docker-compose-taf-arm64.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0150",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "taf/docker-compose-taf-no-secty.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0151",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "taf/docker-compose-taf-perf-arm64.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0152",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "taf/docker-compose-taf-perf-no-secty-arm64.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0153",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "taf/docker-compose-taf-perf-no-secty.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0154",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "taf/docker-compose-taf-perf.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0155",
+   "repo": "edgexfoundry/edgex-compose",
+   "path": "taf/docker-compose-taf-perf.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "rulesengine.volumes changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0156",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0157",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0158",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0159",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0160",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0161",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0162",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "app.volumes changed",
+    "service added: capd",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0163",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0164",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0165",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0166",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0167",
+   "repo": "eris-ot/marlinspike",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: ratelimit"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0234",
+   "repo": "mushorg/conpot",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "conpot.ports changed",
+    "conpot.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0235",
+   "repo": "mushorg/conpot",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "conpot.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0236",
+   "repo": "mushorg/conpot",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0237",
+   "repo": "mushorg/conpot",
+   "path": "docker-compose.yml",
+   "class": "unresolved",
+   "reason": "not parsable",
+   "details": []
+  },
+  {
+   "id": "P0238",
+   "repo": "mushorg/conpot",
+   "path": "docker-compose.yml",
+   "class": "unresolved",
+   "reason": "not parsable",
+   "details": []
+  },
+  {
+   "id": "P0239",
+   "repo": "mushorg/conpot",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0240",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0241",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: editor-web"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0242",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: website"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0243",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0244",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0245",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0246",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0247",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0248",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0249",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0250",
+   "repo": "nilres/OpenECraft",
+   "path": "installer/docker/compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0268",
+   "repo": "riclolsen/json-scada",
+   "path": "compile-docker/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0269",
+   "repo": "riclolsen/json-scada",
+   "path": "compile-docker/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: cs_custom_processor_update"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0270",
+   "repo": "riclolsen/json-scada",
+   "path": "compile-docker/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "config_server_excel_update.volumes changed",
+    "service added: server_realtime_auth_update"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0271",
+   "repo": "riclolsen/json-scada",
+   "path": "compile-docker/docker-compose.yaml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "dotnet_compile.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0272",
+   "repo": "riclolsen/json-scada",
+   "path": "compile-docker/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0273",
+   "repo": "riclolsen/json-scada",
+   "path": "compile-docker/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0274",
+   "repo": "riclolsen/json-scada",
+   "path": "demo-docker/docker-compose-alt.yaml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "grafana.ports changed (interpolated)",
+    "iec104server.ports changed (interpolated)",
+    "jsdemo_mongorsn1.ports changed (interpolated)",
+    "server_realtime.ports changed (interpolated)",
+    "timescaledb.ports changed (interpolated)"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": true
+   }
+  },
+  {
+   "id": "P0275",
+   "repo": "riclolsen/json-scada",
+   "path": "demo-docker/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0276",
+   "repo": "riclolsen/json-scada",
+   "path": "demo-docker/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0277",
+   "repo": "riclolsen/json-scada",
+   "path": "demo-docker/docker-compose.yaml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "server_realtime.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0278",
+   "repo": "riclolsen/json-scada",
+   "path": "demo-docker/docker-compose.yaml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0279",
+   "repo": "riclolsen/json-scada",
+   "path": "demo-docker/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0280",
+   "repo": "riclolsen/json-scada",
+   "path": "demo-docker/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: telegraf_listener",
+    "service added: telegraf_tool"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0281",
+   "repo": "riclolsen/json-scada",
+   "path": "demo-docker/docker-compose.yaml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0282",
+   "repo": "riclolsen/json-scada",
+   "path": "demo-docker/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: dnp3client",
+    "service added: iccp_server",
+    "service added: iec61850server"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  }
+ ]
+}

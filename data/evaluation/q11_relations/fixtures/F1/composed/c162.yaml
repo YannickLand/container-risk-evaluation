@@ -1,0 +1,26 @@
+version: "3.8"  # trailing note
+services:  # trailing note
+    analyzer:
+        image: "analyzer:latest"
+        user: "1001:1001"  # trailing note
+        ports:
+        - "3000:3000"
+        pid: "host"
+        cgroup: "host"
+        cap_drop:
+        - "CAP_all"
+        cap_add:
+        - "CAP_SYS_PTRACE"
+        networks:
+        - "reverse-proxy"
+        volumes:
+        -   type: "bind"
+            source: "/var"  # trailing note
+            target: "/host-var"
+        labels:
+            org.example.note: "stability-check"  # trailing note
+# note 53
+networks:
+    # note 67
+    reverse-proxy:
+        external: true

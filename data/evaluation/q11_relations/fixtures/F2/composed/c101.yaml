@@ -1,0 +1,16 @@
+volumes:
+    data: {}
+services:
+    app:
+        cap_drop: ['CAP_ALl']
+        volumes: ['data:/data']
+        tmpfs: ['/tmp']
+        read_only: true
+        user: '10001:10001'
+        image: 'alpine:3.20'
+        expose: ['8080']
+        networks: ['backend']
+        security_opt: ['no-new-privileges:true']
+networks:
+    backend:
+        internal: true

@@ -1,0 +1,454 @@
+[
+ {
+  "name": "d1-web-db-one",
+  "dep": "D1",
+  "compose": "m11d/inputs/d1_web_db.yaml",
+  "dockerfiles": [
+   "fixtures/F1/analyzer.dockerfile"
+  ]
+ },
+ {
+  "name": "d1-db-web-one",
+  "dep": "D1",
+  "compose": "m11d/inputs/d1_db_web.yaml",
+  "dockerfiles": [
+   "fixtures/F1/analyzer.dockerfile"
+  ]
+ },
+ {
+  "name": "d1-web-db-two",
+  "dep": "D1",
+  "compose": "m11d/inputs/d1_web_db.yaml",
+  "dockerfiles": [
+   "fixtures/F1/analyzer.dockerfile",
+   "m11d/inputs/d1_clean.dockerfile"
+  ]
+ },
+ {
+  "name": "d1-db-web-two",
+  "dep": "D1",
+  "compose": "m11d/inputs/d1_db_web.yaml",
+  "dockerfiles": [
+   "fixtures/F1/analyzer.dockerfile",
+   "m11d/inputs/d1_clean.dockerfile"
+  ]
+ },
+ {
+  "name": "d1-one-service-two",
+  "dep": "D1",
+  "compose": "m11d/inputs/service_min.yaml",
+  "dockerfiles": [
+   "fixtures/F1/analyzer.dockerfile",
+   "m11d/inputs/d1_clean.dockerfile"
+  ]
+ },
+ {
+  "name": "d2-hadolint",
+  "dep": "D2",
+  "compose": "fixtures/F1/base.yaml",
+  "dockerfiles": [
+   "fixtures/F1/analyzer.dockerfile"
+  ],
+  "overrides_file": "fixtures/F1/assumptions.conf"
+ },
+ {
+  "name": "d2-no-hadolint",
+  "dep": "D2",
+  "compose": "fixtures/F1/base.yaml",
+  "dockerfiles": [
+   "fixtures/F1/analyzer.dockerfile"
+  ],
+  "overrides_file": "fixtures/F1/assumptions.conf",
+  "no_hadolint": true
+ },
+ {
+  "name": "d2-native",
+  "dep": "D2",
+  "compose": "fixtures/F1/base.yaml",
+  "dockerfiles": [
+   "fixtures/F1/analyzer.dockerfile"
+  ],
+  "overrides_file": "fixtures/F1/assumptions.conf",
+  "native": true,
+  "container": false
+ },
+ {
+  "name": "d2-clean-hadolint",
+  "dep": "D2",
+  "compose": "m11d/inputs/service_min.yaml",
+  "dockerfiles": [
+   "m11d/inputs/d1_clean.dockerfile"
+  ]
+ },
+ {
+  "name": "d2-clean-no-hadolint",
+  "dep": "D2",
+  "compose": "m11d/inputs/service_min.yaml",
+  "dockerfiles": [
+   "m11d/inputs/d1_clean.dockerfile"
+  ],
+  "no_hadolint": true
+ },
+ {
+  "name": "d3-baseline",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml"
+ },
+ {
+  "name": "d3-k-dash",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_k-dash.json"
+ },
+ {
+  "name": "d3-k-underscore",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_k-underscore.json"
+ },
+ {
+  "name": "d3-k-iri",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_k-iri.json"
+ },
+ {
+  "name": "d3-k-lower",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_k-lower.json"
+ },
+ {
+  "name": "d3-k-category",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_k-category.json"
+ },
+ {
+  "name": "d3-k-category-lower",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_k-category-lower.json"
+ },
+ {
+  "name": "d3-v-lower",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_v-lower.json"
+ },
+ {
+  "name": "d3-v-upper",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_v-upper.json"
+ },
+ {
+  "name": "d3-v-padded",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_v-padded.json"
+ },
+ {
+  "name": "d3-v-invalid",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_v-invalid.json"
+ },
+ {
+  "name": "d3-v-empty",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_v-empty.json"
+ },
+ {
+  "name": "d3-unknown-key",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_unknown-key.json"
+ },
+ {
+  "name": "d3-malformed-json",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_malformed-json.json"
+ },
+ {
+  "name": "d3-inline-cli",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides": "{\"NET-2\":\"Satisfied\"}"
+ },
+ {
+  "name": "d3-p-cat-then-id",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_p-cat-then-id.json"
+ },
+ {
+  "name": "d3-p-id-then-cat",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_p-id-then-cat.json"
+ },
+ {
+  "name": "d3-p-dash-then-underscore",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_p-dash-then-underscore.json"
+ },
+ {
+  "name": "d3-p-underscore-then-dash",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_p-underscore-then-dash.json"
+ },
+ {
+  "name": "d3-p-iri-then-dash",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_p-iri-then-dash.json"
+ },
+ {
+  "name": "d3-p-dash-then-iri",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_p-dash-then-iri.json"
+ },
+ {
+  "name": "d3-f-inline-as-json-file",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/o_f-inline.json"
+ },
+ {
+  "name": "d3-f-json-file",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/f_json.json"
+ },
+ {
+  "name": "d3-f-yaml-file",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/f_yaml.yaml"
+ },
+ {
+  "name": "d3-f-conf-file",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/f_conf.conf"
+ },
+ {
+  "name": "d3-f-json-in-conf",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/f_json_in.conf"
+ },
+ {
+  "name": "d3-f-conf-in-json",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/f_conf_in.json"
+ },
+ {
+  "name": "d3-c-inline_comment",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_inline_comment.conf"
+ },
+ {
+  "name": "d3-c-line_comment",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_line_comment.conf"
+ },
+ {
+  "name": "d3-c-spaces",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_spaces.conf"
+ },
+ {
+  "name": "d3-c-quoted",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_quoted.conf"
+ },
+ {
+  "name": "d3-c-crlf",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_crlf.conf"
+ },
+ {
+  "name": "d3-c-bom",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_bom.conf"
+ },
+ {
+  "name": "d3-c-duplicate",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_duplicate.conf"
+ },
+ {
+  "name": "d3-c-colon",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_colon.conf"
+ },
+ {
+  "name": "d3-c-trailing_space",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_trailing_space.conf"
+ },
+ {
+  "name": "d3-c-lowercase_value",
+  "dep": "D3",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/c_lowercase_value.conf"
+ },
+ {
+  "name": "d4-case7",
+  "dep": "D4",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/d4_case7.conf"
+ },
+ {
+  "name": "d4-case7-swapped",
+  "dep": "D4",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/d4_case7.conf",
+  "swap": [
+   "Hardened Scenario",
+   "Hybrid Cloud Scenario"
+  ]
+ },
+ {
+  "name": "d4-case8",
+  "dep": "D4",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/d4_case8.conf"
+ },
+ {
+  "name": "d4-case8-swapped",
+  "dep": "D4",
+  "compose": "m11d/inputs/service_min.yaml",
+  "overrides_file": "m11d/inputs/d4_case8.conf",
+  "swap": [
+   "Hardened Scenario",
+   "Hybrid Cloud Scenario"
+  ]
+ },
+ {
+  "name": "d6-F1-container",
+  "dep": "D6",
+  "compose": "fixtures/F1/base.yaml"
+ },
+ {
+  "name": "d6-F1-native",
+  "dep": "D6",
+  "compose": "fixtures/F1/base.yaml",
+  "native": true,
+  "container": false
+ },
+ {
+  "name": "d6-F2-container",
+  "dep": "D6",
+  "compose": "fixtures/F2/base.yaml"
+ },
+ {
+  "name": "d6-F2-native",
+  "dep": "D6",
+  "compose": "fixtures/F2/base.yaml",
+  "native": true,
+  "container": false
+ },
+ {
+  "name": "d6-F3-container",
+  "dep": "D6",
+  "compose": "fixtures/F3/base.yaml"
+ },
+ {
+  "name": "d6-F3-native",
+  "dep": "D6",
+  "compose": "fixtures/F3/base.yaml",
+  "native": true,
+  "container": false
+ },
+ {
+  "name": "d6-F4-container",
+  "dep": "D6",
+  "compose": "fixtures/F4/base.yaml"
+ },
+ {
+  "name": "d6-F4-native",
+  "dep": "D6",
+  "compose": "fixtures/F4/base.yaml",
+  "native": true,
+  "container": false
+ },
+ {
+  "name": "d6-F5-container",
+  "dep": "D6",
+  "compose": "fixtures/F5/base.yaml"
+ },
+ {
+  "name": "d6-F5-native",
+  "dep": "D6",
+  "compose": "fixtures/F5/base.yaml",
+  "native": true,
+  "container": false
+ },
+ {
+  "name": "d6-cwd-root",
+  "dep": "D6",
+  "compose": "q11/fixtures/F4/base.yaml",
+  "cwd": "/",
+  "relative_container": true,
+  "env": {
+   "PYTHONPATH": "/app"
+  }
+ },
+ {
+  "name": "d6-cwd-fixture",
+  "dep": "D6",
+  "compose": "base.yaml",
+  "cwd": "/q11/fixtures/F4",
+  "relative_container": true,
+  "env": {
+   "PYTHONPATH": "/app"
+  }
+ },
+ {
+  "name": "d6-lc-all-c",
+  "dep": "D6",
+  "compose": "fixtures/F4/base.yaml",
+  "env": {
+   "LC_ALL": "C",
+   "LANG": "C"
+  }
+ },
+ {
+  "name": "d6-tz",
+  "dep": "D6",
+  "compose": "fixtures/F4/base.yaml",
+  "env": {
+   "TZ": "Asia/Tokyo"
+  }
+ },
+ {
+  "name": "d6-bom-container",
+  "dep": "D6",
+  "compose": "m11d/inputs/d6_bom.yaml"
+ },
+ {
+  "name": "d6-bom-native",
+  "dep": "D6",
+  "compose": "m11d/inputs/d6_bom.yaml",
+  "native": true,
+  "container": false
+ }
+]

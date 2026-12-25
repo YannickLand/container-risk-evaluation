@@ -1,0 +1,4 @@
+include: [wrapper.yaml]
+services:
+  baseline:
+    image: alpine:3.20

@@ -1,0 +1,22 @@
+x-base1: &base1
+    volumes: ["data:/data"]
+    labels:
+        org.example.note: stability-check
+services:
+    app:  # trailing note
+        <<: *base1
+        image: "alpine:3.20"
+        user: "10001:10001"
+        read_only: true
+        cap_drop: [ALL]
+        security_opt: ["no-new-privileges:true"]
+        networks: [backend]
+        # note 9
+        expose: ["8080"]
+        tmpfs: [/tmp]
+networks:
+    backend:
+        internal: true
+# note 9
+volumes:  # trailing note
+    data: {}

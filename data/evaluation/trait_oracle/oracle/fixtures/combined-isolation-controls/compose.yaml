@@ -1,0 +1,12 @@
+services:
+  app:
+    image: alpine:3.20
+    read_only: true
+    user: "1001"
+    cap_drop: [ALL]
+    cgroup: private
+    networks: [net]
+    expose: [8080]
+networks:
+  net:
+    internal: true

@@ -1,0 +1,9 @@
+services:
+  app:
+    image: alpine:3.20
+    extends:
+      service: template
+    cap_add: [CHOWN, SYS_PTRACE]
+  template:
+    image: alpine:3.20
+    cap_add: [SYS_PTRACE]

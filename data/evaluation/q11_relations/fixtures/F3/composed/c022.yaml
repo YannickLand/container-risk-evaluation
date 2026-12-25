@@ -1,0 +1,24 @@
+services:
+  tool:
+    cgroup: host
+    image: "alpine:3.20"
+    devices:
+    - "/dev/sda:/dev/xvda"
+    stop_grace_period: "20s"
+    ipc: host
+    network_mode: host
+    cap_add:
+    - CAP_NET_BIND_SERVICE
+    - syS_MODUle
+    - CAP_SYS_ADMIN
+    - CAP_SYS_PTRACE
+    - NET_ADMIN
+    uts: host
+    privileged: true
+    pid: host
+    volumes:
+    - "/etc:/host_etc:ro"
+    - "/:/host"
+    - "/var/run/docker.sock:/var/run/docker.sock"
+    sysctls:
+      net.core.somaxconn: "1024"

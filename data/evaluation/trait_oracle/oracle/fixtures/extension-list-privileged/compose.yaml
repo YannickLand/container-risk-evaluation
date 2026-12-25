@@ -1,0 +1,7 @@
+x-settings: &settings
+  privileged: true
+x-image: &image
+  image: alpine:3.20
+services:
+  app:
+    <<: [*settings, *image]

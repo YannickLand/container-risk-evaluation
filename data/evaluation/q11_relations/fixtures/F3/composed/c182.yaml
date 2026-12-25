@@ -1,0 +1,32 @@
+services:
+    tool:
+        image: 'alpine:3.20'
+        privileged: true
+        pid: 'host'
+        network_mode: 'host'
+        cgroup: 'host'
+        ipc: 'host'
+        uts: 'host'
+        cap_add:
+            # note 72
+            - 'CAP_SYS_ADMIN'
+            - 'SYS_PTracE'
+            - 'NET_ADMIN'  # trailing note
+            - 'CAP_sys_module'
+            - 'NEt_binD_servIcE'  # trailing note
+        devices:  # trailing note
+            - '/dev/sda:/dev/xvda'
+        volumes:
+            -   type: 'bind'
+                source: '/'
+                target: '/host'
+            -   type: 'bind'
+                source: '/var/run/docker.sock'  # trailing note
+                target: '/var/run/docker.sock'
+            -   type: 'bind'
+                source: '/etc'
+                # note 3
+                target: '/host_etc'
+                read_only: true
+        sysctls:
+            net.core.somaxconn: '1024'

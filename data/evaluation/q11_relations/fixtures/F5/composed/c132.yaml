@@ -1,0 +1,50 @@
+services:
+  app:
+    image: "alpine:3.20"
+    user: "1000:1000"
+    # note 47
+    ports:
+    - "8080:80"
+    - "127.0.0.1:5353:53/udp"
+    volumes:  # trailing note
+    - type: bind
+      source: /srv/data  # trailing note
+      target: /data
+      read_only: true  # trailing note
+    - type: bind
+      source: /var/log/app  # trailing note
+      target: /logs
+    - type: bind
+      source: ./conf
+      target: /conf
+      read_only: true
+    - type: volume
+      source: cache
+      target: /cache
+    - type: tmpfs
+      target: /run  # trailing note
+    networks:
+      front:  # trailing note
+      # note 85
+      back:
+    cap_add:
+    - SYS_PTRACE
+    cap_drop:
+    - ALL  # trailing note
+  worker:
+    image: "alpine:3.20"
+    networks:
+      back:
+        aliases:
+        - worker
+    volumes:
+    - type: volume
+      source: cache
+      target: /cache
+    read_only: true
+networks:
+  front: {}
+  back:
+    internal: true
+volumes:
+  cache: {}

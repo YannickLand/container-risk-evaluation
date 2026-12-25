@@ -1,0 +1,638 @@
+{
+ "environment": {
+  "export_sha256": {
+   "risk_export.jsonld": "61ca1046a65c40e17d063ae1fb4eb21b60d1629ffa6d7bcead1af029bb2ef84a",
+   "rule_export.jsonld": "268ec16cc0f53a15ee0d73649b051f111298c67191666e802a22801321a26798"
+  },
+  "python": "3.12.16 (main, Nov 24 2026, 05:00:06) [GCC 14.2.0]"
+ },
+ "export_check": {
+  "risk_export_matches_calculator_input_source": true,
+  "rule_export_matches_calculator_input_source": true
+ },
+ "m11a": {
+  "F1": {
+   "distinct_content": 1,
+   "distinct_raw": 1,
+   "failed": 0,
+   "runs": 5
+  },
+  "F2": {
+   "distinct_content": 1,
+   "distinct_raw": 1,
+   "failed": 0,
+   "runs": 5
+  },
+  "F3": {
+   "distinct_content": 1,
+   "distinct_raw": 1,
+   "failed": 0,
+   "runs": 5
+  },
+  "F4": {
+   "distinct_content": 1,
+   "distinct_raw": 1,
+   "failed": 0,
+   "runs": 5
+  },
+  "F5": {
+   "distinct_content": 1,
+   "distinct_raw": 1,
+   "failed": 0,
+   "runs": 5
+  },
+  "F6": {
+   "distinct_content": 1,
+   "distinct_raw": 1,
+   "failed": 0,
+   "runs": 5
+  }
+ },
+ "m11b": {
+  "composed_by_relation": {
+   "A1": {
+    "identical": 477
+   },
+   "A2": {
+    "identical": 345
+   },
+   "A3": {
+    "identical": 306
+   },
+   "A4": {
+    "identical": 291
+   },
+   "A5": {
+    "identical": 276
+   },
+   "A7": {
+    "identical": 395
+   },
+   "A8": {
+    "identical": 816
+   },
+   "A9": {
+    "identical": 422
+   },
+   "B1": {
+    "identical": 448
+   }
+  },
+  "failed_runs": [],
+  "probe_A4r": {
+   "different": 3
+  },
+  "provenance_same": {
+   "different|single": 3,
+   "same|composed": 1200,
+   "same|single": 109
+  },
+  "single": {
+   "A1": {
+    "identical": 18
+   },
+   "A2": {
+    "identical": 14
+   },
+   "A3": {
+    "identical": 7
+   },
+   "A4": {
+    "identical": 4
+   },
+   "A5": {
+    "identical": 4
+   },
+   "A7": {
+    "identical": 16
+   },
+   "A8": {
+    "identical": 18
+   },
+   "A9": {
+    "identical": 10
+   },
+   "B1": {
+    "identical": 18
+   }
+  }
+ },
+ "m11b_deviations": [
+  {
+   "base": "F4",
+   "diff": {
+    "db": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    }
+   },
+   "id": "F4-single-A4r-0",
+   "outcome": "different",
+   "reference_verdict": "identical-after-empty-option-normalisation",
+   "relations": [
+    "A4r"
+   ]
+  },
+  {
+   "base": "F5",
+   "diff": {
+    "app": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    }
+   },
+   "id": "F5-single-A4r-0",
+   "outcome": "different",
+   "reference_verdict": "identical-after-empty-option-normalisation",
+   "relations": [
+    "A4r"
+   ]
+  },
+  {
+   "base": "F6",
+   "diff": {
+    "collector": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    },
+    "elasticsearch": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    },
+    "logstash": {
+     "traits": {
+      "only_base": [
+       "named_volume"
+      ],
+      "only_variant": []
+     }
+    },
+    "master-plc": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    },
+    "scada": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    },
+    "slave-plc-1": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    },
+    "slave-plc-2": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    },
+    "slave-plc-3": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    },
+    "zeek": {
+     "traits": {
+      "only_base": [],
+      "only_variant": []
+     }
+    }
+   },
+   "id": "F6-single-A4r-0",
+   "outcome": "different",
+   "reference_verdict": "identical-after-empty-option-normalisation",
+   "relations": [
+    "A4r"
+   ]
+  }
+ ],
+ "m11c": [
+  {
+   "a": "privileged-false",
+   "action_set_ok": false,
+   "b": "privileged-true",
+   "changed_components_in_tool": [
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "privileged_flag"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "cap_add_CAP_AUDIT_CONTROL",
+    "cap_add_CAP_AUDIT_READ",
+    "cap_add_CAP_BLOCK_SUSPEND",
+    "cap_add_CAP_BPF",
+    "cap_add_CAP_CHECKPOINT_RESTORE",
+    "cap_add_CAP_DAC_READ_SEARCH",
+    "cap_add_CAP_IPC_LOCK",
+    "cap_add_CAP_IPC_OWNER",
+    "cap_add_CAP_LEASE",
+    "cap_add_CAP_LINUX_IMMUTABLE",
+    "cap_add_CAP_MAC_ADMIN",
+    "cap_add_CAP_MAC_OVERRIDE",
+    "cap_add_CAP_NET_ADMIN",
+    "cap_add_CAP_NET_BROADCAST",
+    "cap_add_CAP_PERFMON",
+    "cap_add_CAP_SYSLOG",
+    "cap_add_CAP_SYS_ADMIN",
+    "cap_add_CAP_SYS_BOOT",
+    "cap_add_CAP_SYS_MODULE",
+    "cap_add_CAP_SYS_NICE",
+    "cap_add_CAP_SYS_PACCT",
+    "cap_add_CAP_SYS_PTRACE",
+    "cap_add_CAP_SYS_RAWIO",
+    "cap_add_CAP_SYS_RESOURCE",
+    "cap_add_CAP_SYS_TIME",
+    "cap_add_CAP_SYS_TTY_CONFIG",
+    "cap_add_CAP_WAKE_ALARM",
+    "privileged_flag"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "privileged",
+   "states_ok": false,
+   "trait_delta_ok": false
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": true,
+   "b": "pid-host",
+   "changed_components_in_tool": [
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "host_pid"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "host_pid"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "pid: host",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": true,
+   "b": "cgroup-host",
+   "changed_components_in_tool": [
+    "actions",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "host_cgroup"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "host_cgroup"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "cgroup: host",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": false,
+   "b": "network-mode-host",
+   "changed_components_in_tool": [
+    "actions",
+    "states",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "host_network"
+   ],
+   "observed_removed": [
+    "external_network"
+   ],
+   "predicted_added": [
+    "host_network"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "network_mode: host",
+   "states_ok": false,
+   "trait_delta_ok": false
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": true,
+   "b": "cap-add-sys-ptrace-bare",
+   "changed_components_in_tool": [
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "cap_add_CAP_SYS_PTRACE"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "cap_add_CAP_SYS_PTRACE"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "cap_add SYS_PTRACE",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": true,
+   "b": "cap-add-net-admin-bare",
+   "changed_components_in_tool": [
+    "states",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "cap_add_CAP_NET_ADMIN"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "cap_add_CAP_NET_ADMIN"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "cap_add NET_ADMIN",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": true,
+   "b": "cap-add-sys-admin-bare",
+   "changed_components_in_tool": [
+    "actions",
+    "states",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "cap_add_CAP_SYS_ADMIN"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "cap_add_CAP_SYS_ADMIN"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "cap_add SYS_ADMIN",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": true,
+   "b": "cap-add-sys-module-bare",
+   "changed_components_in_tool": [
+    "actions",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 1,
+   "observed_added": [
+    "cap_add_CAP_SYS_MODULE"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "cap_add_CAP_SYS_MODULE"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "cap_add SYS_MODULE",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": true,
+   "b": "cap-drop-default-subset",
+   "changed_components_in_tool": [
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [],
+   "observed_removed": [
+    "cap_add_CAP_CHOWN",
+    "cap_add_CAP_NET_RAW"
+   ],
+   "predicted_added": [],
+   "predicted_removed": [
+    "cap_add_CAP_CHOWN",
+    "cap_add_CAP_NET_RAW"
+   ],
+   "scenario_ok": true,
+   "setting": "cap_drop of default capabilities (CHOWN, NET_RAW)",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": true,
+   "b": "cap-drop-all-upper",
+   "changed_components_in_tool": [
+    "actions",
+    "scenario",
+    "states",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "cap_drop_all"
+   ],
+   "observed_removed": [
+    "cap_add_CAP_AUDIT_WRITE",
+    "cap_add_CAP_CHOWN",
+    "cap_add_CAP_DAC_OVERRIDE",
+    "cap_add_CAP_FOWNER",
+    "cap_add_CAP_FSETID",
+    "cap_add_CAP_KILL",
+    "cap_add_CAP_MKNOD",
+    "cap_add_CAP_NET_BIND_SERVICE",
+    "cap_add_CAP_NET_RAW",
+    "cap_add_CAP_SETFCAP",
+    "cap_add_CAP_SETGID",
+    "cap_add_CAP_SETPCAP",
+    "cap_add_CAP_SETUID",
+    "cap_add_CAP_SYS_CHROOT"
+   ],
+   "predicted_added": [
+    "cap_drop_all"
+   ],
+   "predicted_removed": [
+    "cap_add_CAP_AUDIT_WRITE",
+    "cap_add_CAP_CHOWN",
+    "cap_add_CAP_DAC_OVERRIDE",
+    "cap_add_CAP_FOWNER",
+    "cap_add_CAP_FSETID",
+    "cap_add_CAP_KILL",
+    "cap_add_CAP_MKNOD",
+    "cap_add_CAP_NET_BIND_SERVICE",
+    "cap_add_CAP_NET_RAW",
+    "cap_add_CAP_SETFCAP",
+    "cap_add_CAP_SETGID",
+    "cap_add_CAP_SETPCAP",
+    "cap_add_CAP_SETUID",
+    "cap_add_CAP_SYS_CHROOT"
+   ],
+   "scenario_ok": true,
+   "setting": "cap_drop ALL",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "read-only-false",
+   "action_set_ok": true,
+   "b": "read-only-true",
+   "changed_components_in_tool": [
+    "states",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "read_only_filesystem"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "read_only_filesystem"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "read_only",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "user-root-id",
+   "action_set_ok": true,
+   "b": "user-uid",
+   "changed_components_in_tool": [
+    "actions",
+    "scenario",
+    "states",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "non-root_user"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "non-root_user"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "user",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "image-bare",
+   "action_set_ok": true,
+   "b": "volume-bind-absolute",
+   "changed_components_in_tool": [
+    "actions",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "privileged_host_volume"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "privileged_host_volume"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "absolute bind volume",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "ports-short-threshold-1024",
+   "action_set_ok": true,
+   "b": "ports-short-threshold-1023",
+   "changed_components_in_tool": [
+    "actions",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "privileged_port"
+   ],
+   "observed_removed": [],
+   "predicted_added": [
+    "privileged_port"
+   ],
+   "predicted_removed": [],
+   "scenario_ok": true,
+   "setting": "published port at 1024 versus 1023",
+   "states_ok": true,
+   "trait_delta_ok": true
+  },
+  {
+   "a": "networks-internal-false",
+   "action_set_ok": true,
+   "b": "networks-internal-true",
+   "changed_components_in_tool": [
+    "actions",
+    "states",
+    "traits"
+   ],
+   "impact_content_ok": true,
+   "impacts_not_reported_by_tool": 0,
+   "observed_added": [
+    "internal_network"
+   ],
+   "observed_removed": [
+    "external_network"
+   ],
+   "predicted_added": [
+    "internal_network"
+   ],
+   "predicted_removed": [
+    "external_network"
+   ],
+   "scenario_ok": true,
+   "setting": "network internal",
+   "states_ok": true,
+   "trait_delta_ok": true
+  }
+ ]
+}

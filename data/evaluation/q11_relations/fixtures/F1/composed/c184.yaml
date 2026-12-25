@@ -1,0 +1,24 @@
+x-base1: &base1
+  cgroup: 'host'
+  cap_drop:
+  - 'ALL'
+networks:
+  reverse-proxy:
+    external: true
+version: '3.8'
+services:
+  analyzer:
+    <<: *base1
+    networks:
+    - 'reverse-proxy'
+    cap_add:
+    - 'SYS_PTRACE'
+    image: 'analyzer:latest'
+    user: '1001:1001'
+    volumes:
+    - type: 'bind'
+      source: '/var'
+      target: '/host-var'
+    ports:
+    - '3000:3000'
+    pid: 'host'

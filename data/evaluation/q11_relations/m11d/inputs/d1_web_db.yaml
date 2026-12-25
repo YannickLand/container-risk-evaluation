@@ -1,0 +1,5 @@
+services:
+  web:
+    image: alpine:3.20
+  db:
+    image: alpine:3.20

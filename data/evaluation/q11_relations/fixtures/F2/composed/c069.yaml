@@ -1,0 +1,24 @@
+x-base1: &base1  # trailing note
+    cap_drop: [CAP_all]  # trailing note
+    # note 72
+    stop_grace_period: "20s"
+version: "3.8"
+services:  # trailing note
+    app:
+        <<: *base1
+        image: "alpine:3.20"
+        user: "10001:10001"
+        read_only: true
+        security_opt: ["no-new-privileges:true"]
+        networks: [backend]
+        expose: ["8080"]
+        tmpfs: [/tmp]
+        # note 7
+        volumes: ["data:/data"]
+networks:
+    # note 7
+    backend:
+        internal: true  # trailing note
+# note 1
+volumes:
+    data: {}

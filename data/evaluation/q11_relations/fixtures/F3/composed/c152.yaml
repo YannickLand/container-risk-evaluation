@@ -1,0 +1,29 @@
+services:
+    tool:
+        privileged: true
+        sysctls:
+            net.core.somaxconn: "1024"
+        ipc: host
+        image: "alpine:3.20"  # trailing note
+        uts: host
+        devices:
+        - "/dev/sda:/dev/xvda"
+        volumes:
+        # note 18
+        - "/var/run/docker.sock:/var/run/docker.sock"  # trailing note
+        - "/:/host"
+        - "/etc:/host_etc:ro"
+        cap_add:  # trailing note
+        # note 77
+        - SYS_MODULE
+        - SYS_ADMIN
+        - SYS_PTRACE  # trailing note
+        - NET_ADMIN
+        - NET_BIND_SERVICE
+        cgroup: host
+        network_mode: host
+        pid: host
+        logging:
+            driver: json-file
+            options:
+                max-size: "10m"

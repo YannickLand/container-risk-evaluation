@@ -1,0 +1,7 @@
+services:
+  app:
+    image: alpine:3.20
+    network_mode: service:peer
+  peer:
+    image: alpine:3.20
+    network_mode: none

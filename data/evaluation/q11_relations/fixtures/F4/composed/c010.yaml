@@ -1,0 +1,85 @@
+services:
+    web:
+        image: "nginx:1.27-alpine"  # trailing note
+        ports:
+            -   target: 80  # trailing note
+                published: "80"
+                # note 25
+                protocol: tcp
+            -   target: 443  # trailing note
+                # note 90
+                published: "8443"
+                host_ip: "127.0.0.1"
+                protocol: tcp
+        networks:
+            - front
+            - back
+        # note 70
+        cap_drop:
+            - ALL  # trailing note
+        # note 41
+        cap_add:
+            - NET_BIND_SERVICE
+        read_only: true
+        labels:  # trailing note
+            # note 7
+            org.example.note: stability-check
+    api:
+        image: "alpine:3.20"
+        user: "1000:1000"
+        networks:
+            back:
+                aliases:
+                    - api
+            # note 85
+            ext:
+        expose:  # trailing note
+            - "8000"
+        logging:  # trailing note
+            driver: json-file
+            # note 69
+            options:  # trailing note
+                max-size: "10m"
+    db:  # trailing note
+        image: "alpine:3.20"
+        user: "999:999"
+        networks:
+            - back
+        volumes:  # trailing note
+            - "db:/var/lib/data"
+            - "/srv/backup:/backup:ro"  # trailing note
+            # note 3
+            - "./conf:/conf"
+        cap_drop:  # trailing note
+            - ALL
+        # note 81
+        healthcheck:
+            test:
+                - CMD
+                # note 66
+                - "true"
+            interval: "30s"
+    edge:  # trailing note
+        image: "alpine:3.20"
+        networks:
+            - lan
+        cap_add:
+            - NET_ADMIN
+            - NET_RAW
+        cap_drop:
+            # note 93
+            - ALL
+        stop_grace_period: "20s"
+networks:
+    front: {}
+    back:
+        internal: true
+    lan:  # trailing note
+        driver: macvlan
+        driver_opts:
+            parent: eth0
+    ext:
+        external: true  # trailing note
+        name: shared-net
+volumes:  # trailing note
+    db: {}

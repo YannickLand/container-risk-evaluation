@@ -1,0 +1,22 @@
+networks:
+  backend:
+    internal: true
+volumes:
+  data: {}
+services:
+  app:
+    read_only: true
+    cap_drop:
+    - ALL
+    expose:
+    - "8080"
+    user: "10001:10001"
+    security_opt:
+    - "no-new-privileges:true"
+    image: "alpine:3.20"
+    volumes:
+    - "data:/data"
+    tmpfs:
+    - /tmp
+    networks:
+    - backend

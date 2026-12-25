@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+    analyzer:
+        volumes: ["/var:/host-var"]  # trailing note
+        container_name: analyzer-ctr
+        image: "analyzer:latest"  # trailing note
+        pid: host
+        ports: [{target: 3000, published: "3000"}]
+        cap_add: [sys_ptrace]
+        cgroup: host
+        cap_drop: [CAP_AlL]
+        networks: [reverse-proxy]  # trailing note
+        # note 53
+        user: "1001:1001"  # trailing note
+networks:
+    reverse-proxy:
+        external: true

@@ -1,0 +1,12 @@
+services:
+  app:
+    image: alpine:3.20
+    configs:
+      - source: data
+        target: /fixture-resource
+        uid: "103"
+        gid: "103"
+        mode: 0440
+configs:
+  data:
+    external: true

@@ -1,0 +1,397 @@
+\section{Container Security Risk Assumptions (Full Table)}\label{app:csro_assumptions}
+The following table contains the full set of container security assumptions that were curated for the \textit{Container Security Risk Ontology (CSRO)}~\cite{landeckYannickLandCSRO2025}.
+Each row lists the assumption identifier, its category, a short description, and the combined source references used during curation.
+The table is provided to support reproducibility of the ontology instantiation and to enable inspection of the trait--assumption mappings used in the chapter examples.
+
+\paragraph{Category abbreviations:}
+\begin{itemize}
+\item IMG: Container Image Security
+\item RTS: Runtime Security
+\item AUTH: Authentication \& Access
+\item NET: Network Security
+\item SCM: Secrets \& Config Management
+\item HIS: Host \& Infrastructure Security
+\item MON: Monitoring, Detection \& Response
+\item CIC: CI/CD \& Supply Chain
+\item CRM: Compliance \& Risk Management
+\end{itemize}
+
+\paragraph{Source abbreviations:}
+\begin{itemize}
+\item NIST: NIST SP 800-190 (Application Container Security Guide)~\cite{souppayaApplicationContainerSecurity2017}
+\item CIS: CIS Docker Benchmark~\cite{centerforinternetsecurityCISDockerBenchmark2024}
+\item OWASP T10: OWASP Docker Top 10~\cite{OWASPDockerTop}
+\item OWASP CS: OWASP Docker Security Cheat Sheet~\cite{DockerSecurityOWASP}
+\end{itemize}
+
+\begingroup\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.08\textwidth}>{\raggedright\arraybackslash}p{0.18\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}>{\raggedright\arraybackslash}p{0.32\textwidth}@{}}
+\caption{Full list of container security assumptions and sources in \textit{CSRO}.}\label{tab:csro_assumptions_full}\\
+\toprule
+\textbf{ID} & \textbf{Category} & \textbf{Assumption Description} & \textbf{Sources} \\
+\midrule
+\endfirsthead
+\caption[]{Full list of container security assumptions and sources in \textit{CSRO} (continued).}\\
+\toprule
+\textbf{ID} & \textbf{Category} & \textbf{Assumption Description} & \textbf{Sources} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+IMG-1 & Container Image Security & App images are scanned for vulnerabilities & §4.1.1 NIST, §4.4 CIS, \#9, \#13 OWASP CS \\
+IMG-2 & Container Image Security & App uses minimal base images & §4.1.2 NIST, §4.3 CIS, D04 OWASP T10 \\
+IMG-3 & Container Image Security & App images are signed and verified & §4.1.5 NIST, §4.2, §4.5 CIS, D08 OWASP T10, \#13 OWASP CS \\
+IMG-4 & Container Image Security & Dockerfiles of the app pin the base image version & §4.2.2 NIST, §6.1 CIS, \#9 OWASP CS \\
+IMG-5 & Container Image Security & App images are rebuilt and updated regularly & §4.1.1 NIST, §4.4, §5.28 CIS, D02 OWASP T10 \\
+IMG-6 & Container Image Security & Device orchestration only uses trusted image registries & §4.2 NIST, §2.5, §4.5 CIS, D08 OWASP T10, \#13 OWASP CS \\
+RTS-1 & Runtime Security & App containers are run as non-root user & §4.1.2 NIST, §4.1, §5.24, §5.31 CIS, D01 OWASP T10, \#2, \#9, \#11 OWASP CS \\
+RTS-2 & Runtime Security & App containers use read-only file systems & §4.4.4 NIST, §5.13 CIS, D09 OWASP T10, \#8 OWASP CS \\
+RTS-3 & Runtime Security & App containers are deployed with minimal Linux capabilities & §4.4.3 NIST, §4.8, §5.4 CIS, D04 OWASP T10, \#3 OWASP CS \\
+RTS-4 & Runtime Security & Seccomp is implemented on the device & §4.4.3 NIST, §2.17, §5.22 CIS, D04 OWASP T10, \#6 OWASP CS \\
+RTS-5 & Runtime Security & AppArmor is implemented on the device & §4.4.3 NIST, §5.2 CIS, D04 OWASP T10, \#6 OWASP CS \\
+RTS-6 & Runtime Security & SELinux is implemented on the device & §4.4.3 NIST, §5.3 CIS, D04 OWASP T10, \#6 OWASP CS \\
+RTS-7 & Runtime Security & App containers have minimal access to host resources & §4.4.3 NIST, §5.6, §5.10, §5.11, §5.12, §5.16, §5.17, §5.18, §5.21, §5.25, §5.31 CIS, D07 OWASP T10, \#7, \#11 OWASP CS \\
+AUTH-1 & Authentication \& Access & Authentication for exposed container APIs is enforced & §4.3.2 NIST, §2.7 CIS, D04 OWASP T10 \\
+AUTH-2 & Authentication \& Access & Role-based access control is used for orchestration and container management & §4.3.1 NIST, §2.12 CIS \\
+AUTH-3 & Authentication \& Access & Access to container management interfaces (e.g.\ Docker socket) is restricted & §4.3.1 NIST, §3.3, §3.4, §3.23, §3.24, §5.32 CIS, \#1 OWASP CS \\
+NET-1 & Network Security & App container networks are segmented & §4.3.3 NIST, §5.10, §5.30 CIS, D03 OWASP T10, \#5 OWASP CS \\
+NET-2 & Network Security & Host-level firewall rules and network policies are applied & §2.2, §5.14 CIS, D03 OWASP T10, \#5 OWASP CS \\
+NET-3 & Network Security & Inter-container communication is encrypted & §4.3.3 NIST, §7.3 CIS \\
+NET-4 & Network Security & Ingress/egress controls for containers are implemented & §4.4.2 NIST, §2.2, §5.14 CIS, D03, D04 OWASP T10 \\
+SCM-1 & Secrets \& Config Management & Secure secrets management tools (e.g.\ vaults or secrets manager) are used & §4.1.4 NIST, §7.4 CIS, D06 OWASP T10, \#12 OWASP CS \\
+SCM-2 & Secrets \& Config Management & Apps do not contain any hardcoded secrets & §4.1.4 NIST, §4.10 CIS, D06 OWASP T10, \#12 OWASP CS \\
+SCM-3 & Secrets \& Config Management & Secrets at rest and in transit are encrypted & §4.1.4 NIST, D06 OWASP T10, \#12 OWASP CS \\
+SCM-4 & Secrets \& Config Management & Automatic secret rotation and revocation policies are implemented & §4.1.4 NIST, §7.6, §7.7, §7.8 CIS \\
+HIS-1 & Host \& Infrastructure Security & The container runtime on the host device is up to date & §4.5.3 NIST, §1.2.2 CIS, D02 OWASP T10, \#0 OWASP CS \\
+HIS-2 & Host \& Infrastructure Security & The host device is deployed as an immutable infrastructure (e.g.\ read-only file system) & §4.5.3 NIST, D09 OWASP T10, \#8 OWASP CS \\
+HIS-3 & Host \& Infrastructure Security & The host device is monitored for unauthorized changes & §4.5.5 NIST \\
+MON-1 & Monitoring, Detection \& Response & Container-level logging is enabled & §4.4.4 NIST, §1.1, §2.3 CIS, D10 OWASP T10, \#10 OWASP CS \\
+MON-2 & Monitoring, Detection \& Response & Processes on the host device are monitored for anomalous behavior & §4.4.4 NIST \\
+MON-3 & Monitoring, Detection \& Response & Runtime security tools (e.g.\ Falco, Trivy) are used & §4.4.4 NIST, §2.17, §5.2, §5.3, §5.22 CIS \\
+MON-4 & Monitoring, Detection \& Response & Incident response procedures are implemented & §4.4.4 NIST, §4.6, §5.27 CIS \\
+MON-5 & Monitoring, Detection \& Response & Logs are centralized and protected & §4.4.4 NIST, §2.13 CIS, D10 OWASP T10 \\
+MON-6 & Monitoring, Detection \& Response & Decoy containers (honeypots) are deployed on the device to detect malicious activity & §4.4.4 NIST \\
+MON-7 & Monitoring, Detection \& Response & Container API calls and orchestration events are monitored for anomalies & §4.4.4 NIST \\
+MON-8 & Monitoring, Detection \& Response & Alerts are triggered for unauthorized access attempts to container registries or APIs & §4.4.4 NIST \\
+CIC-1 & CI/CD \& Supply Chain & The CI/CD pipeline for the app is secured (regarding code repositories, build environments, secrets, vulnerabilities, signing, auditing ...) & \#13 OWASP CS \\
+CIC-2 & CI/CD \& Supply Chain & SBOMs are used for the app to track code dependencies & \#13 OWASP CS \\
+CIC-3 & CI/CD \& Supply Chain & Code reviews and automated testing of the app are enforced & \#9 OWASP CS \\
+CIC-4 & CI/CD \& Supply Chain & Third-party components used by the app are validated & §4.1.5 NIST, §4.11 CIS, D04 OWASP T10, \#13 OWASP CS \\
+CIC-5 & CI/CD \& Supply Chain & The CI/CD pipeline for the app enables reproducible builds & §4.7 CIS \\
+CIC-6 & CI/CD \& Supply Chain & Apps for development and production are not deployed in the same environment & §4.4.5 NIST, D05 OWASP T10 \\
+CRM-1 & Compliance \& Risk Management & Regular risk assessments of apps and host devices are performed & §6 NIST \\
+CRM-2 & Compliance \& Risk Management & The operation's asset inventory is maintained & §6 NIST \\
+CRM-3 & Compliance \& Risk Management & Container security policies along the app lifecycle are documented and enforced & §4.1.2, §4.3.1, §4.4.3, §6 NIST, §2.17, §5.2, §5.3, §5.22 CIS, \#5 OWASP CS \\
+CRM-4 & Compliance \& Risk Management & Periodic audits and reviews of apps and host devices are conducted & §4.1.2, §4.3.1, §4.4.3 NIST \\
+\end{longtable}
+\endgroup
+
+\section{CSRO Impacts and Context Scenarios}\label{app:csro_impacts_scenarios}
+This appendix lists the 16 impacts and the 22 context scenarios instantiated in CSRO~\cite{landeckYannickLandCSRO2025}, which Chapter~\ref{chapter:method_application} summarises.
+Table~\ref{tab:method_application_impacts} gives each impact with its assigned impact rating and the corresponding risk, and Table~\ref{tab:method_application_scenarios} gives each context scenario with its description in CSRO.
+
+\begin{table}[htbp]
+	\centering
+	\small
+	\caption{Impacts, ratings, and corresponding risks instantiated in CSRO.}
+	\label{tab:method_application_impacts}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 32] Q[l, 18] Q[l, 50]},
+			row{1} = {font=\bfseries},
+			rowsep = 2pt,
+			colsep = 4pt,
+		}
+		\toprule
+		Impact & Impact rating & Corresponding risk \\
+		\midrule
+		Compromised Container Process & Critical & Compromised Container Process Risk \\
+		Compute Resource Theft & Moderate & Resource Misuse Risk \\
+		Container Escape Impact & Disastrous & Host Compromise Risk \\
+		Firewall Integrity Violation & Critical & Network Security Controls Removal Risk \\
+		Host Process Information Disclosure & Moderate & System Information Exposure Risk \\
+		Host Process Manipulation & Disastrous & Host Process Manipulation Risk \\
+		Host System Files Exposed & Moderate & Host System Files Exposed Risk \\
+		Kernel Integrity Compromise & Disastrous & System Integrity Loss Risk \\
+		Layer 2 Traffic Interception & Critical & Network Communication Compromise Risk \\
+		Network Segmentation Bypass & Critical & Network Isolation Breach Risk \\
+		OT System Compromise & Disastrous & Industrial System Compromise Risk \\
+		Port Hijacking DoS & Moderate & Service Disruption Risk \\
+		Resource Exhaustion DoS & Critical & Service Availability Loss Risk \\
+		Rootkit Persistence & Disastrous & Stealthy Persistence Risk \\
+		Service Impersonation & Critical & Authentication Bypass Risk \\
+		Traffic Interception & Critical & Credential Theft Risk \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+\begin{table}[htbp]
+	\centering
+	\footnotesize
+	\caption{Context scenarios instantiated in CSRO and their descriptions.}
+	\label{tab:method_application_scenarios}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 30] Q[l, 70]},
+			row{1} = {font=\bfseries},
+			rowsep = 2pt,
+			colsep = 5pt,
+		}
+		\toprule
+		Context scenario & Description in CSRO \\
+		\midrule
+		Air-Gapped Scenario & Air-gapped environment with no external connectivity but potentially outdated images and limited updates \\
+		Balanced Container Security Scenario & Balanced approach with moderate security controls across all categories, typical for mid-sized organizations \\
+		Basic Container Security Scenario & Scenario with only critical security controls implemented, representing minimal viable security \\
+		Basic Scenario & Basic container deployment scenario with minimal security measures implemented. \\
+		CI/CD Security Scenario & Environment with security integrated throughout CI/CD pipeline including automated scanning and policy enforcement \\
+		CIS Compliant Scenario & Scenario following CIS Docker Benchmark recommendations \\
+		Development Scenario & Development environment with minimal security controls for ease of development and debugging \\
+		Edge Computing Scenario & Edge computing deployment with limited central monitoring and physical security constraints \\
+		Hardened Scenario & Hardened container deployment scenario with comprehensive security measures implemented. \\
+		High Risk Scenario & High-risk deployment with most security controls disabled, representing worst-case scenario \\
+		Hybrid Cloud Scenario & Hybrid cloud deployment with varying security controls across on-premises and cloud environments \\
+		Image Security Focused Scenario & Scenario with strong focus on container image security including scanning, signing, and minimal base images \\
+		Microservices Scenario & Microservices architecture with service-to-service authentication but limited runtime protection \\
+		Mixed Scenario & Mixed container deployment scenario with partial security measures implemented to demonstrate medium ratings. \\
+		NIST Compliant Scenario & Scenario following NIST SP 800-190 Application Container Security Guide recommendations \\
+		Network Hardened Scenario & Scenario with strong network security controls including network policies, segmentation, and egress filtering \\
+		OWASP Cheat Sheet Compliant Scenario & Scenario following OWASP Docker Security Cheat Sheet recommendations \\
+		OWASP Top 10 Compliant Scenario & Scenario following OWASP Docker Top 10 security risks mitigation recommendations \\
+		Outdated Containers Scenario & Legacy container deployment with outdated security practices and limited monitoring \\
+		Production Scenario & Production deployment with comprehensive security controls implemented according to best practices \\
+		Rapid Prototype Scenario & Rapid prototyping environment prioritizing speed over security with minimal controls \\
+		Runtime Hardened Scenario & Scenario with strong runtime security controls including AppArmor, Seccomp, and read-only filesystems \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+\section{Scenario Matching and Exposure Calculation for the Running Example}\label{app:example_calculations}
+This appendix lists the comparisons and weights behind the calculations for the running example in Chapter~\ref{chapter:method_application}.
+Table~\ref{tab:example_calculations} gives, for each of the 45 container security assumptions, its state evaluated for the deployment, its state in the selected \textit{Image Security Focused Scenario}, the points assigned to the comparison (cf.\ Table~\ref{tab:method_application_scenario_fit}), and its exposure weight for the Ptrace injection and cgroup denial-of-service techniques.
+The letters S, U, and D denote the states \textit{Satisfied}, \textit{Unknown}, and \textit{Dissatisfied}.
+The points sum to 119.
+Mapping \textit{Satisfied}, \textit{Unknown}, and \textit{Dissatisfied} to scores of 1, 0.5, and 0, the weighted sum of the scenario states is 32.5 out of a total weight of 53 for Ptrace injection and 54 out of 78 for cgroup denial of service.
+
+\begingroup\footnotesize
+\begin{longtable}{@{}lcccrr@{}}
+\caption{Scenario-fit points and exposure weights for the running example.}\label{tab:example_calculations}\\
+\toprule
+\textbf{ID} & \textbf{Deployment} & \textbf{Scenario} & \textbf{Points} & \multicolumn{2}{c}{\textbf{Exposure weight}} \\
+\cmidrule(l){5-6}
+ & \textbf{state} & \textbf{state} & & \textbf{Ptrace injection} & \textbf{Cgroup DoS} \\
+\midrule
+\endfirsthead
+\caption[]{Scenario-fit points and exposure weights for the running example (continued).}\\
+\toprule
+\textbf{ID} & \textbf{Deployment} & \textbf{Scenario} & \textbf{Points} & \multicolumn{2}{c}{\textbf{Exposure weight}} \\
+\cmidrule(l){5-6}
+ & \textbf{state} & \textbf{state} & & \textbf{Ptrace injection} & \textbf{Cgroup DoS} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{6}{r}{\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+IMG-1 & S & S & 3 & 0 & 3 \\
+IMG-2 & S & S & 3 & 0 & 3 \\
+IMG-3 & S & S & 3 & 0 & 3 \\
+IMG-4 & S & S & 3 & 0 & 3 \\
+IMG-5 & S & S & 3 & 0 & 3 \\
+IMG-6 & S & S & 3 & 0 & 3 \\
+RTS-1 & S & U & 2 & 0 & 0 \\
+RTS-2 & U & U & 3 & 0 & 0 \\
+RTS-3 & S & U & 2 & 0 & 0 \\
+RTS-4 & D & U & 2 & 0 & 0 \\
+RTS-5 & U & U & 3 & 0 & 0 \\
+RTS-6 & U & U & 3 & 0 & 0 \\
+RTS-7 & U & U & 3 & 0 & 0 \\
+AUTH-1 & U & U & 3 & 2 & 2 \\
+AUTH-2 & U & U & 3 & 0 & 2 \\
+AUTH-3 & U & U & 3 & 0 & 2 \\
+NET-1 & D & U & 2 & 2 & 2 \\
+NET-2 & D & U & 2 & 2 & 2 \\
+NET-3 & U & U & 3 & 2 & 2 \\
+NET-4 & U & U & 3 & 2 & 2 \\
+SCM-1 & U & S & 1 & 0 & 0 \\
+SCM-2 & U & S & 1 & 0 & 0 \\
+SCM-3 & U & S & 1 & 0 & 0 \\
+SCM-4 & U & S & 1 & 0 & 0 \\
+HIS-1 & U & U & 3 & 0 & 1 \\
+HIS-2 & U & U & 3 & 0 & 2 \\
+HIS-3 & U & U & 3 & 3 & 3 \\
+MON-1 & U & U & 3 & 3 & 3 \\
+MON-2 & U & U & 3 & 3 & 3 \\
+MON-3 & U & U & 3 & 3 & 3 \\
+MON-4 & U & U & 3 & 3 & 3 \\
+MON-5 & U & U & 3 & 3 & 3 \\
+MON-6 & U & U & 3 & 3 & 3 \\
+MON-7 & U & U & 3 & 3 & 3 \\
+MON-8 & U & U & 3 & 3 & 3 \\
+CIC-1 & S & S & 3 & 2 & 2 \\
+CIC-2 & S & S & 3 & 2 & 2 \\
+CIC-3 & S & S & 3 & 2 & 2 \\
+CIC-4 & S & S & 3 & 2 & 2 \\
+CIC-5 & D & S & 0 & 2 & 2 \\
+CIC-6 & S & S & 3 & 2 & 2 \\
+CRM-1 & U & U & 3 & 1 & 1 \\
+CRM-2 & U & U & 3 & 1 & 1 \\
+CRM-3 & U & U & 3 & 1 & 1 \\
+CRM-4 & U & U & 3 & 1 & 1 \\
+\midrule
+Total & & & 119 & 53 & 78 \\
+\end{longtable}
+\endgroup
+
+\section{CSRO Ontology Schema}\label{app:csro_schema}
+This appendix lists the schema of the Container Security Risk Ontology (CSRO)~\cite{landeckYannickLandCSRO2025}, which declares 32 classes, 33 object properties, 10 datatype properties, and one annotation property.
+Table~\ref{tab:csro_schema_classes} lists the classes with their parent class and definition, Table~\ref{tab:csro_schema_object_properties} lists the object properties with their domain, range, and definition, and Table~\ref{tab:csro_schema_datatype_properties} lists the datatype properties.
+Definitions are those given in the ontology; class names are set in small capitals and property names by their identifiers.
+A dash in the parent, domain, or range column denotes that the ontology declares none.
+
+The ontology declares 31 subclass relations, two disjointness axioms, and one inverse-property axiom.
+The first disjointness axiom separates \textsc{Difficulty Level}, \textsc{Exploitability Rating}, \textsc{Exposure Rating}, \textsc{Likelihood}, and \textsc{Risk Level}, and the second separates \textsc{Exploitability Calculation Rule}, \textsc{Exposure Calculation Rule}, \textsc{Likelihood Calculation Rule}, and \textsc{Risk Calculation Rule}.
+The property \texttt{isTreatedBy} is the inverse of \texttt{treats}.
+Two properties declare a union as domain or range: \texttt{isTreatedBy} has the union of \textsc{Attack Action} and \textsc{Risk} as domain, and \texttt{originatesFrom} has the union of \textsc{Container Security Standard} and \textsc{Container Security Standard Section} as range.
+Four object properties declare no domain and four declare no range, and \texttt{hasExploitabilityRating} and \texttt{hasExposureRating} declare neither.
+The ontology imports the D3FEND ontology, from which it uses the ATT\&CK Enterprise technique class.
+Its only own annotation property is \texttt{effectDescription}, which records the rationale of an assumption weight; further annotation properties of common metadata vocabularies describe the ontology itself.
+
+\begingroup\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.42\textwidth}@{}}
+\caption{Classes of the CSRO schema.}\label{tab:csro_schema_classes}\\
+\toprule
+\textbf{Class} & \textbf{Parent class} & \textbf{Definition} \\
+\midrule
+\endfirsthead
+\caption[]{Classes of the CSRO schema (continued).}\\
+\toprule
+\textbf{Class} & \textbf{Parent class} & \textbf{Definition} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\textsc{Container Security Risk Thing} & -- & The root class for all risk assessment concepts in container security. \\
+\textsc{Assumption Category} & \textsc{Container Security Risk Thing} & A category for grouping related security assumptions (e.g.\ Runtime Security, Network Security). \\
+\textsc{Assumption Weight} & \textsc{Container Security Risk Thing} & The weight or effectiveness value of a security assumption in relation to a specific calculation rule. \\
+\textsc{Assumption in Scenario} & \textsc{Container Security Risk Thing} & A specific instance of a security assumption within a context scenario, including its satisfaction state. \\
+\textsc{Attack Action} & \textsc{Container Security Risk Thing} & The application of an attack pattern in a specific context scenario, with dynamically calculated risk assessments. \\
+\textsc{Component} & \textsc{Container Security Risk Thing} & A system component that can be affected by security impacts. \\
+\textsc{Container Artefact} & \textsc{Container Security Risk Thing} & Artefacts that can be analysed to verify container deployment traits and security assumptions. \\
+\textsc{Container Attack Technique} & \textsc{Container Security Risk Thing} & A MITRE ATT\&CK technique adapted and contextualized for container security risk assessment. \\
+\textsc{Container Attack Technique Calculation Rule} & \textsc{Container Security Risk Thing} & A rule for dynamically calculating risk assessment values based on container attack techniques and context scenarios. \\
+\textsc{Container Deployment Trait} & \textsc{Container Security Risk Thing} & A configuration characteristic or setting used in container deployment. \\
+\textsc{Container Security Assumption} & \textsc{Security Assumption} & A security assumption about the operational environment of a container application, derived from standards and best practices. \\
+\textsc{Container Security Guideline} & \textsc{Container Security Risk Thing} & A security guideline or best practice recommendation for container deployments. \\
+\textsc{Container Security Standard} & \textsc{Container Security Risk Thing} & A formal security standard or framework that defines container security requirements. \\
+\textsc{Container Security Standard Section} & \textsc{Container Security Risk Thing} & A specific section, chapter, or control within a container security standard. \\
+\textsc{Context Scenario} & \textsc{Container Security Risk Thing} & A scenario representing a collection of security assumptions with their satisfaction states. Scenarios are independent of specific attacks and represent different security postures. \\
+\textsc{Difficulty Level} & \textsc{Container Security Risk Thing} & The base difficulty level for executing an attack pattern (e.g.\ Low, Medium, High). \\
+\textsc{Docker Compose Setting} & \textsc{Container Artefact} & Configuration settings extracted from Docker Compose files as evidence for container deployment traits. \\
+\textsc{Exploitability Calculation Rule} & \textsc{Container Attack Technique Calculation Rule} & A rule for calculating exploitability ratings based on container attack techniques and security assumptions. \\
+\textsc{Exploitability Rating} & \textsc{Container Security Risk Thing} & A rating indicating the ease of exploitation (e.g.\ Low, Medium, High). \\
+\textsc{Exposure Calculation Rule} & \textsc{Container Attack Technique Calculation Rule} & A rule for calculating exposure ratings based on container attack techniques and security assumptions. \\
+\textsc{Exposure Rating} & \textsc{Container Security Risk Thing} & A rating indicating the level of exposure to attack (e.g.\ Low, Medium, High). \\
+\textsc{Hadolint Dockerfile Rule} & \textsc{Container Artefact} & Dockerfile analysis rules and findings from Hadolint tool as evidence for container image security. \\
+\textsc{Impact} & \textsc{Container Security Risk Thing} & The consequence or effect that results from a security threat being realized. \\
+\textsc{Impact Rating} & \textsc{Container Security Risk Thing} & A rating indicating the severity of security impact (e.g.\ Negligible, Moderate, Critical, Disastrous). \\
+\textsc{Likelihood} & \textsc{Container Security Risk Thing} & A rating indicating the probability of an attack being successful (e.g.\ Very Unlikely, Unlikely, Possible, Likely, Very Likely). \\
+\textsc{Likelihood Calculation Rule} & \textsc{Container Security Risk Thing} & A rule for calculating likelihood ratings from exploitability and exposure ratings. \\
+\textsc{Risk} & \textsc{Container Security Risk Thing} & A potential security risk resulting from the combination of likelihood and impact. \\
+\textsc{Risk Calculation Rule} & \textsc{Container Security Risk Thing} & A rule for calculating overall risk levels from likelihood and impact ratings. \\
+\textsc{Risk Level} & \textsc{Container Security Risk Thing} & The overall risk level calculated from likelihood and impact (e.g.\ Negligible, Minor, Moderate, Significant, Major). \\
+\textsc{Risk Treatment} & \textsc{Container Security Risk Thing} & A strategy or action for mitigating security risks. \\
+\textsc{Satisfaction State} & \textsc{Container Security Risk Thing} & The satisfaction state of a security assumption: satisfied, dissatisfied, or unknown. \\
+\textsc{Security Assumption} & \textsc{Container Security Risk Thing} & A security assumption about the operational environment of a system for security risk assessment. \\
+\end{longtable}
+\endgroup
+
+\begingroup\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.19\textwidth}>{\raggedright\arraybackslash}p{0.21\textwidth}>{\raggedright\arraybackslash}p{0.21\textwidth}>{\raggedright\arraybackslash}p{0.31\textwidth}@{}}
+\caption{Object properties of the CSRO schema.}\label{tab:csro_schema_object_properties}\\
+\toprule
+\textbf{Property} & \textbf{Domain} & \textbf{Range} & \textbf{Definition} \\
+\midrule
+\endfirsthead
+\caption[]{Object properties of the CSRO schema (continued).}\\
+\toprule
+\textbf{Property} & \textbf{Domain} & \textbf{Range} & \textbf{Definition} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{addresses} & \textsc{Risk Treatment} & \textsc{Security Assumption} & Indicates that a risk treatment addresses or implements a specific security assumption. \\
+\texttt{affects} & \textsc{Attack Action} & \textsc{Component} & Indicates what components are affected by an attack action. \\
+\texttt{appliesTechnique} & \textsc{Attack Action} & \textsc{Container Attack Technique} & Indicates that an attack action applies a specific container attack technique. \\
+\texttt{appliesTo} & \textsc{Container Attack Technique Calculation Rule} & -- & Indicates which container attack technique a calculation rule applies to. \\
+\texttt{belongsToCategory} & \textsc{Security Assumption} & \textsc{Assumption Category} & Indicates the category to which a security assumption belongs. \\
+\texttt{belongsToStandard} & \textsc{Container Security Standard Section} & \textsc{Container Security Standard} & Indicates which security standard a section belongs to. \\
+\texttt{causesImpact} & \textsc{Attack Action} & \textsc{Impact} & Indicates the security impact that results from an attack action being successful. \\
+\texttt{forAssumption} & \textsc{Assumption in Scenario} & \textsc{Security Assumption} & Indicates which security assumption an assumption-in-scenario instance refers to. \\
+\texttt{hasBaseDifficulty} & -- & \textsc{Difficulty Level} & Indicates the base difficulty level of executing an attack pattern. \\
+\texttt{hasExploitabilityRating} & -- & -- & Associates an entity with its exploitability rating. \\
+\texttt{hasExposureRating} & -- & -- & Associates an entity with its exposure rating. \\
+\texttt{hasGuideline} & \textsc{Risk Treatment} & \textsc{Container Security Guideline} & Associates a risk treatment with applicable security guidelines. \\
+\texttt{hasImpactRating} & \textsc{Impact} & \textsc{Impact Rating} & Associates an impact with its severity rating. \\
+\texttt{hasLikelihood} & \textsc{Attack Action} & \textsc{Likelihood} & Associates an attack action with its calculated likelihood rating. \\
+\texttt{hasLikelihoodRating} & \textsc{Risk Calculation Rule} & \textsc{Likelihood} & Associates a risk calculation rule with a likelihood rating. \\
+\texttt{hasRiskLevel} & \textsc{Risk} & \textsc{Risk Level} & Associates a risk with its calculated risk level. \\
+\texttt{hasSatisfactionState} & \textsc{Assumption in Scenario} & \textsc{Satisfaction State} & Indicates the satisfaction state of a security assumption within a context scenario. \\
+\texttt{hasWeight} & \textsc{Container Attack Technique Calculation Rule} & \textsc{Assumption Weight} & Associates a calculation rule with assumption weights. \\
+\texttt{includesAssumption} & \textsc{Context Scenario} & \textsc{Assumption in Scenario} & Indicates that a context scenario includes a specific assumption-in-scenario instance. \\
+\texttt{includesComponent} & \textsc{Context Scenario} & \textsc{Component} & Indicates which components are involved in or affected by a context scenario. \\
+\texttt{inContext} & \textsc{Attack Action} & \textsc{Context Scenario} & Indicates the context scenario in which an attack action is evaluated. \\
+\texttt{indicates} & \textsc{Impact} & \textsc{Risk} & Indicates that an impact represents or points to a specific risk. \\
+\texttt{isDerivedFrom} & \textsc{Container Deployment Trait} & \textsc{Container Artefact} & Indicates that a container deployment trait is derived from or verified by specific evidence. \\
+\texttt{isImplementedBy} & \textsc{Risk Treatment} & \textsc{Container Deployment Trait} & Indicates the container deployment traits that implement a risk treatment. \\
+\texttt{isTreatedBy} & \textsc{Attack Action} or \textsc{Risk} & \textsc{Risk Treatment} & Indicates that a risk or attack action is addressed by a specific treatment. \\
+\texttt{isVerifiableBy} & \textsc{Security Assumption} & \textsc{Container Deployment Trait} & Indicates that a security assumption can be verified by the presence of specific container deployment traits. \\
+\texttt{isVerifiableByAbsence} & \textsc{Security Assumption} & \textsc{Container Deployment Trait} & Indicates that a security assumption can be verified by the absence of specific container deployment traits. \\
+\texttt{originatesFrom} & \textsc{Security Assumption} & \textsc{Container Security Standard} or \textsc{Container Security Standard Section} & Indicates that a security assumption originates from or is defined by a specific security standard or section. \\
+\texttt{referencesAttackTechnique} & \textsc{Container Attack Technique} & \textsc{ATT\&CK Enterprise Technique (D3FEND)} & References the MITRE ATT\&CK Enterprise technique that this container attack technique is based on. \\
+\texttt{refersToAssumption} & \textsc{Assumption Weight} & \textsc{Security Assumption} & Indicates which security assumption an assumption weight refers to. \\
+\texttt{requiresTrait} & -- & \textsc{Container Deployment Trait} & Indicates the container deployment traits required for an attack pattern to be applicable. \\
+\texttt{resultsIn} & \textsc{Container Attack Technique Calculation Rule} & -- & Indicates the result produced by a calculation rule. \\
+\texttt{treats} & \textsc{Risk Treatment} & \textsc{Risk} & Indicates that a risk treatment addresses or mitigates a specific risk. \\
+\end{longtable}
+\endgroup
+
+\begingroup\footnotesize
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.38\textwidth}@{}}
+\caption{Datatype properties of the CSRO schema.}\label{tab:csro_schema_datatype_properties}\\
+\toprule
+\textbf{Property} & \textbf{Domain} & \textbf{Range} & \textbf{Definition} \\
+\midrule
+\endfirsthead
+\caption[]{Datatype properties of the CSRO schema (continued).}\\
+\toprule
+\textbf{Property} & \textbf{Domain} & \textbf{Range} & \textbf{Definition} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\texttt{assumptionId} & \textsc{Security Assumption} & \texttt{xsd:string} & The unique identifier for a security assumption (e.g.\ RTS-2, IMG-2). \\
+\texttt{description} & -- & \texttt{xsd:string} & Provides a detailed textual description of the concept. \\
+\texttt{publicationYear} & \textsc{Container Security Standard} & \texttt{xsd:gYear} & The year when the security standard was published. \\
+\texttt{publishedBy} & \textsc{Container Security Standard} & \texttt{xsd:string} & The organization that published or maintains the security standard. \\
+\texttt{referenceUrl} & -- & \texttt{xsd:string} & Provides a reference URL or web link for additional information about the concept. \\
+\texttt{sectionId} & \textsc{Container Security Standard Section} & \texttt{xsd:string} & The identifier of the section within the standard (e.g.\ \S{}4.1.2, 4.3, D04, \#9). \\
+\texttt{shortDescription} & -- & \texttt{xsd:string} & Provides a brief textual description of the concept. \\
+\texttt{standardId} & \textsc{Container Security Standard} & \texttt{xsd:string} & The unique identifier or name of the security standard. \\
+\texttt{version} & \textsc{Container Security Standard} & \texttt{xsd:string} & The version number or identifier of the security standard. \\
+\texttt{weightValue} & \textsc{Assumption Weight} & \texttt{xsd:decimal} & The numerical weight value indicating the effectiveness of an assumption (0-3 scale). \\
+\end{longtable}
+\endgroup

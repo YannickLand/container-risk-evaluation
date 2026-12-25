@@ -1,0 +1,6 @@
+services:
+  app:
+    image: alpine:3.20
+    ports:
+      - target: 8080
+        published: "1023-1024"

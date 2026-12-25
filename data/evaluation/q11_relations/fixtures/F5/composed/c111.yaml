@@ -1,0 +1,25 @@
+---
+networks:
+  front: {}
+  back:
+    internal: true
+volumes:
+  cache: {}
+services:
+  app:
+    cap_drop: [CAP_all]
+    user: "1000:1000"
+    volumes: ["/var/log/app:/logs", {type: bind, source: ./conf, target: /conf, read_only: true}, "/srv/data:/data:ro", {type: tmpfs, target: /run}, {type: volume, source: cache, target: /cache}]
+    networks:
+      front:
+      back:
+    ports: [{target: 80, published: "8080", protocol: tcp, mode: ingress}, {target: 53, published: "5353", host_ip: "127.0.0.1", protocol: udp}]
+    image: "alpine:3.20"
+    cap_add: [SYS_PTRACE]
+  worker:
+    image: "alpine:3.20"
+    networks:
+      back:
+        aliases: [worker]
+    volumes: [{type: volume, source: cache, target: /cache}]
+    read_only: true

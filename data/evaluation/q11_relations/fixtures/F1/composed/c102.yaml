@@ -1,0 +1,18 @@
+# note 97
+version: '3.8'
+services:
+    # note 55
+    analyzer:
+        image: 'analyzer:latest'  # trailing note
+        user: '1001:1001'
+        ports: [{target: 3000, published: '3000', protocol: 'tcp'}]
+        pid: 'host'
+        cgroup: 'host'
+        cap_drop: ['All']
+        cap_add: ['sys_ptrace']
+        networks: ['reverse-proxy']
+        volumes: [{type: 'bind', source: '/var', target: '/host-var'}]
+networks:
+    reverse-proxy:
+        # note 10
+        external: true

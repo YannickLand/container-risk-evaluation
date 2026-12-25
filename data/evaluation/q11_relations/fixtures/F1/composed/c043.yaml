@@ -1,0 +1,3 @@
+x-base1: &base1 {cap_drop: ["CAP_AlL"], networks: ["reverse-proxy"]}
+services: {analyzer: {<<: *base1, image: "analyzer:latest", user: "1001:1001", ports: ["3000:3000"], pid: "host", cgroup: "host", cap_add: ["sys_ptrace"], volumes: ["/var:/host-var"], logging: {driver: "json-file", options: {max-size: "10m"}}}}
+networks: {reverse-proxy: {external: true}}

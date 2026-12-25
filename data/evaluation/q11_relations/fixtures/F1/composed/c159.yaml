@@ -1,0 +1,4 @@
+---
+networks: {reverse-proxy: {external: true}}
+services: {analyzer: {cgroup: host, user: "1001:1001", ports: [{target: 3000, published: "3000", protocol: tcp}], pid: host, networks: [reverse-proxy], cap_drop: [ALL], volumes: [{type: bind, source: /var, target: /host-var}], cap_add: [SYS_PTRACE], image: "analyzer:latest", labels: {org.example.note: stability-check}}}
+version: "3.8"

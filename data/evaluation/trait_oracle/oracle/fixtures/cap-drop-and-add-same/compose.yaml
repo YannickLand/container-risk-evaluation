@@ -1,0 +1,5 @@
+services:
+  app:
+    image: alpine:3.20
+    cap_add: ["CAP_CHOWN", "SYS_PTRACE"]
+    cap_drop: ["chown", "CAP_SYS_PTRACE"]

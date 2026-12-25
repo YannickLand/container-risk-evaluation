@@ -1,0 +1,26 @@
+x-base1: &base1
+  networks:
+    front:
+    back:
+  cap_drop: ["ALL"]
+  cap_add: ["SYS_PTRACE"]
+networks:
+  front: {}
+  back:
+    internal: true
+volumes:
+  cache: {}
+services:
+  worker:
+    volumes: [{type: "volume", source: "cache", target: "/cache"}]
+    image: "alpine:3.20"
+    read_only: true
+    networks:
+      back:
+        aliases: ["worker"]
+  app:
+    <<: *base1
+    volumes: [{type: "bind", source: "./conf", target: "/conf", read_only: true}, "/var/log/app:/logs", {type: "tmpfs", target: "/run"}, "/srv/data:/data:ro", {type: "volume", source: "cache", target: "/cache"}]
+    ports: [{target: 80, published: "8080", protocol: "tcp", mode: "ingress"}, {target: 53, published: "5353", host_ip: "127.0.0.1", protocol: "udp"}]
+    image: "alpine:3.20"
+    user: "1000:1000"

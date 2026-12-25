@@ -1,0 +1,36 @@
+x-base1: &base1
+  cap_add:
+  - SYS_ADMIN
+  - CAP_SYS_PTRACE
+  - NET_ADMIN
+  - SYS_MODULE
+  - CAP_nET_binD_sERVIcE
+  cgroup: host
+services:
+  tool:
+    <<: *base1
+    image: "alpine:3.20"
+    privileged: true
+    pid: host
+    network_mode: host
+    ipc: host
+    uts: host
+    devices:
+    - "/dev/sda:/dev/xvda"
+    volumes:
+    - type: bind
+      source: /
+      target: /host
+    - type: bind
+      source: /var/run/docker.sock
+      target: /var/run/docker.sock
+    - type: bind
+      source: /etc
+      target: /host_etc
+      read_only: true
+    sysctls:
+      net.core.somaxconn: "1024"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"

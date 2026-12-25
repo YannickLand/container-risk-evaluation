@@ -1,0 +1,61 @@
+version: "3"
+networks:
+  front: {}
+  back:
+    internal: true
+  lan:
+    driver: macvlan
+    driver_opts:
+      parent: eth0
+  ext:
+    external: true
+    name: shared-net
+volumes:
+  db: {}
+services:
+  db:
+    volumes:
+    - "./conf:/conf"
+    - type: bind
+      source: /srv/backup
+      target: /backup
+      read_only: true
+    - "db:/var/lib/data"
+    user: "999:999"
+    networks:
+    - back
+    cap_drop:
+    - CAP_all
+    image: "alpine:3.20"
+  api:
+    expose:
+    - "8000"
+    image: "alpine:3.20"
+    user: "1000:1000"
+    networks:
+      back:
+        aliases:
+        - api
+      ext:
+  edge:
+    image: "alpine:3.20"
+    cap_add:
+    - CAP_NET_RAW
+    - NET_ADMIN
+    cap_drop:
+    - all
+    networks:
+    - lan
+  web:
+    ports:
+    - "80:80"
+    - "127.0.0.1:8443:443/tcp"
+    read_only: true
+    networks:
+    - front
+    - back
+    cap_drop:
+    - AlL
+    image: "nginx:1.27-alpine"
+    cap_add:
+    - net_bind_service

@@ -1,0 +1,5 @@
+services:
+  app:
+    image: alpine:3.20
+    sysctls:
+      net.ipv4.tcp_syncookies: 0

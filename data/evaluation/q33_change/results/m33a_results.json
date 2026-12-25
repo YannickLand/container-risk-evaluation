@@ -1,0 +1,762 @@
+[
+ {
+  "name": "ContainerCgroupDoS_1",
+  "technique": "csro:ContainerCgroupDoS",
+  "traits": [
+   "host_cgroup"
+  ],
+  "flags": [
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerCgroupDoS_0",
+  "technique": "csro:ContainerCgroupDoS",
+  "traits": [
+   "host_cgroup"
+  ],
+  "flags": [
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerCgroupResourceHijacking_1",
+  "technique": "csro:ContainerCgroupResourceHijacking",
+  "traits": [
+   "host_cgroup"
+  ],
+  "flags": [
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerCgroupResourceHijacking_0",
+  "technique": "csro:ContainerCgroupResourceHijacking",
+  "traits": [
+   "host_cgroup"
+  ],
+  "flags": [
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerDataFromLocalSystem_1",
+  "technique": "csro:ContainerDataFromLocalSystem",
+  "traits": [
+   "privileged_host_volume"
+  ],
+  "flags": [
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerDataFromLocalSystem_0",
+  "technique": "csro:ContainerDataFromLocalSystem",
+  "traits": [
+   "privileged_host_volume"
+  ],
+  "flags": [
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerExploitPublicFacingApp_1",
+  "technique": "csro:ContainerExploitPublicFacingApp",
+  "traits": [
+   "external_network"
+  ],
+  "flags": [
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerExploitPublicFacingApp_0",
+  "technique": "csro:ContainerExploitPublicFacingApp",
+  "traits": [
+   "external_network"
+  ],
+  "flags": [
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerFirewallDisable_11",
+  "technique": "csro:ContainerFirewallDisable",
+  "traits": [
+   "cap_add_CAP_NET_ADMIN",
+   "host_network"
+  ],
+  "flags": [
+   true,
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerFirewallDisable_10",
+  "technique": "csro:ContainerFirewallDisable",
+  "traits": [
+   "cap_add_CAP_NET_ADMIN",
+   "host_network"
+  ],
+  "flags": [
+   true,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerFirewallDisable_01",
+  "technique": "csro:ContainerFirewallDisable",
+  "traits": [
+   "cap_add_CAP_NET_ADMIN",
+   "host_network"
+  ],
+  "flags": [
+   false,
+   true
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerFirewallDisable_00",
+  "technique": "csro:ContainerFirewallDisable",
+  "traits": [
+   "cap_add_CAP_NET_ADMIN",
+   "host_network"
+  ],
+  "flags": [
+   false,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerKernelModuleLoading_1",
+  "technique": "csro:ContainerKernelModuleLoading",
+  "traits": [
+   "cap_add_CAP_SYS_MODULE"
+  ],
+  "flags": [
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerKernelModuleLoading_0",
+  "technique": "csro:ContainerKernelModuleLoading",
+  "traits": [
+   "cap_add_CAP_SYS_MODULE"
+  ],
+  "flags": [
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerLayer2MitM_1",
+  "technique": "csro:ContainerLayer2MitM",
+  "traits": [
+   "layer2_network"
+  ],
+  "flags": [
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerLayer2MitM_0",
+  "technique": "csro:ContainerLayer2MitM",
+  "traits": [
+   "layer2_network"
+  ],
+  "flags": [
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerNetworkBridgeEvasion_11",
+  "technique": "csro:ContainerNetworkBridgeEvasion",
+  "traits": [
+   "cap_add_CAP_NET_ADMIN",
+   "host_network"
+  ],
+  "flags": [
+   true,
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerNetworkBridgeEvasion_10",
+  "technique": "csro:ContainerNetworkBridgeEvasion",
+  "traits": [
+   "cap_add_CAP_NET_ADMIN",
+   "host_network"
+  ],
+  "flags": [
+   true,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerNetworkBridgeEvasion_01",
+  "technique": "csro:ContainerNetworkBridgeEvasion",
+  "traits": [
+   "cap_add_CAP_NET_ADMIN",
+   "host_network"
+  ],
+  "flags": [
+   false,
+   true
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerNetworkBridgeEvasion_00",
+  "technique": "csro:ContainerNetworkBridgeEvasion",
+  "traits": [
+   "cap_add_CAP_NET_ADMIN",
+   "host_network"
+  ],
+  "flags": [
+   false,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerOTNetworkAttack_1",
+  "technique": "csro:ContainerOTNetworkAttack",
+  "traits": [
+   "layer2_network"
+  ],
+  "flags": [
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerOTNetworkAttack_0",
+  "technique": "csro:ContainerOTNetworkAttack",
+  "traits": [
+   "layer2_network"
+  ],
+  "flags": [
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortNetworkDoS_11",
+  "technique": "csro:ContainerPrivilegedPortNetworkDoS",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   true,
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortNetworkDoS_10",
+  "technique": "csro:ContainerPrivilegedPortNetworkDoS",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   true,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortNetworkDoS_01",
+  "technique": "csro:ContainerPrivilegedPortNetworkDoS",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   false,
+   true
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortNetworkDoS_00",
+  "technique": "csro:ContainerPrivilegedPortNetworkDoS",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   false,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortServiceImpersonation_11",
+  "technique": "csro:ContainerPrivilegedPortServiceImpersonation",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   true,
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortServiceImpersonation_10",
+  "technique": "csro:ContainerPrivilegedPortServiceImpersonation",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   true,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortServiceImpersonation_01",
+  "technique": "csro:ContainerPrivilegedPortServiceImpersonation",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   false,
+   true
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortServiceImpersonation_00",
+  "technique": "csro:ContainerPrivilegedPortServiceImpersonation",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   false,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortTrafficCapture_11",
+  "technique": "csro:ContainerPrivilegedPortTrafficCapture",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   true,
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortTrafficCapture_10",
+  "technique": "csro:ContainerPrivilegedPortTrafficCapture",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   true,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortTrafficCapture_01",
+  "technique": "csro:ContainerPrivilegedPortTrafficCapture",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   false,
+   true
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPrivilegedPortTrafficCapture_00",
+  "technique": "csro:ContainerPrivilegedPortTrafficCapture",
+  "traits": [
+   "cap_add_CAP_NET_BIND_SERVICE",
+   "privileged_port"
+  ],
+  "flags": [
+   false,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPtraceInjection_11",
+  "technique": "csro:ContainerPtraceInjection",
+  "traits": [
+   "cap_add_CAP_SYS_PTRACE",
+   "host_pid"
+  ],
+  "flags": [
+   true,
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPtraceInjection_10",
+  "technique": "csro:ContainerPtraceInjection",
+  "traits": [
+   "cap_add_CAP_SYS_PTRACE",
+   "host_pid"
+  ],
+  "flags": [
+   true,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPtraceInjection_01",
+  "technique": "csro:ContainerPtraceInjection",
+  "traits": [
+   "cap_add_CAP_SYS_PTRACE",
+   "host_pid"
+  ],
+  "flags": [
+   false,
+   true
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPtraceInjection_00",
+  "technique": "csro:ContainerPtraceInjection",
+  "traits": [
+   "cap_add_CAP_SYS_PTRACE",
+   "host_pid"
+  ],
+  "flags": [
+   false,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPtraceProcessDiscovery_11",
+  "technique": "csro:ContainerPtraceProcessDiscovery",
+  "traits": [
+   "cap_add_CAP_SYS_PTRACE",
+   "host_pid"
+  ],
+  "flags": [
+   true,
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPtraceProcessDiscovery_10",
+  "technique": "csro:ContainerPtraceProcessDiscovery",
+  "traits": [
+   "cap_add_CAP_SYS_PTRACE",
+   "host_pid"
+  ],
+  "flags": [
+   true,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPtraceProcessDiscovery_01",
+  "technique": "csro:ContainerPtraceProcessDiscovery",
+  "traits": [
+   "cap_add_CAP_SYS_PTRACE",
+   "host_pid"
+  ],
+  "flags": [
+   false,
+   true
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerPtraceProcessDiscovery_00",
+  "technique": "csro:ContainerPtraceProcessDiscovery",
+  "traits": [
+   "cap_add_CAP_SYS_PTRACE",
+   "host_pid"
+  ],
+  "flags": [
+   false,
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerSystemAdminEscape_1",
+  "technique": "csro:ContainerSystemAdminEscape",
+  "traits": [
+   "cap_add_CAP_SYS_ADMIN"
+  ],
+  "flags": [
+   true
+  ],
+  "expected_applies": true,
+  "valid": true,
+  "reported": true,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ },
+ {
+  "name": "ContainerSystemAdminEscape_0",
+  "technique": "csro:ContainerSystemAdminEscape",
+  "traits": [
+   "cap_add_CAP_SYS_ADMIN"
+  ],
+  "flags": [
+   false
+  ],
+  "expected_applies": false,
+  "valid": true,
+  "reported": false,
+  "equal": true,
+  "missed_traits": [],
+  "spurious_traits": []
+ }
+]

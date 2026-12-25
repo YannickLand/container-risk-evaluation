@@ -1,0 +1,9 @@
+services:
+  app:
+    image: alpine:3.20
+    ports:
+      - target: 8080
+        published: "81"
+        protocol: tcp
+        name: fixture
+        app_protocol: http

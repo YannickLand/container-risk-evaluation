@@ -1,0 +1,185 @@
+volumes:
+  master-plc-data:
+  slave-plc-1-data:
+  slave-plc-2-data:
+  slave-plc-3-data:
+  # note 84
+  scada-data:
+  # note 51
+  elasticsearch-data:
+  zeek-logs:
+  collector-logs:
+services:
+  master-plc:
+    environment: ['PYTHONUNBUFFERED=1', 'PLC_ROLE=master', 'LISTEN_IP=0.0.0.0', 'LISTEN_PORT=502', 'LOG_LEVEL=INFO']  # trailing note
+    # note 78
+    networks:
+      ot-network:
+        ipv4_address: '172.25.0.10'
+    hostname: 'master-plc'
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:8080/health']  # trailing note
+      interval: '30s'
+      timeout: '10s'
+      retries: 3
+    build:
+      context: './master-plc'  # trailing note
+      dockerfile: 'Dockerfile'
+    volumes: ['./master-plc:/app', 'master-plc-data:/data']
+    ports: [{target: 502, published: '5020'}]
+    restart: 'unless-stopped'
+  logstash:
+    volumes: ['./monitoring/logstash.conf:/usr/share/logstash/pipeline/logstash.conf']
+    networks:  # trailing note
+      ot-network:  # trailing note
+        # note 76
+        ipv4_address: '172.25.0.52'
+    depends_on: ['elasticsearch']
+    image: 'docker.elastic.co/logstash/logstash:8.0.0'
+    restart: 'unless-stopped'
+    environment: ['ELASTICSEARCH_HOSTS=elasticsearch:9200']
+    hostname: 'logstash'
+    ports: [{target: 5000, published: '5000', protocol: 'tcp'}, {target: 5001, published: '5001', protocol: 'udp'}, {target: 9600, published: '9600', protocol: 'tcp'}]
+  slave-plc-3:  # trailing note
+    depends_on: ['master-plc']
+    hostname: 'slave-plc-3'
+    networks:
+      ot-network:
+        ipv4_address: '172.25.3.10'  # trailing note
+    ports: [{target: 502, published: '5023'}]
+    build:
+      context: './slave-plc'
+      dockerfile: 'Dockerfile'
+    volumes: ['./slave-plc:/app', 'slave-plc-3-data:/data', './slave-plc/config:/app/config']
+    environment: ['PYTHONUNBUFFERED=1', 'PLC_ROLE=slave', 'SLAVE_ID=3', 'SEGMENT_NAME=South', 'LISTEN_PORT=502', 'MASTER_IP=172.25.0.10', 'MASTER_PORT=502', 'LOG_LEVEL=INFO']
+    restart: 'unless-stopped'
+  scada:
+    restart: 'unless-stopped'
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:8080/health']
+      interval: '30s'
+      timeout: '10s'
+      retries: 3
+    ports: [{target: 8080, published: '8080'}]
+    volumes: ['scada-data:/data', './scada:/app']
+    labels:
+      org.example.note: 'stability-check'
+    networks:
+      dmz-network:
+        ipv4_address: '172.27.0.20'  # trailing note
+      ot-network:  # trailing note
+        ipv4_address: '172.25.0.20'  # trailing note
+    build:
+      context: './scada'
+      dockerfile: 'Dockerfile'
+    hostname: 'scada'
+    container_name: 'railroad-scada'
+    depends_on: ['master-plc']  # trailing note
+    environment: ['PYTHONUNBUFFERED=1', 'MASTER_PLC_IP=172.25.0.10', 'MASTER_PLC_PORT=502', 'LOG_LEVEL=INFO']
+  collector:
+    build:
+      context: './monitoring'
+      dockerfile: 'Dockerfile.collector'
+    volumes: ['collector-logs:/logs', './monitoring:/app']
+    restart: 'unless-stopped'
+    environment: ['PYTHONUNBUFFERED=1', 'SYSLOG_PORT=514', 'LISTEN_IP=0.0.0.0']
+    networks:
+      ot-network:
+        ipv4_address: '172.25.0.40'
+    ports: [{target: 514, published: '514', protocol: 'udp'}, {target: 5000, published: '5000', protocol: 'tcp'}]
+    hostname: 'collector'
+  # note 71
+  elasticsearch:
+    # note 31
+    image: 'docker.elastic.co/elasticsearch/elasticsearch:8.0.0'
+    hostname: 'elasticsearch'
+    environment: ['discovery.type=single-node', 'xpack.security.enabled=false', 'ES_JAVA_OPTS=-Xms512m -Xmx512m']
+    restart: 'unless-stopped'  # trailing note
+    healthcheck:
+      test: 'curl -s http://localhost:9200 >/dev/null || exit 1'
+      interval: '30s'
+      timeout: '10s'
+      # note 62
+      retries: 5  # trailing note
+    networks:
+      # note 45
+      ot-network:
+        ipv4_address: '172.25.0.50'
+    # note 19
+    ports: [{target: 9300, published: '9300'}, {target: 9200, published: '9200', protocol: 'tcp'}]
+    volumes: ['elasticsearch-data:/usr/share/elasticsearch/data', './monitoring/elasticsearch.yml:/usr/share/elasticsearch/config/elasticsearch.yml']
+  # note 91
+  zeek:
+    volumes: ['./monitoring/zeek-rules.sig:/opt/zeek/etc/site.sig', 'zeek-logs:/zeek/logs']  # trailing note
+    hostname: 'zeek'
+    image: 'zeek/zeek:latest'
+    ports: [{target: 5901, published: '5901'}]
+    restart: 'unless-stopped'
+    networks:
+      ot-network:  # trailing note
+        ipv4_address: '172.25.0.30'
+    environment: ['ZEEK_INSTALL_DIR=/opt/zeek']
+  slave-plc-2:
+    # note 40
+    build:
+      # note 24
+      context: './slave-plc'
+      dockerfile: 'Dockerfile'  # trailing note
+    depends_on: ['master-plc']
+    ports: [{target: 502, published: '5022', protocol: 'tcp'}]  # trailing note
+    environment: ['PYTHONUNBUFFERED=1', 'PLC_ROLE=slave', 'SLAVE_ID=2', 'SEGMENT_NAME=Central', 'LISTEN_PORT=502', 'MASTER_IP=172.25.0.10', 'MASTER_PORT=502', 'LOG_LEVEL=INFO']
+    volumes: ['slave-plc-2-data:/data', './slave-plc/config:/app/config', './slave-plc:/app']
+    restart: 'unless-stopped'
+    hostname: 'slave-plc-2'
+    networks:
+      # note 32
+      ot-network:
+        ipv4_address: '172.25.2.10'  # trailing note
+  # note 12
+  slave-plc-1:
+    depends_on: ['master-plc']
+    networks:
+      # note 2
+      ot-network:
+        ipv4_address: '172.25.1.10'
+    environment: ['PYTHONUNBUFFERED=1', 'PLC_ROLE=slave', 'SLAVE_ID=1', 'SEGMENT_NAME=North', 'LISTEN_PORT=502', 'MASTER_IP=172.25.0.10', 'MASTER_PORT=502', 'LOG_LEVEL=INFO']
+    build:
+      context: './slave-plc'
+      dockerfile: 'Dockerfile'
+    volumes: ['slave-plc-1-data:/data', './slave-plc/config:/app/config', './slave-plc:/app']  # trailing note
+    restart: 'unless-stopped'
+    hostname: 'slave-plc-1'
+    ports: [{target: 502, published: '5021'}]
+  kibana:
+    # note 81
+    hostname: 'kibana'
+    depends_on: ['elasticsearch']
+    networks:
+      ot-network:
+        ipv4_address: '172.25.0.51'
+    image: 'docker.elastic.co/kibana/kibana:8.0.0'
+    ports: [{target: 5601, published: '5601', protocol: 'tcp'}]
+    healthcheck:  # trailing note
+      # note 31
+      test: 'curl -s http://localhost:5601/api/status >/dev/null || exit 1'  # trailing note
+      interval: '30s'
+      timeout: '10s'
+      retries: 5
+    environment: ['ELASTICSEARCH_HOSTS=http://elasticsearch:9200', 'ELASTICSEARCH_USERNAME=elastic', 'ELASTICSEARCH_PASSWORD=changeme']
+    restart: 'unless-stopped'
+networks:
+  ot-network:
+    driver: 'bridge'
+    # note 51
+    ipam:
+      # note 6
+      config: [{subnet: '172.25.0.0/16'}]
+  dmz-network:
+    driver: 'bridge'
+    ipam:
+      config: [{subnet: '172.27.0.0/16'}]
+  # note 79
+  it-network:
+    driver: 'bridge'
+    ipam:
+      config: [{subnet: '172.26.0.0/16'}]

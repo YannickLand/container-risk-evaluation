@@ -1,0 +1,3127 @@
+{
+ "counts": {
+  "candidates": 4375,
+  "development": 20,
+  "held_out": 40,
+  "qualifying": 515,
+  "selected": 60
+ },
+ "not_selected_after_qualifying": {
+  "Mustry-Solutions/ignition-lint": "owner already has 2 selected repositories"
+ },
+ "parameters": {
+  "development_share": "one third by repository",
+  "headline_file_cap_per_repository": 10,
+  "licence": "reported by GitHub, none excluded",
+  "owner_cap": 2,
+  "recency_months": 12,
+  "target_repositories": 60,
+  "vetoed_by_author": [
+   "Mustry-Solutions/ignition-designer-dark-mode-module",
+   "Tscherno/bluetti-ups-emulator",
+   "deepfounder-ai/castor",
+   "sixb-ai/sixb"
+  ]
+ },
+ "pushed_since": "2025-12-18",
+ "repositories": {
+  "123Arp/railroad-north-distributed-plc-lab": {
+   "compose_files": [
+    {
+     "blob_sha": "a47aebca5883defd8a8eb2b26e1f7b291ca24dc0",
+     "path": "docker-compose.yml",
+     "size": 6434
+    }
+   ],
+   "description": "Master-Slave Distributed PLC Architecture for Railway OT Security Training and Industrial Control System Simulation.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-07-17T06:18:07Z",
+   "revision": "40d82d734cdecefdce025597de43fd89f6b2dc89",
+   "revision_date": "2026-07-17T06:18:07Z",
+   "set": "development",
+   "stars": 1,
+   "topics": [
+    "cybersecurity",
+    "docker",
+    "embedded-systems",
+    "iitmadras",
+    "industrial-control-systems",
+    "modbus",
+    "ot-security",
+    "plc",
+    "python",
+    "railway",
+    "scada"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/123Arp/railroad-north-distributed-plc-lab"
+  },
+  "Engineering-Research-and-Development/iotagent-opcua": {
+   "compose_files": [
+    {
+     "blob_sha": "cab1a58667582e0602bcec2485f99019ea03df77",
+     "path": "docker/docker-compose.yml",
+     "size": 3910
+    },
+    {
+     "blob_sha": "2c42504eb7dc37511309337eaae991972d5720d7",
+     "path": "test/docker-compose-test.yml",
+     "size": 700
+    }
+   ],
+   "description": "IoT Agent for OPC UA protocol ",
+   "headline_files": [
+    "docker/docker-compose.yml",
+    "test/docker-compose-test.yml"
+   ],
+   "license": "AGPL-3.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-08-10T23:18:08Z",
+   "revision": "ec953a6eef89f4c8040a1e84d8d9c16411fa810e",
+   "revision_date": "2026-05-28T07:34:34Z",
+   "set": "held-out",
+   "stars": 44,
+   "topics": [
+    "fiware",
+    "idas",
+    "industry",
+    "iot-agent",
+    "manufacturing",
+    "ngsi",
+    "opc-ua"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Engineering-Research-and-Development/iotagent-opcua"
+  },
+  "GersonMoeller/opcua-mqtt-gateway": {
+   "compose_files": [
+    {
+     "blob_sha": "96815b66a1563b84c1728fc03efd1b74cf6d19d1",
+     "path": "docker-compose.yml",
+     "size": 487
+    }
+   ],
+   "description": "A real-time OT/IT integration gateway that connects OPC-UA industrial environments to MQTT-based event-driven manufacturing analytics platforms.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-05-24T21:10:44Z",
+   "revision": "cf7c52d6cc4d928a1b5af40820170f72d2dbfe3c",
+   "revision_date": "2026-05-24T21:10:38Z",
+   "set": "held-out",
+   "stars": 1,
+   "topics": [],
+   "tree_truncated": false,
+   "url": "https://github.com/GersonMoeller/opcua-mqtt-gateway"
+  },
+  "Gr33ndev/OpenAmpere": {
+   "compose_files": [
+    {
+     "blob_sha": "b2f347b2f1013408d9e994cc399d3fb24900e153",
+     "path": "docker-compose.yml",
+     "size": 2584
+    }
+   ],
+   "description": "Local app for solar systems with battery storage, no cloud at all.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-14T22:44:46Z",
+   "revision": "cb71124ee8d32996ad995c64d7e48fc701c3d385",
+   "revision_date": "2026-12-14T17:30:31Z",
+   "set": "held-out",
+   "stars": 13,
+   "topics": [
+    "battery",
+    "evcc",
+    "foxess",
+    "hacs",
+    "hacs-integration",
+    "home-assistant",
+    "homeassistant-custom-component",
+    "modbus",
+    "solar"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Gr33ndev/OpenAmpere"
+  },
+  "HanJaemin-kr/node-red-contrib-vibration": {
+   "compose_files": [
+    {
+     "blob_sha": "3d37344cf05b8f4ccf48766431678a9c49dc434f",
+     "path": "demo/docker-compose.yml",
+     "size": 1527
+    }
+   ],
+   "description": "Node-RED nodes for machine vibration analysis: features, FFT and envelope spectra, bearing and shaft fault indicators, ISO 10816/20816 severity zones",
+   "headline_files": [
+    "demo/docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-18T15:40:49Z",
+   "revision": "bc2c55d2b166756ebaef91306270cf01f98a230a",
+   "revision_date": "2026-12-18T15:40:46Z",
+   "set": "held-out",
+   "stars": 3,
+   "topics": [
+    "bearing",
+    "condition-monitoring",
+    "envelope-analysis",
+    "fault-diagnosis",
+    "fft",
+    "iiot",
+    "node-red",
+    "predictive-maintenance",
+    "vibration",
+    "vibration-analysis"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/HanJaemin-kr/node-red-contrib-vibration"
+  },
+  "LGDiMaggio/predictive-maintenance-mcp": {
+   "compose_files": [
+    {
+     "blob_sha": "3948cecfb6c48b4280af2f02aef0c319b6961ae7",
+     "path": "docker-compose.yml",
+     "size": 2983
+    }
+   ],
+   "description": "An open-source MCP server that turns LLMs into condition monitoring assistants for reliability engineers. It gives your AI assistant evidence-based vibration diagnostics: machine fault detection, severity assessment and diagnostic reports, for faster predictive maintenance decisions. Also available as a Claude Code plugin.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-17T20:59:17Z",
+   "revision": "be2bc1a73167ebd33f14875e563172a195de3dc8",
+   "revision_date": "2026-12-17T13:17:07Z",
+   "set": "held-out",
+   "stars": 134,
+   "topics": [
+    "ai-agent",
+    "anomaly-detection",
+    "bearing-fault-diagnosis",
+    "claude-agents",
+    "claude-ai",
+    "condition-monitoring",
+    "envelope-analysis",
+    "fastmcp",
+    "fault-diagnosis",
+    "iiot",
+    "industrial-iot",
+    "industry-4-0",
+    "iso-20816",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "predictive-analytics",
+    "predictive-maintenance",
+    "signal-processing",
+    "vibration-analysis"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/LGDiMaggio/predictive-maintenance-mcp"
+  },
+  "Man-Rust/Thinkforge-Digital-Twin": {
+   "compose_files": [
+    {
+     "blob_sha": "1058c7cb9e180489baea7541a676ef8c9e18011a",
+     "path": "plc/docker-compose.yml",
+     "size": 512
+    }
+   ],
+   "description": "Software-in-the-Loop Cyber-Physical Digital Twin combining OpenPLC v4, SimPy, DEAP Genetic Algorithm, Google OR-Tools CP-SAT, and Streamlit HMI.",
+   "headline_files": [
+    "plc/docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-06T17:57:08Z",
+   "revision": "8cf3ade761cac42513aba68bc5519e73b31a13bd",
+   "revision_date": "2026-12-06T17:57:06Z",
+   "set": "held-out",
+   "stars": 4,
+   "topics": [
+    "digital-twin",
+    "genetic-algorithm",
+    "industry-4-0",
+    "modbus-tcp",
+    "openplc",
+    "ortools",
+    "simpy",
+    "streamlit"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Man-Rust/Thinkforge-Digital-Twin"
+  },
+  "MatrixEditor/ics-docker": {
+   "compose_files": [
+    {
+     "blob_sha": "9b24b76a411ff7ea730b33974e051bd05ba61cc3",
+     "path": "docker-compose.yml",
+     "size": 5425
+    }
+   ],
+   "description": "Shared docker build files for ICS protocol services",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "GPL-3.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-07-26T12:32:56Z",
+   "revision": "2714b075a7827e5015e564980affd2bd2f3bc802",
+   "revision_date": "2026-07-26T12:26:50Z",
+   "set": "development",
+   "stars": 0,
+   "topics": [
+    "bacnet",
+    "cip",
+    "dnp3",
+    "docker",
+    "ics",
+    "icspacket",
+    "iec104",
+    "iec61850",
+    "modbus",
+    "opcua"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/MatrixEditor/ics-docker"
+  },
+  "MohitSingh-2335/DePIN-Guard": {
+   "compose_files": [
+    {
+     "blob_sha": "81bd5deaab3f9e552c6042be741465eda97d6c47",
+     "path": "docker-compose.yml",
+     "size": 1158
+    }
+   ],
+   "description": "Decentralized framework for secure Industrial IoT monitoring \u2014 combining Hyperledger Fabric blockchain, dual AI (LSTM Autoencoder + GNN) anomaly/fraud detection, and a FastAPI + React stack for tamper-proof, real-time asset monitoring.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-17T14:26:10Z",
+   "revision": "7ebda7129783cca82ab99bbfdcdd3c18429c84ee",
+   "revision_date": "2026-12-17T14:26:09Z",
+   "set": "development",
+   "stars": 2,
+   "topics": [],
+   "tree_truncated": false,
+   "url": "https://github.com/MohitSingh-2335/DePIN-Guard"
+  },
+  "Mustry-Solutions/mustry-perspective-component-module": {
+   "compose_files": [
+    {
+     "blob_sha": "bf818a166e63611f84b4cadf781d36b307c37938",
+     "path": "docker-compose.yml",
+     "size": 4623
+    }
+   ],
+   "description": "Free, open source custom Perspective components for Ignition 8.3: calendar and scheduler, resource timeline, editable data grid, branching diagram, rich-text and code editors, color picker, on-screen keyboard, and a gateway admin family.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-16T10:28:11Z",
+   "revision": "e3df6b8817e8187976824f58768dfdff29a56647",
+   "revision_date": "2026-12-16T10:28:08Z",
+   "set": "development",
+   "stars": 6,
+   "topics": [
+    "data-grid",
+    "ignition",
+    "ignition-module",
+    "inductive-automation",
+    "module",
+    "mustry-solutions",
+    "perspective",
+    "react",
+    "scada",
+    "scheduler",
+    "typescript"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Mustry-Solutions/mustry-perspective-component-module"
+  },
+  "Navid-Moradimehr/Ravan": {
+   "compose_files": [
+    {
+     "blob_sha": "8807c9abf23f6cf044a108959c2ee8c413d2da81",
+     "path": "docker/docker-compose.rehearsal.yml",
+     "size": 1000
+    },
+    {
+     "blob_sha": "fb80eb5c3506b5664238fa553f4b68b3b63b7d0c",
+     "path": "docker/docker-compose.yml",
+     "size": 36325
+    }
+   ],
+   "description": "A self-hosted foundation for collecting industrial events, processing them through Kafka and Flink, storing operational history, and preparing data for analytics and AI",
+   "headline_files": [
+    "docker/docker-compose.rehearsal.yml",
+    "docker/docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-08-23T03:53:46Z",
+   "revision": "223aab321c62e51ce7a3f01f59525bbc66d90b4d",
+   "revision_date": "2026-08-23T03:53:07Z",
+   "set": "held-out",
+   "stars": 1,
+   "topics": [],
+   "tree_truncated": false,
+   "url": "https://github.com/Navid-Moradimehr/Ravan"
+  },
+  "NexKernelSecurity/NexWarden": {
+   "compose_files": [
+    {
+     "blob_sha": "bbd93fc4beef926ec38147c5cb8d638067503717",
+     "path": "examples/ot-lab/docker-compose.yml",
+     "size": 880
+    }
+   ],
+   "description": "Process-aware network defense for Linux and OT, powered by eBPF",
+   "headline_files": [
+    "examples/ot-lab/docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-12T14:33:50Z",
+   "revision": "d76d167c4e9d700f6189c8441f224cfde7c6e8d9",
+   "revision_date": "2026-12-06T22:41:01Z",
+   "set": "development",
+   "stars": 2,
+   "topics": [
+    "aya",
+    "ebpf",
+    "firewall",
+    "ics",
+    "linux",
+    "network-security",
+    "open-source",
+    "ot-security",
+    "rust",
+    "security"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/NexKernelSecurity/NexWarden"
+  },
+  "Ntandolis431/iiot-testbed": {
+   "compose_files": [
+    {
+     "blob_sha": "00bef43c47b583756c4249ecb3c39ba25fd57116",
+     "path": "docker-compose.yml",
+     "size": 4504
+    }
+   ],
+   "description": "Reproducible Docker-based IIoT/Industry 4.0 security testbed (OpenPLC, FUXA, Mosquitto, Node-RED, InfluxDB, Grafana) for studying and prioritizing industrial vulnerabilities over Modbus TCP and MQTT. Research use; intentionally vulnerable ; isolated lab only.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-09-30T23:43:26Z",
+   "revision": "e5c63ec580012d769f7c37aa7426cde7fa77045a",
+   "revision_date": "2026-09-30T21:41:00Z",
+   "set": "held-out",
+   "stars": 1,
+   "topics": [
+    "cybersecurity",
+    "docker",
+    "ics-security",
+    "iiot",
+    "industrial-control-systems",
+    "modbus",
+    "mqtt",
+    "openplc",
+    "ot-security",
+    "scada"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Ntandolis431/iiot-testbed"
+  },
+  "OpenPowerShift/Sysconex": {
+   "compose_files": [
+    {
+     "blob_sha": "5b9dba51e8dd32d7e8752ca8d5c7ce7fbe399730",
+     "path": "docker-compose.yml",
+     "size": 243
+    }
+   ],
+   "description": "A system configuration tool for IEC 61850 based on OpenSCD",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-04-03T12:47:08Z",
+   "revision": "a1b64b527240830b7b677651c762c0d76e91cfcd",
+   "revision_date": "2026-04-03T12:46:12Z",
+   "set": "held-out",
+   "stars": 0,
+   "topics": [
+    "automation",
+    "distribution",
+    "iec61850",
+    "protection",
+    "sct",
+    "transmission"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/OpenPowerShift/Sysconex"
+  },
+  "Sparkz400/network-scope": {
+   "compose_files": [
+    {
+     "blob_sha": "43c74c3913b4b512d816682a5e93dfe6ae11c2b4",
+     "path": "lab/docker-compose.yml",
+     "size": 1613
+    }
+   ],
+   "description": "Portable network discovery and inventory for IT and OT networks. Rust GUI, CLI and live TUI: TCP/SYN/UDP scanning, service, TLS and SMB detection, risk findings and CVE hints, SQLite inventory with diffs, monitoring and alerts, reports, and read-only industrial identification (Modbus, S7, EtherNet/IP, BACnet, OPC UA). Safe Mode by default.",
+   "headline_files": [
+    "lab/docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-18T16:00:15Z",
+   "revision": "081d09d72a6315381a0947189e0ffdf819de6efc",
+   "revision_date": "2026-12-18T15:59:46Z",
+   "set": "held-out",
+   "stars": 2,
+   "topics": [
+    "asset-inventory",
+    "bacnet",
+    "cli",
+    "egui",
+    "ethernet-ip",
+    "ics-security",
+    "industrial-automation",
+    "modbus",
+    "network-discovery",
+    "network-scanner",
+    "opc-ua",
+    "ot-security",
+    "pcap",
+    "port-scanner",
+    "ratatui",
+    "rust",
+    "s7comm",
+    "tls"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Sparkz400/network-scope"
+  },
+  "Veldkornet/ha-hyxi-cloud": {
+   "compose_files": [
+    {
+     "blob_sha": "4dccca0a9dab199233c21e5e318d53e200d60475",
+     "path": ".devcontainer/docker-compose.yml",
+     "size": 2724
+    },
+    {
+     "blob_sha": "21432329b9e1c228c95cff8b2ca5b7e8a84381bd",
+     "path": "dev_env/docker-compose.yml",
+     "size": 686
+    }
+   ],
+   "description": "HYXiPower \u26a1\ufe0f\ud83d\udd0b\u2600\ufe0f Integration for HomeAssistant",
+   "headline_files": [
+    ".devcontainer/docker-compose.yml",
+    "dev_env/docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-16T07:03:43Z",
+   "revision": "1c78ea5c8f4e2dc847819edc4a33f2ea946f2fe5",
+   "revision_date": "2026-12-16T07:03:35Z",
+   "set": "held-out",
+   "stars": 16,
+   "topics": [
+    "api",
+    "battery",
+    "battery-monitor",
+    "cloud",
+    "hacs",
+    "hacs-integration",
+    "home-assistant",
+    "integration",
+    "inverter",
+    "local",
+    "modbus",
+    "smartmeter",
+    "solar"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Veldkornet/ha-hyxi-cloud"
+  },
+  "Virtual-Path/virtual-path-mes": {
+   "compose_files": [
+    {
+     "blob_sha": "ef6affb9f4df3bdf61a7fa967b335fcd3cfbd5f9",
+     "path": "docker-compose.dev.yml",
+     "size": 4776
+    },
+    {
+     "blob_sha": "feede005892c34ff47ccf47bc820eefa363e6c96",
+     "path": "docker-compose.prod.yml",
+     "size": 2678
+    },
+    {
+     "blob_sha": "a90b070da0e9cc2e5103b9e686fc79da38f269cc",
+     "path": "docker-compose.yml",
+     "size": 6102
+    }
+   ],
+   "description": "Open-source Manufacturing Execution System (MES) for discrete manufacturing: Spring Cloud microservices, 3D digital twin, AI Agent assistant and a bilingual English / Simplified Chinese experience.",
+   "headline_files": [
+    "docker-compose.dev.yml",
+    "docker-compose.prod.yml",
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-18T11:57:06Z",
+   "revision": "1845f9dc9320f4fa375615b25e0ec59c2efc63c1",
+   "revision_date": "2026-12-18T11:51:10Z",
+   "set": "development",
+   "stars": 5,
+   "topics": [
+    "ai-agent",
+    "ai-assistant",
+    "bilingual",
+    "digital-twin",
+    "dotnet",
+    "fastapi",
+    "i18n",
+    "industrial-iot",
+    "kafka",
+    "llm",
+    "manufacturing-execution-system",
+    "mes",
+    "microservices",
+    "mqtt",
+    "redis",
+    "smart-factory",
+    "spring-boot",
+    "spring-cloud",
+    "threejs",
+    "vue3"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Virtual-Path/virtual-path-mes"
+  },
+  "Zoel-Manchon/pyscan": {
+   "compose_files": [
+    {
+     "blob_sha": "8bd49259cbeb171214c81425c37eb9616449978c",
+     "path": "docker-compose.yml",
+     "size": 723
+    }
+   ],
+   "description": "Open-source OT/ICS intrusion detection and read-only scanning for Modbus, IEC-104, S7comm, DNP3 and EtherNet/IP: rules mapped to ATT&CK for ICS, a learned baseline and a passive inventory, in one console with remote sensors.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-15T14:11:03Z",
+   "revision": "b715bb843bff84292a035194e4f3d13fa5d4eedb",
+   "revision_date": "2026-12-15T14:11:03Z",
+   "set": "held-out",
+   "stars": 0,
+   "topics": [
+    "asset-inventory",
+    "clean-architecture",
+    "cybersecurity",
+    "dnp3",
+    "ethernet-ip",
+    "ics",
+    "iec-104",
+    "iec-62443",
+    "industrial-control-systems",
+    "intrusion-detection",
+    "mitre-attack",
+    "modbus",
+    "network-security",
+    "nis2",
+    "ot-security",
+    "packet-capture",
+    "port-scanner",
+    "python",
+    "s7comm",
+    "scada"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Zoel-Manchon/pyscan"
+  },
+  "Zylcyl/mes-max": {
+   "compose_files": [
+    {
+     "blob_sha": "ea9f49d16a9410cc6fa75f8a82740696fd24d397",
+     "path": "docker-compose.yml",
+     "size": 2094
+    }
+   ],
+   "description": "\u9762\u5411 CNC \u6570\u63a7\u52a0\u5de5\u884c\u4e1a\u7684\u5236\u9020\u6267\u884c\u7cfb\u7edf\uff08MES\uff09\u00b7 Spring Boot 3 + Vue 3 \u81ea\u7814\u5de5\u4e1a\u5316\u754c\u9762\uff08HMI/SCADA \u98ce\u683c\uff09\u00b7 MIT \u5f00\u6e90\uff0c\u6b22\u8fce\u63d0 Issue \u4e0e PR",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-10-01T03:50:55Z",
+   "revision": "936b0e95dcd57bc225c6ebf989984ba925d979a0",
+   "revision_date": "2026-10-01T03:50:55Z",
+   "set": "held-out",
+   "stars": 2,
+   "topics": [
+    "cnc",
+    "industrial-automation",
+    "manufacturing-execution-system",
+    "mes",
+    "mit-license",
+    "mybatis-plus",
+    "spring-boot",
+    "vue3"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/Zylcyl/mes-max"
+  },
+  "amibhai/DARPAN": {
+   "compose_files": [
+    {
+     "blob_sha": "018dbbfcdc2f8878f52a81a299863da711776e54",
+     "path": "deploy/docker-compose.yml",
+     "size": 15471
+    }
+   ],
+   "description": "A multi-protocol cyber deception framework for threat-actor profiling and campaign tracking.",
+   "headline_files": [
+    "deploy/docker-compose.yml"
+   ],
+   "license": "GPL-3.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-08-08T15:19:29Z",
+   "revision": "67622c4a7d72b2550a2aed7bd61ba4c68f294297",
+   "revision_date": "2026-08-08T15:18:51Z",
+   "set": "held-out",
+   "stars": 1,
+   "topics": [
+    "attacker-profiling",
+    "behavioral-analysis",
+    "campaign-tracking",
+    "deception",
+    "honeypot",
+    "honeytokens",
+    "ics-security",
+    "mitre-attack",
+    "python",
+    "threat-intelligence"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/amibhai/DARPAN"
+  },
+  "apache/plc4x": {
+   "compose_files": [
+    {
+     "blob_sha": "2d95203042930a9f61b8e3035040c50ac2fd4ee1",
+     "path": "docker-compose.yaml",
+     "size": 1193
+    },
+    {
+     "blob_sha": "eafbea38f5c494c435dbfc9e8ea444c2aba3f284",
+     "path": "plc4go/tests/integration/bacnetip/docker-compose.yml",
+     "size": 2513
+    },
+    {
+     "blob_sha": "c8cccb50621a64bc10801e902583d13c9579981b",
+     "path": "tools/docker-compose.yaml",
+     "size": 2191
+    }
+   ],
+   "description": "PLC4X The Industrial IoT adapter",
+   "headline_files": [
+    "docker-compose.yaml",
+    "plc4go/tests/integration/bacnetip/docker-compose.yml",
+    "tools/docker-compose.yaml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": true,
+   "pushed_at": "2026-12-18T11:03:14Z",
+   "revision": "052432e535ab09ec2087cd4bcf104b19b20d82ad",
+   "revision_date": "2026-12-18T11:03:11Z",
+   "set": "development",
+   "stars": 1810,
+   "topics": [
+    "ab",
+    "ads",
+    "bacnet",
+    "c",
+    "can",
+    "cpp",
+    "ethernetip",
+    "firmata",
+    "go",
+    "iot",
+    "java",
+    "knx",
+    "modbus",
+    "net",
+    "opcua",
+    "python",
+    "s7",
+    "siemens"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/apache/plc4x"
+  },
+  "apache/streampipes": {
+   "compose_files": [
+    {
+     "blob_sha": "0a218c29bfac9ffe9438bf831f5e321d87cf2f1e",
+     "path": ".devcontainer/docker-compose.yml",
+     "size": 3634
+    },
+    {
+     "blob_sha": "317ee5b805c3850493d0c2d679716002cfb5102b",
+     "path": "docker-compose.yml",
+     "size": 5223
+    },
+    {
+     "blob_sha": "fa5daf9df055f49e5c6f2251a363ce84e340dfe3",
+     "path": "installer/cli/deploy/standalone/app-container/docker-compose.dev.yml",
+     "size": 839
+    },
+    {
+     "blob_sha": "9063795bffaeaa9f498fbba434fee05711b05904",
+     "path": "installer/cli/deploy/standalone/app-container/docker-compose.yml",
+     "size": 1133
+    },
+    {
+     "blob_sha": "a165273907f50320f0a26949b6f9e44225e4e94d",
+     "path": "installer/cli/deploy/standalone/backend/docker-compose.dev.yml",
+     "size": 833
+    },
+    {
+     "blob_sha": "abd84dadeaee2f73bf3b6cbb3515254e06ef059a",
+     "path": "installer/cli/deploy/standalone/backend/docker-compose.yml",
+     "size": 1557
+    },
+    {
+     "blob_sha": "1c7d1d63b8ab539c112a740adc9a42a1f09a91ca",
+     "path": "installer/cli/deploy/standalone/chronograf/docker-compose.dev.yml",
+     "size": 836
+    },
+    {
+     "blob_sha": "55a76dfa5fac5e9be7d4b0557ed8ed5585f8732d",
+     "path": "installer/cli/deploy/standalone/chronograf/docker-compose.yml",
+     "size": 1201
+    },
+    {
+     "blob_sha": "e60a10bc60ee70eba6001e2ec327a8f88ae1a0ae",
+     "path": "installer/cli/deploy/standalone/connect-adapters-iiot/docker-compose.dev.yml",
+     "size": 847
+    },
+    {
+     "blob_sha": "6ef4b2fcecf2a0afcb5d0ddf756d7e55d024b16d",
+     "path": "installer/cli/deploy/standalone/connect-adapters-iiot/docker-compose.yml",
+     "size": 1215
+    },
+    {
+     "blob_sha": "015291cd97844f5edb60d8e1bae70f827097a51a",
+     "path": "installer/cli/deploy/standalone/connect-adapters/docker-compose.dev.yml",
+     "size": 842
+    },
+    {
+     "blob_sha": "8a94102c18d18240a7f2ba934b5685fad967bed8",
+     "path": "installer/cli/deploy/standalone/connect-adapters/docker-compose.yml",
+     "size": 1205
+    },
+    {
+     "blob_sha": "ce41a5cb54fd0c3588ed318e14684e95af67b1c9",
+     "path": "installer/cli/deploy/standalone/couchdb/docker-compose.dev.yml",
+     "size": 833
+    },
+    {
+     "blob_sha": "b8acc4a44c6b3bf9585c04edb9f8ff5776721737",
+     "path": "installer/cli/deploy/standalone/couchdb/docker-compose.yml",
+     "size": 1135
+    },
+    {
+     "blob_sha": "34b784bff35a2b91107ed7e62513eebe9f683b6f",
+     "path": "installer/cli/deploy/standalone/crate/docker-compose.dev.yml",
+     "size": 860
+    },
+    {
+     "blob_sha": "4669ae8b0a2d15810ddffd8e350c6107ddc140c3",
+     "path": "installer/cli/deploy/standalone/crate/docker-compose.yml",
+     "size": 1078
+    },
+    {
+     "blob_sha": "a4a4e116e052669551fdc888cfbdf4faab69e31e",
+     "path": "installer/cli/deploy/standalone/epsg/docker-compose.dev.yml",
+     "size": 829
+    },
+    {
+     "blob_sha": "718c0df721d7bcc26f1b6d175983f41069746e88",
+     "path": "installer/cli/deploy/standalone/epsg/docker-compose.yml",
+     "size": 1642
+    },
+    {
+     "blob_sha": "86347a68a2a1e109ad89febda742751df41096a9",
+     "path": "installer/cli/deploy/standalone/extensions-all-jvm/docker-compose.dev.yml",
+     "size": 962
+    },
+    {
+     "blob_sha": "c16f9cabddb8c772fb5513f326a40612dfad5070",
+     "path": "installer/cli/deploy/standalone/extensions-all-jvm/docker-compose.yml",
+     "size": 1361
+    },
+    {
+     "blob_sha": "c33cb25ac3eaf6ef9bfa2101331d6e2cec0381fa",
+     "path": "installer/cli/deploy/standalone/grafana/docker-compose.dev.yml",
+     "size": 833
+    },
+    {
+     "blob_sha": "7717491232c9d4b2978d2214088060ac51d560e9",
+     "path": "installer/cli/deploy/standalone/grafana/docker-compose.yml",
+     "size": 1068
+    },
+    {
+     "blob_sha": "dbcc1c01121bd937a8d174c7f91150faa6de0167",
+     "path": "installer/cli/deploy/standalone/influxdb/docker-compose.dev.yml",
+     "size": 854
+    },
+    {
+     "blob_sha": "2008749f555fbbb3858fe2cb5836c682c52429de",
+     "path": "installer/cli/deploy/standalone/influxdb/docker-compose.yml",
+     "size": 1514
+    },
+    {
+     "blob_sha": "61b657b55aa81757db9f87fdf6ee0cc6546a9c81",
+     "path": "installer/cli/deploy/standalone/iotdb/docker-compose.dev.yml",
+     "size": 890
+    },
+    {
+     "blob_sha": "96ef239a724cee711001e36c6d12b41b4bb416e9",
+     "path": "installer/cli/deploy/standalone/iotdb/docker-compose.yml",
+     "size": 1712
+    },
+    {
+     "blob_sha": "0f43f788dc2a55722c0647b023df0da57924cc69",
+     "path": "installer/cli/deploy/standalone/kafka/docker-compose.dev.yml",
+     "size": 1652
+    },
+    {
+     "blob_sha": "bc5249afcb2e9e8987116fb62249bac3a6e47252",
+     "path": "installer/cli/deploy/standalone/kafka/docker-compose.yml",
+     "size": 1903
+    },
+    {
+     "blob_sha": "6de178f98c477d08b0473c100c170434a1bd5d6f",
+     "path": "installer/cli/deploy/standalone/mariadb/docker-compose.dev.yml",
+     "size": 831
+    },
+    {
+     "blob_sha": "af719d9c1ed416b6e80768001839ffcc3467c8cb",
+     "path": "installer/cli/deploy/standalone/mariadb/docker-compose.yml",
+     "size": 1174
+    },
+    {
+     "blob_sha": "6c9172a1f07931cb9572161b5b704600266d0a49",
+     "path": "installer/cli/deploy/standalone/mosquitto/docker-compose.dev.yml",
+     "size": 835
+    },
+    {
+     "blob_sha": "728361a90ee45f323b78254a4c67975344985e09",
+     "path": "installer/cli/deploy/standalone/mosquitto/docker-compose.yml",
+     "size": 1090
+    },
+    {
+     "blob_sha": "8da52a3d268c9fab012ddcceeed9d6268d35f1b8",
+     "path": "installer/cli/deploy/standalone/mysql/docker-compose.dev.yml",
+     "size": 829
+    },
+    {
+     "blob_sha": "89ffdb211a4f5a6b649d228cf58b8ce98f088285",
+     "path": "installer/cli/deploy/standalone/mysql/docker-compose.yml",
+     "size": 1173
+    },
+    {
+     "blob_sha": "4f2a3a7af916be736869cbfd5eac78660de27ddf",
+     "path": "installer/cli/deploy/standalone/nats-auth/docker-compose.dev.yml",
+     "size": 870
+    },
+    {
+     "blob_sha": "2a44c3c55cb5e94ef52937132ae30228aa55c5c6",
+     "path": "installer/cli/deploy/standalone/nats-auth/docker-compose.yml",
+     "size": 1085
+    },
+    {
+     "blob_sha": "4f2a3a7af916be736869cbfd5eac78660de27ddf",
+     "path": "installer/cli/deploy/standalone/nats/docker-compose.dev.yml",
+     "size": 870
+    },
+    {
+     "blob_sha": "98cee26c6abcf1e9ee33e101db71dcd8664d7ac1",
+     "path": "installer/cli/deploy/standalone/nats/docker-compose.yml",
+     "size": 980
+    },
+    {
+     "blob_sha": "9a428abff9a5d8bbf2df21581a435bf1af874d5d",
+     "path": "installer/cli/deploy/standalone/opcua/docker-compose.dev.yml",
+     "size": 829
+    },
+    {
+     "blob_sha": "931ea801848a88accb1fc08ec050b93d2d76407e",
+     "path": "installer/cli/deploy/standalone/opcua/docker-compose.yml",
+     "size": 1044
+    },
+    {
+     "blob_sha": "3fbd06f92e74040d5b614aca53be12bdcfd8f0c0",
+     "path": "installer/cli/deploy/standalone/pgadmin/docker-compose.dev.yml",
+     "size": 829
+    },
+    {
+     "blob_sha": "24c12c1d127a4d584dc26bb22e973e1edc8b9993",
+     "path": "installer/cli/deploy/standalone/pgadmin/docker-compose.yml",
+     "size": 1213
+    },
+    {
+     "blob_sha": "63ce609c9a2d6b3091e1e9b95511d644ea58f0cf",
+     "path": "installer/cli/deploy/standalone/pgrouting/docker-compose.dev.yml",
+     "size": 836
+    },
+    {
+     "blob_sha": "5b074ed68848c8bc75b1ac52243e97c6149a5cee",
+     "path": "installer/cli/deploy/standalone/pgrouting/docker-compose.yml",
+     "size": 1212
+    },
+    {
+     "blob_sha": "00330f59bba0074f80795ff797392a5278773857",
+     "path": "installer/cli/deploy/standalone/phpmyadmin/docker-compose.dev.yml",
+     "size": 832
+    },
+    {
+     "blob_sha": "ece7fa57969e2f2b108e348ecc425c17fa970d07",
+     "path": "installer/cli/deploy/standalone/phpmyadmin/docker-compose.yml",
+     "size": 1004
+    },
+    {
+     "blob_sha": "e921acefbe8ce2f77a6fb4e8a92be3b2526d6c04",
+     "path": "installer/cli/deploy/standalone/pipeline-elements-all-jvm/docker-compose.dev.yml",
+     "size": 985
+    },
+    {
+     "blob_sha": "defa19715f474cffa0fc97965a4e54a2d05ee733",
+     "path": "installer/cli/deploy/standalone/pipeline-elements-all-jvm/docker-compose.yml",
+     "size": 1166
+    },
+    {
+     "blob_sha": "04bd6a96ab30d47b265811d001cf4c0e4f7fe93b",
+     "path": "installer/cli/deploy/standalone/postgis/docker-compose.dev.yml",
+     "size": 832
+    },
+    {
+     "blob_sha": "0f6c0f16a0979e337a95eedb80d6ca48b7598620",
+     "path": "installer/cli/deploy/standalone/postgis/docker-compose.yml",
+     "size": 1167
+    },
+    {
+     "blob_sha": "0675a0db5388c03b639a5ef70cc469890e3fe8fa",
+     "path": "installer/cli/deploy/standalone/postgres/docker-compose.dev.yml",
+     "size": 832
+    },
+    {
+     "blob_sha": "555459e1dddcfdb732a89a482bfa7193c80bae32",
+     "path": "installer/cli/deploy/standalone/postgres/docker-compose.yml",
+     "size": 1153
+    },
+    {
+     "blob_sha": "98dea5addbca7eefad47c9f2585a0d1340e900d7",
+     "path": "installer/cli/deploy/standalone/prometheus-alertmanager/docker-compose.dev.yml",
+     "size": 956
+    },
+    {
+     "blob_sha": "e8468b926002162694230bc5207894b9793878ea",
+     "path": "installer/cli/deploy/standalone/prometheus-alertmanager/docker-compose.yml",
+     "size": 1112
+    },
+    {
+     "blob_sha": "c47f05218173e7860f544febcb8119ed0f2c8f9e",
+     "path": "installer/cli/deploy/standalone/prometheus/docker-compose.dev.yml",
+     "size": 928
+    },
+    {
+     "blob_sha": "83871f06e1311dc97b0ca471f6aa006018fa772e",
+     "path": "installer/cli/deploy/standalone/prometheus/docker-compose.yml",
+     "size": 1102
+    },
+    {
+     "blob_sha": "e19b35c767a8fffa0eb4a26c32a7dbbde4fa2920",
+     "path": "installer/cli/deploy/standalone/pulsar/docker-compose.dev.yml",
+     "size": 930
+    },
+    {
+     "blob_sha": "6a8061cafa893cd3dc8bf57556abce06cf827ef2",
+     "path": "installer/cli/deploy/standalone/pulsar/docker-compose.yml",
+     "size": 3898
+    },
+    {
+     "blob_sha": "8f7e5f48ac86aad0a94f21a67cfbb6697c1eef1c",
+     "path": "installer/cli/deploy/standalone/rabbitmq/docker-compose.dev.yml",
+     "size": 856
+    },
+    {
+     "blob_sha": "d877f6516f0ad760a17bac413300579f2d2f4c88",
+     "path": "installer/cli/deploy/standalone/rabbitmq/docker-compose.yml",
+     "size": 1096
+    },
+    {
+     "blob_sha": "122ffb3fefa60f27f3a1e90ff5bc3e9c338f820d",
+     "path": "installer/cli/deploy/standalone/rdf4j/docker-compose.dev.yml",
+     "size": 831
+    },
+    {
+     "blob_sha": "343863cb9885668539ab13bbf17c14bd10eb5dee",
+     "path": "installer/cli/deploy/standalone/rdf4j/docker-compose.yml",
+     "size": 1053
+    },
+    {
+     "blob_sha": "1c9b1dc51b6a1f91bd29353435ed41784ae90bfd",
+     "path": "installer/cli/deploy/standalone/redis/docker-compose.dev.yml",
+     "size": 829
+    },
+    {
+     "blob_sha": "ef18b7b59a5119069d50f400c28d8c636d729a61",
+     "path": "installer/cli/deploy/standalone/redis/docker-compose.yml",
+     "size": 1217
+    },
+    {
+     "blob_sha": "30c3ba1360efb0e5b077e3fcdf2b5639dbf5703b",
+     "path": "installer/cli/deploy/standalone/rocketmq/docker-compose.dev.yml",
+     "size": 1073
+    },
+    {
+     "blob_sha": "1f971e64f46cbf81d8317c1a6e60bdead33207f5",
+     "path": "installer/cli/deploy/standalone/rocketmq/docker-compose.yml",
+     "size": 2291
+    },
+    {
+     "blob_sha": "e0b18c6d3560e5c92a29b99d9321ecc7bd682f4c",
+     "path": "installer/cli/deploy/standalone/sinks-internal-jvm/docker-compose.dev.yml",
+     "size": 846
+    },
+    {
+     "blob_sha": "f84f55bf1444b1ddd925ac0d912f0ff5e8d451c1",
+     "path": "installer/cli/deploy/standalone/sinks-internal-jvm/docker-compose.yml",
+     "size": 1152
+    },
+    {
+     "blob_sha": "d4e8e83488bf50b00b248280525c7974adde8f5b",
+     "path": "installer/cli/deploy/standalone/test-connect-datasources-rest/docker-compose.dev.yml",
+     "size": 855
+    },
+    {
+     "blob_sha": "56217a9a232982b7bfb85d72f51255e9b2a480c0",
+     "path": "installer/cli/deploy/standalone/test-connect-datasources-rest/docker-compose.yml",
+     "size": 1085
+    },
+    {
+     "blob_sha": "515937ea79d0349486b5583f17aa932474be4c3e",
+     "path": "installer/cli/deploy/standalone/timescaledb/docker-compose.dev.yml",
+     "size": 835
+    },
+    {
+     "blob_sha": "d6f5ead521b883ae495d8ac079014c4c8ce1d04b",
+     "path": "installer/cli/deploy/standalone/timescaledb/docker-compose.yml",
+     "size": 1184
+    },
+    {
+     "blob_sha": "af048915722070087cddb6f2454099a65ebf52a0",
+     "path": "installer/cli/deploy/standalone/tubemq/docker-compose.dev.yml",
+     "size": 939
+    },
+    {
+     "blob_sha": "bd208051e86047604e0655f5d70aafedd4789cf1",
+     "path": "installer/cli/deploy/standalone/tubemq/docker-compose.yml",
+     "size": 1057
+    },
+    {
+     "blob_sha": "6b19ead07fa8f763f2e21c068db6d9f65f5653a5",
+     "path": "installer/cli/deploy/standalone/ui-custom-conf/docker-compose.dev.yml",
+     "size": 895
+    },
+    {
+     "blob_sha": "3ce2ad1213770c132609f1c6fa4b98d473860d77",
+     "path": "installer/cli/deploy/standalone/ui-custom-conf/docker-compose.yml",
+     "size": 1168
+    },
+    {
+     "blob_sha": "1a467f7406e433191cd1ecfabbcd1b5123dd5240",
+     "path": "installer/cli/deploy/standalone/ui/docker-compose.dev.yml",
+     "size": 883
+    },
+    {
+     "blob_sha": "1deee90266fb68e5f6d47b9e68df46c6e1cf20d1",
+     "path": "installer/cli/deploy/standalone/ui/docker-compose.yml",
+     "size": 1218
+    },
+    {
+     "blob_sha": "862d2a26bdaaf5e91034da81605122dfad5ed032",
+     "path": "installer/compose/docker-compose.kafka.yml",
+     "size": 5632
+    },
+    {
+     "blob_sha": "82eb1d1dfa17cdd8c89b520e2e29ccc3c27d7af9",
+     "path": "installer/compose/docker-compose.minimal.nats-auth.yml",
+     "size": 1081
+    },
+    {
+     "blob_sha": "a2510afabd91b60ce31bc6b76a172d52f2404fb2",
+     "path": "installer/compose/docker-compose.minimal.yml",
+     "size": 4669
+    },
+    {
+     "blob_sha": "5ccfabe03b764ea28f07fc305976f0a379464f63",
+     "path": "installer/compose/docker-compose.nats-auth.yml",
+     "size": 1069
+    },
+    {
+     "blob_sha": "4bf2e75b566a94b72eca16cb988a123ffb7c5914",
+     "path": "installer/compose/docker-compose.yml",
+     "size": 4687
+    },
+    {
+     "blob_sha": "bac32bea0aa19e01c4193948a1f1e15eddda0ce6",
+     "path": "streampipes-client-e2e/docker-compose-loadbalance.yml",
+     "size": 5526
+    },
+    {
+     "blob_sha": "04186dcb32c6d8fd0b68d1ceb22fc35ca9f9a44c",
+     "path": "streampipes-client-e2e/docker-compose.yml",
+     "size": 3172
+    },
+    {
+     "blob_sha": "36e9124dcb223e6bdae6c9564856d0d57219d9f9",
+     "path": "tools/upgrade-test/compose.yml",
+     "size": 1933
+    },
+    {
+     "blob_sha": "7c30d2153111b9bb1afea62fb511390524ab6672",
+     "path": "ui/cypress/tests/experimental/testJvmArchetype/backend/docker-compose.yml",
+     "size": 1263
+    },
+    {
+     "blob_sha": "506a81f4cba5506b9d926f42c08126646d7658ff",
+     "path": "ui/cypress/tests/experimental/testJvmArchetype/docker-compose.yml",
+     "size": 3596
+    }
+   ],
+   "description": "Apache StreamPipes is an Industrial IoT Data Management and Exploration Platform.",
+   "headline_files": [
+    "installer/cli/deploy/standalone/backend/docker-compose.dev.yml",
+    "installer/cli/deploy/standalone/mysql/docker-compose.dev.yml",
+    "installer/cli/deploy/standalone/pipeline-elements-all-jvm/docker-compose.yml",
+    "installer/cli/deploy/standalone/postgis/docker-compose.dev.yml",
+    "installer/cli/deploy/standalone/prometheus/docker-compose.dev.yml",
+    "installer/cli/deploy/standalone/prometheus/docker-compose.yml",
+    "installer/cli/deploy/standalone/rocketmq/docker-compose.yml",
+    "installer/cli/deploy/standalone/test-connect-datasources-rest/docker-compose.dev.yml",
+    "installer/cli/deploy/standalone/test-connect-datasources-rest/docker-compose.yml",
+    "installer/cli/deploy/standalone/timescaledb/docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": true,
+   "pushed_at": "2026-12-18T10:08:40Z",
+   "revision": "04cffee5493fdd2107465b9a6357742573a86482",
+   "revision_date": "2026-12-18T08:33:43Z",
+   "set": "development",
+   "stars": 768,
+   "topics": [
+    "analytics",
+    "dashboard",
+    "data-engineering",
+    "data-integration",
+    "data-management",
+    "data-pipelines",
+    "data-visualization",
+    "edge-computing",
+    "iiot",
+    "industrial-automation",
+    "industrial-iot",
+    "industry-40",
+    "iot",
+    "iot-platform",
+    "low-code",
+    "mqtt",
+    "no-code",
+    "opc-ua",
+    "stream-processing",
+    "time-series"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/apache/streampipes"
+  },
+  "com-pas/compas-sitipe-service": {
+   "compose_files": [
+    {
+     "blob_sha": "ee8773febb56035e75ad45ddf3b65c0c64fd82e5",
+     "path": "docker/docker-compose-amd64.yml",
+     "size": 360
+    },
+    {
+     "blob_sha": "1d297d6b59b11222d2533be0a6d09fcc193f40e0",
+     "path": "docker/docker-compose-m1.yml",
+     "size": 350
+    }
+   ],
+   "description": "CoMPAS for Siemens SITIPE; This allow to SITIPE 61850 privates in IEC61850 SCL retrieved from the SITIPE database. ",
+   "headline_files": [
+    "docker/docker-compose-amd64.yml",
+    "docker/docker-compose-m1.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-11-06T12:42:01Z",
+   "revision": "1fce8ca2c32f7641669ebd1a7f4b6c9ba6c66529",
+   "revision_date": "2026-11-06T12:41:28Z",
+   "set": "held-out",
+   "stars": 0,
+   "topics": [
+    "iec61850",
+    "siemens",
+    "sitipe"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/com-pas/compas-sitipe-service"
+  },
+  "eclipse-basyx/basyx-java-server-sdk": {
+   "compose_files": [
+    {
+     "blob_sha": "adc3e0f2478ee5a7b2195483c9d943e0dcd458e7",
+     "path": "basyx.aasregistry/basyx.aasregistry-feature-hierarchy-example/docker-compose.yml",
+     "size": 839
+    },
+    {
+     "blob_sha": "6dd259baef76ef602af6b6bfdfcd48f14793c0bb",
+     "path": "basyx.aasregistry/docker-compose/docker-compose.yml",
+     "size": 6361
+    },
+    {
+     "blob_sha": "03452b72157faa5a2b3db92672d214f1df8f723e",
+     "path": "basyx.submodelregistry/basyx.submodelregistry-feature-hierarchy-example/docker-compose.yml",
+     "size": 899
+    },
+    {
+     "blob_sha": "78d390a4b82197514c2f14ef2dc59c36082348a6",
+     "path": "basyx.submodelregistry/docker-compose/docker-compose.yml",
+     "size": 6093
+    },
+    {
+     "blob_sha": "adcf2645882f9f1b58831457fe4cb90ea2cd5c5b",
+     "path": "basyx.submodelservice/basyx.submodelservice.component/example/docker-compose.yml",
+     "size": 3621
+    },
+    {
+     "blob_sha": "a74b751cbc6d1ccc94a0807c9c915b171d7b2758",
+     "path": "ci/docker-compose-elastic.yml",
+     "size": 3107
+    },
+    {
+     "blob_sha": "2107ffc745101cb3d0453e5144d8276191947f13",
+     "path": "ci/docker-compose.yml",
+     "size": 8634
+    },
+    {
+     "blob_sha": "1a86da05b57bf6a50129b31f1abfe2a571fc8f1c",
+     "path": "examples/BaSyxCADFiles/docker-compose.yml",
+     "size": 1528
+    },
+    {
+     "blob_sha": "f3109a149299e6112078a988020a71c32270bf51",
+     "path": "examples/BaSyxClient/docker-compose.yml",
+     "size": 1807
+    },
+    {
+     "blob_sha": "e04089f52049aaff2a1d26883dd04cc2113ae2f0",
+     "path": "examples/BaSyxDatabridge/docker-compose.yml",
+     "size": 2252
+    },
+    {
+     "blob_sha": "421c7252bd9b00c82315151577405aece378b5a6",
+     "path": "examples/BaSyxDynamicRBAC/docker-compose.yaml",
+     "size": 8712
+    },
+    {
+     "blob_sha": "58c3751f9cda463760c7003e48b10af6d8fd75c7",
+     "path": "examples/BaSyxKafka/docker-compose.yaml",
+     "size": 6508
+    },
+    {
+     "blob_sha": "648e5a2116a2568bc0190a73cdb66cf8493e9e81",
+     "path": "examples/BaSyxMinimal/docker-compose-cd-repo.yml",
+     "size": 679
+    },
+    {
+     "blob_sha": "c3db7d21428f756c5d8f64adec2e98c61375235a",
+     "path": "examples/BaSyxMinimal/docker-compose.yml",
+     "size": 2923
+    },
+    {
+     "blob_sha": "bf6e8996204333ffa69bea2e7e9019a6866afd97",
+     "path": "examples/BaSyxNodeRED/docker-compose.yml",
+     "size": 2642
+    },
+    {
+     "blob_sha": "e70d4e912b0a114f15d119d61ec9752534944f71",
+     "path": "examples/BaSyxOperationDelegation/docker-compose.yml",
+     "size": 1609
+    },
+    {
+     "blob_sha": "719f53cb7da1985efdc06445f99432ea8a7ba6e1",
+     "path": "examples/BaSyxQueryLanguage/docker-compose-elastic.yml",
+     "size": 3055
+    },
+    {
+     "blob_sha": "66014826678250d3bb295d5566e4310264979ace",
+     "path": "examples/BaSyxQueryLanguage/docker-compose.yml",
+     "size": 2983
+    },
+    {
+     "blob_sha": "4333ac6490e6761ade7d973653541f0349529650",
+     "path": "examples/BaSyxReverseProxy/docker-compose.yml",
+     "size": 2773
+    },
+    {
+     "blob_sha": "bf9b636cfeba78ed108ccd406780fd7c4905547d",
+     "path": "examples/BaSyxSecured/docker-compose.yaml",
+     "size": 5928
+    }
+   ],
+   "description": "",
+   "headline_files": [
+    "basyx.aasregistry/basyx.aasregistry-feature-hierarchy-example/docker-compose.yml",
+    "basyx.aasregistry/docker-compose/docker-compose.yml",
+    "ci/docker-compose-elastic.yml",
+    "ci/docker-compose.yml",
+    "examples/BaSyxCADFiles/docker-compose.yml",
+    "examples/BaSyxClient/docker-compose.yml",
+    "examples/BaSyxKafka/docker-compose.yaml",
+    "examples/BaSyxMinimal/docker-compose-cd-repo.yml",
+    "examples/BaSyxNodeRED/docker-compose.yml",
+    "examples/BaSyxSecured/docker-compose.yaml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": true,
+   "pushed_at": "2026-12-17T13:55:57Z",
+   "revision": "8861c7e70299bd1f47268be9b60d4aa5bc4718cb",
+   "revision_date": "2026-12-17T13:55:56Z",
+   "set": "development",
+   "stars": 86,
+   "topics": [],
+   "tree_truncated": false,
+   "url": "https://github.com/eclipse-basyx/basyx-java-server-sdk"
+  },
+  "eclipse-ditto/ditto": {
+   "compose_files": [
+    {
+     "blob_sha": "082e01ccd88c8e143ad8a5da944e7479c341e858",
+     "path": "deployment/docker/docker-compose.yml",
+     "size": 11142
+    },
+    {
+     "blob_sha": "d8dd7669ed6a8d5740f92e67062e1ba0e8a7c312",
+     "path": "ui/sso-test/docker-compose.yml",
+     "size": 1463
+    }
+   ],
+   "description": "Eclipse Ditto\u2122: Digital Twin framework of Eclipse IoT - main repository",
+   "headline_files": [
+    "deployment/docker/docker-compose.yml",
+    "ui/sso-test/docker-compose.yml"
+   ],
+   "license": "EPL-2.0",
+   "named_pilot_candidate": true,
+   "pushed_at": "2026-12-18T16:58:40Z",
+   "revision": "b8afdbad8452529f4322254765c9c110d50cbea4",
+   "revision_date": "2026-12-18T15:08:15Z",
+   "set": "development",
+   "stars": 965,
+   "topics": [
+    "digital-shadow",
+    "digital-twin",
+    "digital-twins",
+    "ditto",
+    "eclipse-ditto",
+    "eclipseiot",
+    "hacktoberfest",
+    "internet-of-things",
+    "iot",
+    "java",
+    "javascript",
+    "mongodb",
+    "w3c",
+    "web-of-things",
+    "wot"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/eclipse-ditto/ditto"
+  },
+  "edgexfoundry/edgex-compose": {
+   "compose_files": [
+    {
+     "blob_sha": "56620ce0c9eea8ab83ebe0ec01e3e259b795186d",
+     "path": "compose-builder/docker-compose-base.yml",
+     "size": 8497
+    },
+    {
+     "blob_sha": "c64a5512b4cf6ab270036ef3f5c79f2dae667ff2",
+     "path": "docker-compose-arm64.yml",
+     "size": 48826
+    },
+    {
+     "blob_sha": "e2615c6e7516ef1ccde705377625a834366aa40a",
+     "path": "docker-compose-no-secty-arm64.yml",
+     "size": 16107
+    },
+    {
+     "blob_sha": "84354c0c9aed8decea36ea8a2b2b9f8d2e258689",
+     "path": "docker-compose-no-secty-with-app-sample-arm64.yml",
+     "size": 17357
+    },
+    {
+     "blob_sha": "69357b5797506742929f38afa6d195f3d9ee05c3",
+     "path": "docker-compose-no-secty-with-app-sample.yml",
+     "size": 17285
+    },
+    {
+     "blob_sha": "b6a0b0c5caafa10e8b973272caee3d9c27630fac",
+     "path": "docker-compose-no-secty.yml",
+     "size": 16041
+    },
+    {
+     "blob_sha": "820ee9e6b59ab7d4da78ccf1a8445ea4c7142478",
+     "path": "docker-compose-openziti.yml",
+     "size": 3964
+    },
+    {
+     "blob_sha": "58ceb6be60cbd116edf83119a7f553a2fa9a0268",
+     "path": "docker-compose-portainer.yml",
+     "size": 1111
+    },
+    {
+     "blob_sha": "85a0d52fcfd3abf12245bd30e496d87898ba7f1c",
+     "path": "docker-compose-with-app-sample-arm64.yml",
+     "size": 51476
+    },
+    {
+     "blob_sha": "c90c7354d6d4d6eacb7ff7eab4de6eac4c979cbe",
+     "path": "docker-compose-with-app-sample.yml",
+     "size": 51380
+    },
+    {
+     "blob_sha": "5682dd7a0cd87db9eb5c2ffe8368530e2f94b60e",
+     "path": "docker-compose-zero-trust-arm64.yml",
+     "size": 43471
+    },
+    {
+     "blob_sha": "8a24eef13e949828dab3366220c08870cd733071",
+     "path": "docker-compose-zero-trust.yml",
+     "size": 43393
+    },
+    {
+     "blob_sha": "28b5213a8758aacacc5c96a822451bead4dc97ed",
+     "path": "docker-compose.yml",
+     "size": 48736
+    },
+    {
+     "blob_sha": "f09faf1669a7aa47041050ac772335cc9694a513",
+     "path": "taf/docker-compose-taf-arm64.yml",
+     "size": 81042
+    },
+    {
+     "blob_sha": "0c7917624faa5277bf19344c3cde0f220e9fec17",
+     "path": "taf/docker-compose-taf-no-secty-arm64.yml",
+     "size": 28122
+    },
+    {
+     "blob_sha": "e3f3344711f94e035828c288b4df3835e751b8bd",
+     "path": "taf/docker-compose-taf-no-secty.yml",
+     "size": 28002
+    },
+    {
+     "blob_sha": "29a70f4ae5c5f18542451cc8f15417a849bfe6f1",
+     "path": "taf/docker-compose-taf-perf-arm64.yml",
+     "size": 61059
+    },
+    {
+     "blob_sha": "29528ba699fa6e0307581a6f040f88a98b00cf60",
+     "path": "taf/docker-compose-taf-perf-no-secty-arm64.yml",
+     "size": 17916
+    },
+    {
+     "blob_sha": "5219e865c89bf8de11f38d55c8fda419e2a1d035",
+     "path": "taf/docker-compose-taf-perf-no-secty.yml",
+     "size": 17844
+    },
+    {
+     "blob_sha": "c01ef347f3518914913717cd31924c2e183412a3",
+     "path": "taf/docker-compose-taf-perf.yml",
+     "size": 60939
+    },
+    {
+     "blob_sha": "86e8bdd0d623aca2570213ea44af8862b3f5da65",
+     "path": "taf/docker-compose-taf.yml",
+     "size": 80874
+    }
+   ],
+   "description": "EdgeX Foundry Docker Compose release compose files and tools for building EdgeX compose files",
+   "headline_files": [
+    "docker-compose-no-secty-with-app-sample.yml",
+    "docker-compose-openziti.yml",
+    "docker-compose-portainer.yml",
+    "docker-compose-with-app-sample.yml",
+    "docker-compose-zero-trust-arm64.yml",
+    "taf/docker-compose-taf-arm64.yml",
+    "taf/docker-compose-taf-no-secty-arm64.yml",
+    "taf/docker-compose-taf-perf-arm64.yml",
+    "taf/docker-compose-taf-perf-no-secty-arm64.yml",
+    "taf/docker-compose-taf-perf.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": true,
+   "pushed_at": "2026-10-06T07:17:54Z",
+   "revision": "7336ef74a17a952edb5280e8f4b42e7a86c2acd5",
+   "revision_date": "2026-10-06T07:17:54Z",
+   "set": "development",
+   "stars": 114,
+   "topics": [],
+   "tree_truncated": false,
+   "url": "https://github.com/edgexfoundry/edgex-compose"
+  },
+  "eris-ot/marlinspike": {
+   "compose_files": [
+    {
+     "blob_sha": "99f82b12deb9a10e5ba3f91d63b3b5755b99b5ab",
+     "path": "docker-compose.yml",
+     "size": 4087
+    }
+   ],
+   "description": "Grassmarlin replacement. Open-source multi-user ICS/SCADA passive network discovery and topology platform. Upload PCAPs, visualize OT networks, generate assessment reports. Flask + Docker. The open-source engine behind Fathom.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "AGPL-3.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-05-19T14:12:56Z",
+   "revision": "853bc3caeb7e2d6c2c41182ac1b64da72574b8b0",
+   "revision_date": "2026-05-19T14:12:22Z",
+   "set": "development",
+   "stars": 32,
+   "topics": [
+    "cybersecurity",
+    "deep-packet-inspection",
+    "grassmarlin",
+    "ics",
+    "incident-response",
+    "industrial-security",
+    "passive-network",
+    "passive-recon",
+    "pcap-analyzer",
+    "scada",
+    "scada-security",
+    "threat-hunting",
+    "threat-intelligence"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/eris-ot/marlinspike"
+  },
+  "ezhuk/bacnet-mcp": {
+   "compose_files": [
+    {
+     "blob_sha": "31473f914eb0232012d9f376ecd1eba0eb70ca42",
+     "path": "docker-compose.yml",
+     "size": 276
+    }
+   ],
+   "description": "A Model Context Protocol (MCP) server for BACnet.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-18T16:52:46Z",
+   "revision": "5aaf13dc8f78e7533d5cc104bbf946bba47a0dd5",
+   "revision_date": "2026-12-17T16:30:37Z",
+   "set": "held-out",
+   "stars": 7,
+   "topics": [
+    "bacnet",
+    "mcp",
+    "mcp-server"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/ezhuk/bacnet-mcp"
+  },
+  "factorysemantics/factorysemantics-mes": {
+   "compose_files": [
+    {
+     "blob_sha": "e88c1b39f38ca5f6110e6b95c99ec02500e553c4",
+     "path": "docker/docker-compose.record.yml",
+     "size": 901
+    },
+    {
+     "blob_sha": "6f1e6113ab98a78d5ebfff9e08c1d5e6a001088b",
+     "path": "docker/docker-compose.redundant.yml",
+     "size": 7041
+    },
+    {
+     "blob_sha": "b51b8d3f9c4fbb9cece863c4cb65173438bb5924",
+     "path": "docker/docker-compose.yml",
+     "size": 3505
+    },
+    {
+     "blob_sha": "934fef787de0a82a60a7a2cfeb206e23c75a1862",
+     "path": "labs/erpnext/docker-compose.yml",
+     "size": 7178
+    }
+   ],
+   "description": "An open-source, modular, agent-native Manufacturing Execution System. OPC UA in, honest OEE out, an ERPNext connector and an MCP agent surface.",
+   "headline_files": [
+    "docker/docker-compose.record.yml",
+    "docker/docker-compose.redundant.yml",
+    "docker/docker-compose.yml",
+    "labs/erpnext/docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-14T06:07:31Z",
+   "revision": "34f46cd32dbd7e5b2409e93cbde11ddbd1333e4b",
+   "revision_date": "2026-12-09T12:25:42Z",
+   "set": "development",
+   "stars": 22,
+   "topics": [
+    "erpnext",
+    "fastapi",
+    "industrial-automation",
+    "isa-95",
+    "manufacturing",
+    "manufacturing-execution-system",
+    "mcp",
+    "mes",
+    "oee",
+    "opc-ua",
+    "python",
+    "spc",
+    "traceability"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/factorysemantics/factorysemantics-mes"
+  },
+  "feitasIoT/CRose": {
+   "compose_files": [
+    {
+     "blob_sha": "680347a75e1a0738cf9be147cbb5985ea639f5c4",
+     "path": "crose/feitas_iot/static/files/gateway_docker_rasp/docker-compose.yml",
+     "size": 1485
+    },
+    {
+     "blob_sha": "680347a75e1a0738cf9be147cbb5985ea639f5c4",
+     "path": "crose/feitas_iot/static/files/gateway_docker_ubuntu/docker-compose.yml",
+     "size": 1485
+    },
+    {
+     "blob_sha": "e793affb5c89c933c183dd2998659b032d14c97d",
+     "path": "crose/feitas_iot/static/files/gateway_docker_win/docker-compose.yml",
+     "size": 2155
+    },
+    {
+     "blob_sha": "47f7503eccd7efb798af24b3db4b32f1944bf496",
+     "path": "docker-compose-ai.yml",
+     "size": 2835
+    },
+    {
+     "blob_sha": "410dd498a4da8902a7827150ef7b60384f89d515",
+     "path": "docker-compose.yml",
+     "size": 6109
+    },
+    {
+     "blob_sha": "4e051ef7142f054d12f90f62ca286f43c5003a20",
+     "path": "frp/docker-compose.yml",
+     "size": 363
+    },
+    {
+     "blob_sha": "0c8ad56d642151b8b9761673f1c23aa8fd7e11b4",
+     "path": "webdav/compose.yml",
+     "size": 267
+    }
+   ],
+   "description": "\u4e00\u7ad9\u5f0f\u8f7b\u91cf\u5316\u6570\u636e\u5f15\u64ce\uff1a\u8fde\u63a5\u8bbe\u5907\uff0c\u4ea4\u4ed8\u4ef7\u503c\uff1bCRose\u662f\u4e00\u4e2a\u4e13\u4e3a\u5236\u9020\u4e1a\u4e0e\u73b0\u4ee3\u519c\u4e1a\u6253\u9020\u7684\u96c6\u6210\u5316\u6570\u636e\u5e95\u5ea7\u3002\u5b83\u5c01\u88c5\u4e86\u4ece\u5e95\u5c42\u7684\u534f\u8bae\u91c7\u96c6\uff08Modbus/MQTT\uff09\u5230\u4e0a\u5c42\u7684\u7edf\u8ba1\u5206\u6790\u3001UI\u5c55\u793a\u7684\u5168\u94fe\u8def\u80fd\u529b\u3002CRose is an integrated data platform designed for manufacturing and modern agriculture. It encapsulates the full stack capabilities from underlying protocol collection (Modbus/MQTT) to upper-level statistical analysis and UI visualizat",
+   "headline_files": [
+    "crose/feitas_iot/static/files/gateway_docker_rasp/docker-compose.yml",
+    "crose/feitas_iot/static/files/gateway_docker_ubuntu/docker-compose.yml",
+    "crose/feitas_iot/static/files/gateway_docker_win/docker-compose.yml",
+    "docker-compose-ai.yml",
+    "docker-compose.yml",
+    "frp/docker-compose.yml",
+    "webdav/compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-08-10T01:21:38Z",
+   "revision": "e789e835daabaffaeab7265049bc9e622096d436",
+   "revision_date": "2026-08-10T01:21:14Z",
+   "set": "held-out",
+   "stars": 11,
+   "topics": [
+    "ai-assistant",
+    "data-engineering",
+    "edge-computing",
+    "iiot-platform",
+    "modbus",
+    "mqtt-broker",
+    "samba-server"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/feitasIoT/CRose"
+  },
+  "foikwuogu/aipir": {
+   "compose_files": [
+    {
+     "blob_sha": "88a450ceed5a078289efaac7503c34f31699cba1",
+     "path": "deploy/compose/docker-compose.yml",
+     "size": 1937
+    }
+   ],
+   "description": "AI-driven predictive anomaly detection and recovery framework for energy-sector control systems",
+   "headline_files": [
+    "deploy/compose/docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-11-08T00:16:54Z",
+   "revision": "ae65c1f741842c427068f95fb21c0e1542526b8f",
+   "revision_date": "2026-11-08T00:07:04Z",
+   "set": "development",
+   "stars": 1,
+   "topics": [
+    "anomaly-detection",
+    "ansible",
+    "critical-infrastructure",
+    "energy-sector",
+    "ics-security",
+    "opentelemetry",
+    "terraform",
+    "zero-trust"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/foikwuogu/aipir"
+  },
+  "guilhem0908/usine40-cell-pipeline": {
+   "compose_files": [
+    {
+     "blob_sha": "8bf4a34ef01e94498b511cf29755ff789d074165",
+     "path": "compose.yaml",
+     "size": 3816
+    }
+   ],
+   "description": "Simulated production cell to OEE dashboard in one docker compose up: OPC UA, MQTT, PostgreSQL, Grafana, with fault injection and measured latency and OEE error.",
+   "headline_files": [
+    "compose.yaml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-11-30T16:56:41Z",
+   "revision": "1a960098d45e553a0f0dc540b42b291bc6128b6b",
+   "revision_date": "2026-11-30T16:51:33Z",
+   "set": "held-out",
+   "stars": 0,
+   "topics": [
+    "asyncua",
+    "docker-compose",
+    "fault-injection",
+    "grafana",
+    "industrial-iot",
+    "industry-4-0",
+    "mqtt",
+    "oee",
+    "opc-ua",
+    "postgresql",
+    "python",
+    "smart-factory"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/guilhem0908/usine40-cell-pipeline"
+  },
+  "hendrikpriemer/ferrion-gateway": {
+   "compose_files": [
+    {
+     "blob_sha": "dafa642aad522d87a8310bd618481795d923b73b",
+     "path": "compose/compose.yaml",
+     "size": 2542
+    },
+    {
+     "blob_sha": "f34ae15a458567c58914d8e0a113f9ce5ea8ddcc",
+     "path": "docker-compose.yml",
+     "size": 5183
+    }
+   ],
+   "description": "Open-source edge gateway of the ferrion industrial asset platform: reads OPC UA, Modbus TCP and MQTT devices and reports to ferrion, outbound only",
+   "headline_files": [
+    "compose/compose.yaml",
+    "docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-17T02:17:10Z",
+   "revision": "0b65ee12dbfa54045b46ee3669d8f3bda4b35624",
+   "revision_date": "2026-11-01T12:27:10Z",
+   "set": "development",
+   "stars": 1,
+   "topics": [
+    "edge-gateway",
+    "iiot",
+    "industrial-automation",
+    "margo",
+    "modbus",
+    "mqtt",
+    "opc-ua"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/hendrikpriemer/ferrion-gateway"
+  },
+  "iot-solutions-ru/ispf": {
+   "compose_files": [
+    {
+     "blob_sha": "ec2968ee1eb65a4b5b7006d4e1a67c030c457406",
+     "path": "deploy/docker-compose.air-gap.yml",
+     "size": 2480
+    },
+    {
+     "blob_sha": "9b4523fc18fd260334635342e811f05144626366",
+     "path": "deploy/docker-compose.analytics.yml",
+     "size": 4335
+    },
+    {
+     "blob_sha": "a86aba0fc655a38f407ecc7a109841422b91e19c",
+     "path": "deploy/docker-compose.clickhouse.yml",
+     "size": 1113
+    },
+    {
+     "blob_sha": "bad4db28f697ea661d242ba9d895c643e7cdfc0e",
+     "path": "deploy/docker-compose.cluster.yml",
+     "size": 3500
+    },
+    {
+     "blob_sha": "514d49b1bf802b5794b2c8faf0a2e357de72de45",
+     "path": "deploy/docker-compose.edge-arm.yml",
+     "size": 2459
+    },
+    {
+     "blob_sha": "1ac4077b8ddc7513aad612073f80636b0cc13fdf",
+     "path": "deploy/docker-compose.evaluate.yml",
+     "size": 2130
+    },
+    {
+     "blob_sha": "ab030d21fb47af55b2a9eb35273643ba02b38dd9",
+     "path": "deploy/docker-compose.observability.yml",
+     "size": 1708
+    },
+    {
+     "blob_sha": "bfb43e8e588954b357978b4d19a03458f1f77e34",
+     "path": "deploy/docker-compose.postgres.vps.yml",
+     "size": 471
+    },
+    {
+     "blob_sha": "72899aac8f969dced675dee4b224094252194f2e",
+     "path": "deploy/docker-compose.postgres.yml",
+     "size": 897
+    },
+    {
+     "blob_sha": "6535d7539df08c00e2d57d22e08d6cd53d79cd2a",
+     "path": "deploy/docker-compose.prod-stack.yml",
+     "size": 1617
+    },
+    {
+     "blob_sha": "d5a7818d8a4f67eabf1bda75ece1f32314561ee6",
+     "path": "deploy/docker-compose.scylla.yml",
+     "size": 682
+    },
+    {
+     "blob_sha": "f1f754252917853a6a6e779ac98f878c1153c29e",
+     "path": "deploy/docker-compose.vps-cluster.yml",
+     "size": 3070
+    },
+    {
+     "blob_sha": "a9e7518c9a9b31fe49d76a5732fb6cfa998d7c12",
+     "path": "deploy/docker-compose.vps-single.yml",
+     "size": 1799
+    },
+    {
+     "blob_sha": "754b47f53bfcdbe4b57cc6d0e67239d1815fe44e",
+     "path": "deploy/driver-interop/docker-compose.yml",
+     "size": 10286
+    },
+    {
+     "blob_sha": "bcfe4604d6ae76e49498024381eafb8580a06ce5",
+     "path": "deploy/edge/arm64/docker-compose.yml",
+     "size": 3046
+    },
+    {
+     "blob_sha": "d79b830d9038543ca10e9f2536d53a74dd218339",
+     "path": "docker-compose.yml",
+     "size": 968
+    }
+   ],
+   "description": "ISPF \u2014 Open-source industrial IoT, SCADA, MES, ERP",
+   "headline_files": [
+    "deploy/docker-compose.air-gap.yml",
+    "deploy/docker-compose.analytics.yml",
+    "deploy/docker-compose.cluster.yml",
+    "deploy/docker-compose.observability.yml",
+    "deploy/docker-compose.prod-stack.yml",
+    "deploy/docker-compose.scylla.yml",
+    "deploy/docker-compose.vps-single.yml",
+    "deploy/driver-interop/docker-compose.yml",
+    "deploy/edge/arm64/docker-compose.yml",
+    "docker-compose.yml"
+   ],
+   "license": "AGPL-3.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-18T16:02:44Z",
+   "revision": "6c7ee01adcbc9606b9ff4d08e0367620662f6391",
+   "revision_date": "2026-12-18T16:02:41Z",
+   "set": "held-out",
+   "stars": 9,
+   "topics": [
+    "bpmn",
+    "digital-twin",
+    "historian",
+    "hmi",
+    "industrial-automation",
+    "industrial-iot",
+    "iot",
+    "java",
+    "mes",
+    "modbus",
+    "mqtt",
+    "opc-ua",
+    "open-source",
+    "operational-technology",
+    "project-haystack",
+    "react",
+    "scada",
+    "self-hosted",
+    "snmp",
+    "spring-boot"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/iot-solutions-ru/ispf"
+  },
+  "iplus-framework/iPlus": {
+   "compose_files": [
+    {
+     "blob_sha": "fbc2d441b1f5da611e26e4b69ce67725795fbe05",
+     "path": "deploy/docker/docker-compose.yml",
+     "size": 3827
+    }
+   ],
+   "description": "iplus-framework software platform",
+   "headline_files": [
+    "deploy/docker/docker-compose.yml"
+   ],
+   "license": "GPL-3.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-16T17:46:09Z",
+   "revision": "aeb7fad8ae5215026cc2be74b190859dace067e1",
+   "revision_date": "2026-12-16T17:45:49Z",
+   "set": "held-out",
+   "stars": 11,
+   "topics": [
+    "industrial-edge",
+    "industry-40",
+    "low-code",
+    "low-code-framework",
+    "netcore",
+    "scada"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/iplus-framework/iPlus"
+  },
+  "lgustavopalmieri/microbroker-mqtt-edge": {
+   "compose_files": [
+    {
+     "blob_sha": "e1949011054d8ea13ef35811ce444d954111e20b",
+     "path": "docker-compose.yml",
+     "size": 260
+    },
+    {
+     "blob_sha": "d15364e12784a65b778d46c52539061ac1db34e1",
+     "path": "tests/k6/docker-compose.k6.yml",
+     "size": 460
+    }
+   ],
+   "description": "Lightweight MQTT 3.1.1 broker built from scratch on raw TCP in Go for edge computing in Industry 4.0. Receives data from up to 5 clients, persists to SQLite via FIFO queues, and dispatches to pluggable workers. Zero external runtime dependencies. ",
+   "headline_files": [
+    "docker-compose.yml",
+    "tests/k6/docker-compose.k6.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-06-04T23:32:41Z",
+   "revision": "79f4a5ea820e0eac1b921f3ef529fd7bd0cd20f0",
+   "revision_date": "2026-06-04T23:32:41Z",
+   "set": "held-out",
+   "stars": 1,
+   "topics": [
+    "edge-computing",
+    "go",
+    "golang",
+    "iiot",
+    "industry-4-0",
+    "manufacturing",
+    "mqtt",
+    "mqtt-broker"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/lgustavopalmieri/microbroker-mqtt-edge"
+  },
+  "lunasoft-llc/lunalink-examples": {
+   "compose_files": [
+    {
+     "blob_sha": "4dc2a071b01ff24aecdd74a1ffc6a750437df6a2",
+     "path": "monitoring/docker-compose.yml",
+     "size": 904
+    }
+   ],
+   "description": "Master and Node WinForms examples for LunaLink: live telemetry, remote writes, offline buffering and a Grafana dashboard over OpenTelemetry.",
+   "headline_files": [
+    "monitoring/docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-03T18:17:06Z",
+   "revision": "591efc43765cf40c655d4fd0c435e03b675ba1c0",
+   "revision_date": "2026-12-03T18:17:04Z",
+   "set": "held-out",
+   "stars": 1,
+   "topics": [
+    "csharp",
+    "dotnet",
+    "edge-computing",
+    "examples",
+    "grafana",
+    "industrial-iot",
+    "iot",
+    "lunalink",
+    "metrics",
+    "opentelemetry",
+    "prometheus",
+    "scada",
+    "telemetry",
+    "winforms"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/lunasoft-llc/lunalink-examples"
+  },
+  "martidu4/honey-ai": {
+   "compose_files": [
+    {
+     "blob_sha": "2e1c8e62bd479665af2e6e3a1b68853e291f8f97",
+     "path": "docker-compose.external-llm.yml",
+     "size": 822
+    },
+    {
+     "blob_sha": "3055f4a47645732c9d67d4aa5805e0ef20563458",
+     "path": "docker-compose.yml",
+     "size": 6122
+    },
+    {
+     "blob_sha": "9119f58d541cda5c414be262879efbb53fbebcea",
+     "path": "honeyfs/opt/app/docker-compose.yml",
+     "size": 535
+    }
+   ],
+   "description": "\ud83c\udf6f All-in-one AI honeypot powered by local LLMs. SSH, HTTP, FTP, Telnet, SMTP, MySQL, Redis, Git, VNC, RDP \u2014 with canary tokens, tarpits, GZIP bombs, and threat intel reporting.",
+   "headline_files": [
+    "docker-compose.external-llm.yml",
+    "docker-compose.yml",
+    "honeyfs/opt/app/docker-compose.yml"
+   ],
+   "license": "AGPL-3.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-03T15:56:57Z",
+   "revision": "c0d506bca56c215a3bd6665661ae68709e0ee5ab",
+   "revision_date": "2026-12-03T15:53:47Z",
+   "set": "held-out",
+   "stars": 18,
+   "topics": [
+    "ai",
+    "blue-team",
+    "cybersecurity",
+    "deception",
+    "hacking",
+    "honeypot",
+    "nodejs",
+    "ollama",
+    "red-team",
+    "security",
+    "ssh-honeypot",
+    "threat-intelligence"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/martidu4/honey-ai"
+  },
+  "mehmetemredereli9-glitch/FabrikaVerimlilik": {
+   "compose_files": [
+    {
+     "blob_sha": "039793fa9c2d3c5445f5eb570e3a49916ccf2cfe",
+     "path": "deploy/monitoring/docker-compose.monitoring.yml",
+     "size": 1173
+    },
+    {
+     "blob_sha": "352261ef4dab3b7129abba0a44adaa072725e8c5",
+     "path": "docker-compose.yml",
+     "size": 3556
+    }
+   ],
+   "description": "Fabrikalar i\u00e7in MES/OEE platformu: OPC UA ile canl\u0131 makine verisi, OEE/MTBF/SPC, ERP outbox entegrasyonu, MFA, \u015fifreli yedekleme. ASP.NET Core 10 \u00b7 PostgreSQL \u00b7 Docker",
+   "headline_files": [
+    "deploy/monitoring/docker-compose.monitoring.yml",
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-16T21:16:11Z",
+   "revision": "35e05205eaf1e983eaaa3c05cd26e0b2962ad993",
+   "revision_date": "2026-12-13T16:29:32Z",
+   "set": "held-out",
+   "stars": 1,
+   "topics": [],
+   "tree_truncated": false,
+   "url": "https://github.com/mehmetemredereli9-glitch/FabrikaVerimlilik"
+  },
+  "mskvarc/andromeda": {
+   "compose_files": [
+    {
+     "blob_sha": "301b108de901c33fe80ab74b6f7bd91164238c8e",
+     "path": "docker/compose/docker-compose.yaml",
+     "size": 1597
+    },
+    {
+     "blob_sha": "7a2d92ce5aef86a1c62c0ddc9e69d6a0f416bad7",
+     "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+     "size": 40321
+    },
+    {
+     "blob_sha": "08337e0fbc0ea039bdeb7b9db42460fd2f9bef61",
+     "path": "tools/andromeda-test-suite/stacks/base/docker-compose.yaml",
+     "size": 2123
+    },
+    {
+     "blob_sha": "20e2776e53b4001f860067dbd727fdec31f88582",
+     "path": "tools/andromeda-test-suite/stacks/interoperability/docker-compose.yaml",
+     "size": 4133
+    },
+    {
+     "blob_sha": "65bf937e58a231547a974033083e8138d630e51a",
+     "path": "tools/andromeda-test-suite/stacks/multi/docker-compose.yaml",
+     "size": 6680
+    },
+    {
+     "blob_sha": "c2d7a88c915e4d23f809cb9fe0972cc7a313e378",
+     "path": "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+     "size": 18514
+    },
+    {
+     "blob_sha": "036e9fd1b8decf8260b174b5ed2b4b2109757995",
+     "path": "tools/andromeda-test-suite/stacks/templates/docker-compose.yaml",
+     "size": 4031
+    },
+    {
+     "blob_sha": "125465ee322079b63f7119b495bf54f94f2a49c9",
+     "path": "tools/andromeda-test-suite/stacks/upgrade/docker-compose.yaml",
+     "size": 9150
+    }
+   ],
+   "description": "Strict NGSI-LD context broker in Rust, with the full ETSI v1.9.1 API. Built for smart cities, digital twins and data spaces.",
+   "headline_files": [
+    "docker/compose/docker-compose.yaml",
+    "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+    "tools/andromeda-test-suite/stacks/base/docker-compose.yaml",
+    "tools/andromeda-test-suite/stacks/interoperability/docker-compose.yaml",
+    "tools/andromeda-test-suite/stacks/multi/docker-compose.yaml",
+    "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+    "tools/andromeda-test-suite/stacks/templates/docker-compose.yaml",
+    "tools/andromeda-test-suite/stacks/upgrade/docker-compose.yaml"
+   ],
+   "license": "EUPL-1.2",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-17T18:39:35Z",
+   "revision": "0c503ce3697ab478321b4caf305244347bdde784",
+   "revision_date": "2026-12-17T18:39:32Z",
+   "set": "held-out",
+   "stars": 7,
+   "topics": [
+    "context-broker",
+    "context-information-management",
+    "data-spaces",
+    "dataspace",
+    "dataspaces",
+    "digital-twin",
+    "digital-twins",
+    "etsi",
+    "fiware",
+    "iot",
+    "json-ld",
+    "linked-data",
+    "local-digital-twin",
+    "ngsi-ld",
+    "ngsi-ld-broker",
+    "smart-cities",
+    "smart-city",
+    "smart-data-models",
+    "smartcity"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/mskvarc/andromeda"
+  },
+  "murat-suer/pdm-predictive-maintenance": {
+   "compose_files": [
+    {
+     "blob_sha": "9bf8fabfb2b5b96f569b01d9b3515ec5ea155e7f",
+     "path": "docker-compose.yml",
+     "size": 2660
+    }
+   ],
+   "description": "Industrial AI predictive maintenance \u2014 physics-based simulation, explainable ML (SHAP, conformal RUL), ISA-18.2 alarm management, EU AI Act-compliant decision engine. Live demo: pdm.muratsuer.eu",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-17T01:44:40Z",
+   "revision": "4eab877dac4c1594e47f3a81205fd8a35c75ded1",
+   "revision_date": "2026-12-17T01:44:38Z",
+   "set": "development",
+   "stars": 2,
+   "topics": [
+    "anomaly-detection",
+    "conformal-prediction",
+    "digital-twin",
+    "eu-ai-act",
+    "fastapi",
+    "industrial-ai",
+    "isa-18-2",
+    "machine-learning",
+    "predictive-maintenance",
+    "react",
+    "redis-streams",
+    "remaining-useful-life",
+    "shap",
+    "timescaledb",
+    "xgboost"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/murat-suer/pdm-predictive-maintenance"
+  },
+  "mushorg/conpot": {
+   "compose_files": [
+    {
+     "blob_sha": "a3e75a463a31a853913215219e246b99b9f41d58",
+     "path": "docker-compose.yml",
+     "size": 340
+    }
+   ],
+   "description": "ICS/SCADA honeypot",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "GPL-2.0",
+   "named_pilot_candidate": true,
+   "pushed_at": "2026-12-04T17:58:25Z",
+   "revision": "dbf83d508b2f2530c8b508cd02b420aff598871e",
+   "revision_date": "2026-12-04T17:58:06Z",
+   "set": "development",
+   "stars": 1560,
+   "topics": [
+    "hacktoberfest",
+    "honeypot",
+    "ics",
+    "python",
+    "scada",
+    "security"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/mushorg/conpot"
+  },
+  "netbeheernederland/iec61850-websocket": {
+   "compose_files": [
+    {
+     "blob_sha": "2b8e5bacdf654cdc8d8a2e0fb01d8758577f06ca",
+     "path": "examples/rti-demo/docker-compose.io.yaml",
+     "size": 1923
+    },
+    {
+     "blob_sha": "c4bfff12f65ff62ac2a85a53e9842fecd91c1bd4",
+     "path": "examples/rti-demo/docker-compose.leds.yaml",
+     "size": 1268
+    },
+    {
+     "blob_sha": "761adc0013a291fd472dcc0937919dbaf557604c",
+     "path": "examples/rti-demo/docker-compose.yml",
+     "size": 8680
+    },
+    {
+     "blob_sha": "e236a0c79847d1a0fc2af58015d1d7a00385f141",
+     "path": "examples/rti-plugins/dr_leds/docker-compose.yaml",
+     "size": 949
+    },
+    {
+     "blob_sha": "553f68f61c8a4af46f977119e0fb290b1f75cc6e",
+     "path": "examples/rti-plugins/dr_panel/docker-compose.pi.yaml",
+     "size": 1304
+    },
+    {
+     "blob_sha": "3f2b3bbc0239cb9334a99b614a0a84862b58f4c0",
+     "path": "examples/rti-plugins/dr_panel/docker-compose.yaml",
+     "size": 1529
+    },
+    {
+     "blob_sha": "0af95ea89ea6714a39fa8181650e95f5552eb6af",
+     "path": "scripts/keycloak/docker-compose.yml",
+     "size": 1074
+    }
+   ],
+   "description": "This project explores how IEC 61850-based information models and messages can be transported using modern web technologies, specifically WebSockets.",
+   "headline_files": [
+    "examples/rti-demo/docker-compose.io.yaml",
+    "examples/rti-demo/docker-compose.leds.yaml",
+    "examples/rti-demo/docker-compose.yml",
+    "examples/rti-plugins/dr_leds/docker-compose.yaml",
+    "examples/rti-plugins/dr_panel/docker-compose.pi.yaml",
+    "examples/rti-plugins/dr_panel/docker-compose.yaml",
+    "scripts/keycloak/docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-11-30T13:30:07Z",
+   "revision": "712c1bacb6b1ef922943f14cbecfc4cf1bf94ad8",
+   "revision_date": "2026-11-06T09:43:45Z",
+   "set": "held-out",
+   "stars": 8,
+   "topics": [
+    "iec61850",
+    "oauth2",
+    "tls",
+    "websocket"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/netbeheernederland/iec61850-websocket"
+  },
+  "nilres/OpenECraft": {
+   "compose_files": [
+    {
+     "blob_sha": "4d568d6b6ef42dae1fc3b9aa39aebb3d87cbb448",
+     "path": "installer/docker/compose.yaml",
+     "size": 6349
+    }
+   ],
+   "description": "Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web",
+   "headline_files": [
+    "installer/docker/compose.yaml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-18T16:21:23Z",
+   "revision": "555e2308351cbce6fe9c748b157c930de5f50f1a",
+   "revision_date": "2026-12-18T16:21:22Z",
+   "set": "development",
+   "stars": 219,
+   "topics": [
+    "3d",
+    "cad",
+    "cae",
+    "control-panel",
+    "ecad",
+    "egui",
+    "electrical-cad",
+    "electrical-engineering",
+    "eplan",
+    "iec-60617",
+    "industrial-automation",
+    "mcp",
+    "mcp-server",
+    "panel-layout",
+    "plc",
+    "rust",
+    "schematic",
+    "schematic-editor",
+    "wasm",
+    "wiring-diagram"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/nilres/OpenECraft"
+  },
+  "nithya-prakash/FleetOps": {
+   "compose_files": [
+    {
+     "blob_sha": "b80aaed2ae88fa603a258710cfd034b6e8fca63a",
+     "path": "compose.yaml",
+     "size": 2767
+    }
+   ],
+   "description": "MLOps for edge AI: central model registry, quality-gated canary rollout with automatic rollback, drift detection and edge inference over MQTT. Trained and replayed on real hydraulic-rig data. MLflow, Prometheus, Grafana, FastAPI, Docker.",
+   "headline_files": [
+    "compose.yaml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-14T10:24:37Z",
+   "revision": "48edae7ca11ff5a351304bf6ee64568ba71f1e74",
+   "revision_date": "2026-12-14T10:24:33Z",
+   "set": "held-out",
+   "stars": 0,
+   "topics": [
+    "canary-deployment",
+    "docker",
+    "drift-detection",
+    "edge-ai",
+    "fastapi",
+    "github-actions",
+    "grafana",
+    "industrial-iot",
+    "industry-4-0",
+    "mlflow",
+    "mlops",
+    "model-deployment",
+    "mqtt",
+    "observability",
+    "prometheus"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/nithya-prakash/FleetOps"
+  },
+  "otfabric/iec61850-interop": {
+   "compose_files": [
+    {
+     "blob_sha": "0102763eae9036c610179c44dde060c2afee0294",
+     "path": "compose.yaml",
+     "size": 2913
+    }
+   ],
+   "description": "Docker-based IEC 61850 interoperability testbed for MMS, GOOSE and Sampled Values (SV), with 4 independent stacks, SCL fixtures and automated tests.",
+   "headline_files": [
+    "compose.yaml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-04T05:18:06Z",
+   "revision": "abdeec07752716a1cf866b27ad5a81313a890466",
+   "revision_date": "2026-12-04T05:18:05Z",
+   "set": "held-out",
+   "stars": 1,
+   "topics": [
+    "docker",
+    "goose",
+    "goose-protocol",
+    "iec-61850",
+    "iec61850",
+    "iec61850-interop",
+    "iec61850-sv",
+    "iec61850bean",
+    "ied",
+    "iiec61850-9-2",
+    "integration-testing",
+    "interoperability-testing",
+    "iso-9506",
+    "libiec61850",
+    "mms",
+    "mms-protocol",
+    "protocol-testing",
+    "sampled-values",
+    "substation-automation",
+    "test-fixtures"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/otfabric/iec61850-interop"
+  },
+  "patdhlk/taktora": {
+   "compose_files": [
+    {
+     "blob_sha": "b34b16812fbf68df1760ca4a0068ec645d53e556",
+     "path": "examples/mqtt-pubsub-real/docker-compose.yml",
+     "size": 727
+    }
+   ],
+   "description": "Rust execution framework on top of iceoryx2",
+   "headline_files": [
+    "examples/mqtt-pubsub-real/docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-11-23T15:27:30Z",
+   "revision": "3c4eff2ff758dc440377ea4b693941cb1274dd9a",
+   "revision_date": "2026-11-23T15:19:23Z",
+   "set": "held-out",
+   "stars": 41,
+   "topics": [
+    "beckhoff",
+    "can",
+    "ethercat",
+    "executor-runtime",
+    "iceoryx2",
+    "industrial-automation",
+    "industrial-iot",
+    "plc",
+    "real-time",
+    "sdv",
+    "shared-memory",
+    "zenoh",
+    "zero-copy-ipc"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/patdhlk/taktora"
+  },
+  "quentinnippert/bacnet-simulator": {
+   "compose_files": [
+    {
+     "blob_sha": "29c37116ad3008a7dd0b704f9006ee523b4ea8b0",
+     "path": "docker-compose.dev.yml",
+     "size": 143
+    },
+    {
+     "blob_sha": "e9b7401cb2111bba5249895211e634bf4e894fad",
+     "path": "docker-compose.yml",
+     "size": 338
+    }
+   ],
+   "description": "Open-source BACnet/IP simulator for testing BACnet clients, BMS integrations, SCADA connectors, and HVAC automation without physical devices.",
+   "headline_files": [
+    "docker-compose.dev.yml",
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-09-14T12:40:47Z",
+   "revision": "d06fccb963abd4c773f6b5dd74e12f9ec79a5edd",
+   "revision_date": "2026-09-14T12:40:37Z",
+   "set": "held-out",
+   "stars": 23,
+   "topics": [
+    "bac0",
+    "bacnet",
+    "bacnet-ip",
+    "bacnet-simulator",
+    "bacpypes",
+    "bms",
+    "building-automation",
+    "building-management-system",
+    "digital-twin",
+    "docker",
+    "fastapi",
+    "hvac",
+    "industrial-iot",
+    "integration-testing",
+    "iot",
+    "scada",
+    "simulation",
+    "smart-building",
+    "testing",
+    "virtual-devices"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/quentinnippert/bacnet-simulator"
+  },
+  "radikonreturn/manufacture-balance": {
+   "compose_files": [
+    {
+     "blob_sha": "bac1476781ea4e9c4b26ed2b71093a9c8f7681aa",
+     "path": "docker-compose.yml",
+     "size": 210
+    }
+   ],
+   "description": "\ud83c\udfed Sustainable Lean Manufacturing 4.0 Dashboard \u2014 Assembly Line Balancing (RPW + Greedy), Energy Waste Analysis, Digital Operator JES, and Scenario Comparison. Built with Streamlit & Plotly.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-07-09T18:44:10Z",
+   "revision": "f6e8ba93cf5215d3a7c2c1e60108860e72a85bb8",
+   "revision_date": "2026-07-09T18:43:54Z",
+   "set": "held-out",
+   "stars": 0,
+   "topics": [
+    "assembly-line-balancing",
+    "industry-4-0",
+    "lean-manufacturing",
+    "operator-4-0",
+    "python",
+    "rpw-algorithm"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/radikonreturn/manufacture-balance"
+  },
+  "reductstore/reductstore": {
+   "compose_files": [
+    {
+     "blob_sha": "eb9aec82eb55cf2a226d63cf295211d0e4781ea3",
+     "path": "misc/docker/docker-compose.yml",
+     "size": 1151
+    }
+   ],
+   "description": "High-performance, time-indexed object storage for robotics and industrial IoT",
+   "headline_files": [
+    "misc/docker/docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-18T15:36:31Z",
+   "revision": "905a26d91b8cafb29148b197d17722733082998b",
+   "revision_date": "2026-12-18T15:35:58Z",
+   "set": "held-out",
+   "stars": 593,
+   "topics": [
+    "ai",
+    "big-data",
+    "bigdata",
+    "blob-storage",
+    "edge-computing",
+    "etl",
+    "historian",
+    "iiot",
+    "iot",
+    "reductstore",
+    "robotics",
+    "storage",
+    "storage-engine",
+    "time-series",
+    "timeseries"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/reductstore/reductstore"
+  },
+  "referefref/Python-Honeypot-nx": {
+   "compose_files": [
+    {
+     "blob_sha": "c623692ddd2d56b99405303eb7727433179deaa7",
+     "path": "docker-compose-host.yml",
+     "size": 273
+    },
+    {
+     "blob_sha": "ab1fca15031d0491633fbe7dd57f53712be68d34",
+     "path": "docker-compose.yml",
+     "size": 1132
+    }
+   ],
+   "description": "OWASP Honeypot (Python-Honeypot) adapted to build and run on current Linux, Docker and Python",
+   "headline_files": [
+    "docker-compose-host.yml",
+    "docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-10-28T08:02:19Z",
+   "revision": "c73a41143d58f181655548f304e96d4d86b43c5b",
+   "revision_date": "2026-10-28T06:37:44Z",
+   "set": "held-out",
+   "stars": 0,
+   "topics": [],
+   "tree_truncated": false,
+   "url": "https://github.com/referefref/Python-Honeypot-nx"
+  },
+  "riclolsen/json-scada": {
+   "compose_files": [
+    {
+     "blob_sha": "c7d95ce83814f7e41973eb67a5cb37ec315df14f",
+     "path": "compile-docker/docker-compose.yaml",
+     "size": 6344
+    },
+    {
+     "blob_sha": "36bd08e172b947c3878e753f656c88b58661f26d",
+     "path": "demo-docker/docker-compose-alt.yaml",
+     "size": 6538
+    },
+    {
+     "blob_sha": "0a3f384afaeb9c436c5e5ce45eb4c962e9c7a874",
+     "path": "demo-docker/docker-compose.yaml",
+     "size": 22521
+    }
+   ],
+   "description": "A portable and scalable SCADA/EMS/IIoT-I4.0/Gateway platform centered on the MongoDB database server.",
+   "headline_files": [
+    "compile-docker/docker-compose.yaml",
+    "demo-docker/docker-compose-alt.yaml",
+    "demo-docker/docker-compose.yaml"
+   ],
+   "license": "GPL-3.0",
+   "named_pilot_candidate": true,
+   "pushed_at": "2026-12-16T22:00:20Z",
+   "revision": "80aa59a92c2f5b716a1507b263dcec73fa2b7553",
+   "revision_date": "2026-12-16T22:00:20Z",
+   "set": "development",
+   "stars": 532,
+   "topics": [
+    "cgmes",
+    "cim",
+    "dnp3",
+    "ems",
+    "iccp",
+    "iec60870-5-104",
+    "iec60870-6",
+    "iec61131-3",
+    "iec61850",
+    "industry-40",
+    "iot",
+    "mongodb",
+    "mqtt",
+    "opc-ua",
+    "power-systems",
+    "protocol-gateway",
+    "scada",
+    "sparkplug-b",
+    "substation",
+    "tase2"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/riclolsen/json-scada"
+  },
+  "sagoo-cloud/sagooiot": {
+   "compose_files": [
+    {
+     "blob_sha": "1a1ebfdef9ced8145d495189ff1e6b20d74064ee",
+     "path": "manifest/docker-compose/docker-compose.yaml",
+     "size": 1534
+    }
+   ],
+   "description": "SagooIOT\u662f\u4e00\u4e2a\u57fa\u4e8egolang\u5f00\u53d1\u7684\u5f00\u6e90\u7684\u4f01\u4e1a\u7ea7\u7269\u8054\u7f51\u57fa\u7840\u5f00\u53d1\u5e73\u53f0\u3002\u8d1f\u8d23\u8bbe\u5907\u7ba1\u7406\u548c\u534f\u8bae\u6570\u636e\u7ba1\u7406\uff0c\u652f\u6301\u8de8\u5e73\u53f0\u7684\u7269\u8054\u7f51\u63a5\u5165\u53ca\u7ba1\u7406\u65b9\u6848\uff0c\u5e73\u53f0\u5b9e\u73b0\u4e86\u7269\u8054\u7f51\u5f00\u53d1\u76f8\u5173\u7684\u57fa\u7840\u529f\u80fd\uff0c\u57fa\u4e8e\u8be5\u529f\u80fd\u53ef\u4ee5\u5feb\u901f\u7684\u642d\u5efa\u8d77\u4e00\u6574\u5957\u7684IOT\u76f8\u5173\u7684\u4e1a\u52a1\u7cfb\u7edf\u3002\u65e8\u5728\u901a\u8fc7\u53ef\u590d\u7528\u7684\u7ec4\u4ef6\uff0c\u51cf\u5c11\u5f00\u53d1\u5de5\u4f5c\uff0c\u7b80\u5316\u548c\u52a0\u901f\u7269\u8054\u7f51\u5f00\u53d1\u4ea4\u4ed8\u3002\u9002\u914d\u591a\u79cd\u63a5\u5165\u534f\u8bae(TCP,MQTT,UDP,CoAP,HTTP,GRPC,RPC\u7b49)",
+   "headline_files": [
+    "manifest/docker-compose/docker-compose.yaml"
+   ],
+   "license": "LGPL-3.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-08-12T03:12:19Z",
+   "revision": "5a1a95414004393d068e0fdad25668f88bc126b4",
+   "revision_date": "2026-08-12T03:12:14Z",
+   "set": "held-out",
+   "stars": 900,
+   "topics": [
+    "goframe",
+    "gwt",
+    "iot",
+    "modbus",
+    "mqtt",
+    "vue-admin"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/sagoo-cloud/sagooiot"
+  },
+  "shrutej27/industrial-iot-data-pipeline": {
+   "compose_files": [
+    {
+     "blob_sha": "dc7a2df336f3bd6c65394bdfb8b6cc846b6b949e",
+     "path": "docker-compose.override.yml",
+     "size": 932
+    },
+    {
+     "blob_sha": "b35fdf97c49cf57934bb9078ba1131e644fa6406",
+     "path": "docker-compose.yml",
+     "size": 10888
+    }
+   ],
+   "description": "Fully containerized Industrial IoT data pipeline \u2014 simulates 5 CNC machines via MQTT & OPC-UA, ingests sensor data through Node-RED into InfluxDB, validates ERP CSV with Pydantic, detects anomalies via Z-score, visualizes in Grafana (4 dashboards + alerts), and exposes a FastAPI REST API. One command: docker compose up.",
+   "headline_files": [
+    "docker-compose.override.yml",
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-03-16T00:17:35Z",
+   "revision": "904baee13d8dc6382dc7ff23ffbaf8262e370f4c",
+   "revision_date": "2026-03-16T00:17:25Z",
+   "set": "held-out",
+   "stars": 2,
+   "topics": [],
+   "tree_truncated": false,
+   "url": "https://github.com/shrutej27/industrial-iot-data-pipeline"
+  },
+  "silverlabs-dev/Silver-OPCUA-Toolkit": {
+   "compose_files": [
+    {
+     "blob_sha": "cb13cad7d5f3d6f14f7e555fd017ba9734618ccc",
+     "path": "docker-compose.yml",
+     "size": 1151
+    }
+   ],
+   "description": "Open-source industrial OPC UA platform for realtime monitoring and visualization.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "Apache-2.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-06-08T22:15:36Z",
+   "revision": "0de4ef6c64b87dead06cd1e632786fca2dd009b4",
+   "revision_date": "2026-06-08T22:15:30Z",
+   "set": "held-out",
+   "stars": 5,
+   "topics": [
+    "docker",
+    "fastapi",
+    "iiot",
+    "industrial-automation",
+    "industrial-iot",
+    "industry-4-0",
+    "opc-ua",
+    "opc-ua-client",
+    "python",
+    "react",
+    "realtime-monitoring",
+    "scada",
+    "smart-factory",
+    "typescript",
+    "websocket"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/silverlabs-dev/Silver-OPCUA-Toolkit"
+  },
+  "smithaldon1/deltav-mcp": {
+   "compose_files": [
+    {
+     "blob_sha": "45bcceadff0ef842005ae84976fecb5e952669c2",
+     "path": "docker-compose.yml",
+     "size": 3684
+    }
+   ],
+   "description": "DeltaV MCP Server for Edge API and OPC-UA. Contains a REST API and OPC-UA server with simulated values and a browser UI.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "GPL-3.0",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-05-07T18:22:41Z",
+   "revision": "c4b8e14ab9426632ad7f1419a689274c18ee46b9",
+   "revision_date": "2026-05-07T18:20:54Z",
+   "set": "held-out",
+   "stars": 2,
+   "topics": [
+    "agentic-ai",
+    "deltav",
+    "deltav-edge",
+    "industrial-automation",
+    "industry-40",
+    "mcp-server",
+    "opc-ua",
+    "rest-api"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/smithaldon1/deltav-mcp"
+  },
+  "suoten/EdgeLiteGateway-Go": {
+   "compose_files": [
+    {
+     "blob_sha": "fe285f1de89e37ea120b1f0d70e7d5516b2ef006",
+     "path": "docker/docker-compose.dev.yml",
+     "size": 999
+    },
+    {
+     "blob_sha": "0b365950cd9fc5552817457f39a2fd44b7e62ab0",
+     "path": "docker/docker-compose.yml",
+     "size": 6702
+    }
+   ],
+   "description": "Open-source industrial edge AI gateway in Go: 10 protocols + ONNX inference + rule engine, single-binary deployment, prebuilt linux amd64/arm64/armv7.",
+   "headline_files": [
+    "docker/docker-compose.dev.yml",
+    "docker/docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-10-10T13:32:12Z",
+   "revision": "b71f732823d0a1663a9d9c4371c533096320ace5",
+   "revision_date": "2026-10-10T13:32:12Z",
+   "set": "held-out",
+   "stars": 3,
+   "topics": [
+    "edge-ai",
+    "edge-computing",
+    "industrial-iot",
+    "iot",
+    "iot-gateway",
+    "modbus",
+    "onnx",
+    "opc-ua",
+    "plc",
+    "s7"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/suoten/EdgeLiteGateway-Go"
+  },
+  "suoten/IoT-ZTNA": {
+   "compose_files": [
+    {
+     "blob_sha": "588906629e4252a2201e556aec26cd3852c81029",
+     "path": "docker-compose.yml",
+     "size": 1692
+    }
+   ],
+   "description": "\ud83d\udd12 Zero-trust network access gateway for IoT \u2014 Rust + eBPF/XDP line-rate filtering + AI behavior detection.",
+   "headline_files": [
+    "docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-12-16T00:52:20Z",
+   "revision": "16070cc631e2db8d3a15bd46ea7f3a1f78da16f6",
+   "revision_date": "2026-12-16T00:52:19Z",
+   "set": "held-out",
+   "stars": 2,
+   "topics": [
+    "autoencoder",
+    "cybersecurity",
+    "ebpf",
+    "iiot",
+    "industrial-iot",
+    "iot",
+    "iot-security",
+    "modbus",
+    "mqtt",
+    "mtls",
+    "rust",
+    "spiiffe",
+    "xdp",
+    "zero-trust",
+    "ztna"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/suoten/IoT-ZTNA"
+  },
+  "virtual-robotic/virtual-robotic": {
+   "compose_files": [
+    {
+     "blob_sha": "b8632106c4520c6af9f101d1c277dcb9a8f5580f",
+     "path": "Lab.Panda 2.4/.devcontainer/docker-compose.windows-sim.yml",
+     "size": 1182
+    },
+    {
+     "blob_sha": "8b639f5828589d5a9410ee7ee0a4c9172ce1681e",
+     "path": "Lab.Panda 2.4/.devcontainer/docker-compose.windows.yml",
+     "size": 2486
+    },
+    {
+     "blob_sha": "7ad1693157e3a1990cc3c177e1f9980b6a0e9673",
+     "path": "Lab.Panda 2.4/.devcontainer/docker-compose.yml",
+     "size": 3444
+    },
+    {
+     "blob_sha": "44da83dce9a4e0a2c0fadfc39dddec6858d42a1b",
+     "path": "Lab.Panda 2.4/.devcontainer2/docker-compose.windows-sim.yml",
+     "size": 923
+    },
+    {
+     "blob_sha": "bfdaae3c49b259ab683c0cd92d71f1988e44b371",
+     "path": "Lab.Panda 2.4/.devcontainer2/docker-compose.yml",
+     "size": 3793
+    },
+    {
+     "blob_sha": "f6357cf9c5011caf9942c2b968a92bb8c0f1dcb9",
+     "path": "Taller_Administracion/docker-compose.yml",
+     "size": 843
+    }
+   ],
+   "description": "Proyecto de aficionado: gemelo digital de un peque\u00f1o taller. Dos brazos rob\u00f3ticos Panda simulados en Webots + ROS 2 clasifican cubos por color, y una web de pedidos lleva almac\u00e9n, albaranes y facturas. Hecho con Claude Code.",
+   "headline_files": [
+    "Lab.Panda 2.4/.devcontainer/docker-compose.windows-sim.yml",
+    "Lab.Panda 2.4/.devcontainer/docker-compose.windows.yml",
+    "Lab.Panda 2.4/.devcontainer/docker-compose.yml",
+    "Lab.Panda 2.4/.devcontainer2/docker-compose.windows-sim.yml",
+    "Lab.Panda 2.4/.devcontainer2/docker-compose.yml",
+    "Taller_Administracion/docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-09-30T15:48:44Z",
+   "revision": "ba4c5a6be93869acad8d2642b437e8b5ceaec4a7",
+   "revision_date": "2026-09-30T15:48:42Z",
+   "set": "development",
+   "stars": 0,
+   "topics": [
+    "business-simulation",
+    "claude-code",
+    "computer-vision",
+    "digital-twin",
+    "erp",
+    "fastapi",
+    "franka-panda",
+    "industry-4-0",
+    "inventory-management",
+    "invoicing",
+    "manufacturing",
+    "order-management",
+    "pick-and-place",
+    "process-simulation",
+    "raspberry-pi-pico",
+    "robotics",
+    "ros2",
+    "simulation",
+    "smart-factory",
+    "webots"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/virtual-robotic/virtual-robotic"
+  },
+  "volkanalkilic/Proxus_MQTT_Bench": {
+   "compose_files": [
+    {
+     "blob_sha": "61453fe16a34836fcf138c0de780d379736a9cda",
+     "path": "config/docker-compose.yml",
+     "size": 1889
+    }
+   ],
+   "description": "Proxus MQTT Bench is a comprehensive benchmarking tool designed to evaluate the performance of various MQTT brokers.",
+   "headline_files": [
+    "config/docker-compose.yml"
+   ],
+   "license": "MIT",
+   "named_pilot_candidate": false,
+   "pushed_at": "2026-06-06T16:18:07Z",
+   "revision": "d65354486fc4a8b4812828844548bf04c502c5ab",
+   "revision_date": "2026-06-06T16:18:07Z",
+   "set": "held-out",
+   "stars": 8,
+   "topics": [
+    "activemq",
+    "benchmark",
+    "docker",
+    "emqx",
+    "hivemq",
+    "iiot",
+    "industrial-iot",
+    "iot",
+    "iot-platform",
+    "mqtt",
+    "mqtt-broker",
+    "proxus",
+    "rabbitmq",
+    "unified-namespace"
+   ],
+   "tree_truncated": false,
+   "url": "https://github.com/volkanalkilic/Proxus_MQTT_Bench"
+  }
+ },
+ "search_date": "2026-12-18",
+ "seed": "p2-v1"
+}

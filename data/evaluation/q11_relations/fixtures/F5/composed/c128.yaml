@@ -1,0 +1,55 @@
+---
+volumes:
+    cache: {}
+services:
+    app:
+        cap_drop:
+        - 'ALL'
+        cap_add:
+        - 'SYS_PTRACE'
+        volumes:
+        -   type: 'volume'
+            source: 'cache'
+            target: '/cache'
+        -   type: 'bind'
+            source: './conf'
+            target: '/conf'
+            read_only: true
+        -   type: 'tmpfs'
+            target: '/run'
+        -   type: 'bind'
+            source: '/srv/data'
+            target: '/data'
+            read_only: true
+        -   type: 'bind'
+            source: '/var/log/app'
+            target: '/logs'
+        image: 'alpine:3.20'
+        user: '1000:1000'
+        ports:
+        - '8080:80'
+        - '127.0.0.1:5353:53/udp'
+        networks:
+        - 'front'
+        - 'back'
+        healthcheck:
+            test:
+            - 'CMD'
+            - 'true'
+            interval: '30s'
+    worker:
+        networks:
+            back:
+                aliases:
+                - 'worker'
+        read_only: true
+        image: 'alpine:3.20'
+        volumes:
+        -   type: 'volume'
+            source: 'cache'
+            target: '/cache'
+        restart: 'unless-stopped'
+networks:
+    front: {}
+    back:
+        internal: true

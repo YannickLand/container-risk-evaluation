@@ -1,0 +1,28 @@
+x-base1: &base1
+  volumes:
+    - "/var:/host-var"  # trailing note
+  ports:
+    - "3000:3000"
+  pid: host
+services:
+  analyzer:
+    <<: *base1
+    image: "analyzer:latest"
+    user: "1001:1001"
+    cgroup: host
+    cap_drop:
+      - CAP_ALL
+    cap_add:
+      - CAP_SYS_PTRACE
+    # note 82
+    networks:
+      - reverse-proxy
+    # note 32
+    healthcheck:  # trailing note
+      test:
+        - CMD
+        - "true"  # trailing note
+      interval: "30s"
+networks:
+  reverse-proxy:
+    external: true

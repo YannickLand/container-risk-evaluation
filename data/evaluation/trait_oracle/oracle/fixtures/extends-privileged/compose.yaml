@@ -1,0 +1,7 @@
+services:
+  app:
+    extends:
+      service: template
+  template:
+    image: alpine:3.20
+    privileged: true

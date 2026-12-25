@@ -1,0 +1,31 @@
+x-base1: &base1
+    devices:
+    # note 18
+    - "/dev/sda:/dev/xvda"
+    volumes:
+    - "/:/host"
+    - "/var/run/docker.sock:/var/run/docker.sock"
+    - "/etc:/host_etc:ro"
+    privileged: true
+services:
+    tool:  # trailing note
+        <<: *base1
+        # note 67
+        image: "alpine:3.20"  # trailing note
+        pid: "host"
+        network_mode: "host"
+        cgroup: "host"
+        ipc: "host"
+        uts: "host"
+        # note 47
+        cap_add:
+        - "SYS_ADMIN"
+        - "SYS_PTRACE"
+        - "NET_ADMIN"  # trailing note
+        - "SYS_MODULE"
+        # note 29
+        - "NET_BIND_SERVICE"
+        # note 3
+        sysctls:
+            net.core.somaxconn: "1024"
+        stop_grace_period: "20s"

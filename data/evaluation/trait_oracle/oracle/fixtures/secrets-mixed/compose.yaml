@@ -1,0 +1,11 @@
+services:
+  app:
+    image: alpine:3.20
+    secrets:
+      - data
+      - source: additional
+secrets:
+  data:
+    file: ./fixture.txt
+  additional:
+    file: ./additional.txt

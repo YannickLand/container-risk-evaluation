@@ -1,0 +1,2800 @@
+{
+ "seed": "q33-v1",
+ "cap_per_repository": 15,
+ "search_date": "2026-12-18",
+ "pairs": [
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "6ff04efbfa665ba745ae42efe673a576241d8aa5",
+   "after": "5265130992695ef6611142e3ba9ce1c4590cc2a8",
+   "after_date": "2022-10-18T10:24:31Z",
+   "id": "P0000"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "54a1fa9be78f5b0368498247b717a0f714c8708c",
+   "after": "c8747bf42073a71d7a7479120276139608b0c16e",
+   "after_date": "2022-10-24T16:12:17Z",
+   "id": "P0001"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "c8747bf42073a71d7a7479120276139608b0c16e",
+   "after": "d5eea15baeec235d257927b07dd483e7d13ca6de",
+   "after_date": "2022-10-27T13:53:22Z",
+   "id": "P0002"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "d5eea15baeec235d257927b07dd483e7d13ca6de",
+   "after": "35dbf823e11c3dbd42e22ea5c0d9f4b5ecddb1a9",
+   "after_date": "2022-11-22T15:50:28Z",
+   "id": "P0003"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "35dbf823e11c3dbd42e22ea5c0d9f4b5ecddb1a9",
+   "after": "28b61450ae1f61838dd0ab10fb3e1fc287b0af2c",
+   "after_date": "2022-11-24T10:11:24Z",
+   "id": "P0004"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "28b61450ae1f61838dd0ab10fb3e1fc287b0af2c",
+   "after": "be24583c3e6b90a066193e49fb020316e8fd4c70",
+   "after_date": "2022-11-30T11:44:56Z",
+   "id": "P0005"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "3b7ffd9f28fdf5ea768cdf576603df61e330d75e",
+   "after": "e4ebc3f2def69a85f5e3dd3d35545ed10bfe7d40",
+   "after_date": "2022-12-22T10:58:03Z",
+   "id": "P0006"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "aed0b12d438889b7d38116d38ed08e29ded384de",
+   "after": "43c1851022a3a33bcc45924f4af12bd9398161f7",
+   "after_date": "2023-02-02T14:25:07Z",
+   "id": "P0007"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "c136bd3cf850ab3c54afd6485702edfc9efdcf1c",
+   "after": "b1f4b1c16d7d666704c1d313e11f82e89b12d297",
+   "after_date": "2023-10-26T14:07:57Z",
+   "id": "P0008"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "b1f4b1c16d7d666704c1d313e11f82e89b12d297",
+   "after": "ce1e7e022c0513a4c47ee92a80ad3113b0ff4144",
+   "after_date": "2024-02-28T10:59:02Z",
+   "id": "P0009"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "ce1e7e022c0513a4c47ee92a80ad3113b0ff4144",
+   "after": "c4aed93e6a1aa4af1cfbbf3f7304e7a5b6f26294",
+   "after_date": "2024-03-01T10:02:40Z",
+   "id": "P0010"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "c4aed93e6a1aa4af1cfbbf3f7304e7a5b6f26294",
+   "after": "f5fd0b4b3734fb8cf601473610078277f22e4857",
+   "after_date": "2024-03-25T10:42:26Z",
+   "id": "P0011"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "f5fd0b4b3734fb8cf601473610078277f22e4857",
+   "after": "da85d370ba3a8afcd4c290b571b12700612d0c7f",
+   "after_date": "2024-03-25T16:54:47Z",
+   "id": "P0012"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "648bcdfeb4bc9fa016833763062f735b724432f5",
+   "after": "c05e63ef416d4530be43465d75c3aba343dc47e6",
+   "after_date": "2024-04-19T09:35:59Z",
+   "id": "P0013"
+  },
+  {
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "set": "held-out",
+   "path": "test/docker-compose-test.yml",
+   "before": "28b61450ae1f61838dd0ab10fb3e1fc287b0af2c",
+   "after": "b1f4b1c16d7d666704c1d313e11f82e89b12d297",
+   "after_date": "2023-10-26T14:07:57Z",
+   "id": "P0014"
+  },
+  {
+   "repo": "Gr33ndev/OpenAmpere",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "fd2fab5c6fc329dcf4e88be25ce0294da552b0c2",
+   "after": "d67870705925d58564e4acda37fbfc62bb50e5c2",
+   "after_date": "2026-10-05T10:34:38Z",
+   "id": "P0015"
+  },
+  {
+   "repo": "Gr33ndev/OpenAmpere",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "d67870705925d58564e4acda37fbfc62bb50e5c2",
+   "after": "3be2757ea9084a4332d53804912fea8c49254ef2",
+   "after_date": "2026-10-05T15:52:51Z",
+   "id": "P0016"
+  },
+  {
+   "repo": "Gr33ndev/OpenAmpere",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "3be2757ea9084a4332d53804912fea8c49254ef2",
+   "after": "506b0573112db3260af5a6cf7fb8b05364376bf5",
+   "after_date": "2026-10-11T13:51:14Z",
+   "id": "P0017"
+  },
+  {
+   "repo": "Gr33ndev/OpenAmpere",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "506b0573112db3260af5a6cf7fb8b05364376bf5",
+   "after": "daa422652ae3412f90d1316937df2f99364d9719",
+   "after_date": "2026-10-13T20:42:45Z",
+   "id": "P0018"
+  },
+  {
+   "repo": "Gr33ndev/OpenAmpere",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "daa422652ae3412f90d1316937df2f99364d9719",
+   "after": "2dd56301693ccc6f72084f31f2b802a42e39ffb4",
+   "after_date": "2026-10-13T21:47:32Z",
+   "id": "P0019"
+  },
+  {
+   "repo": "Gr33ndev/OpenAmpere",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "2dd56301693ccc6f72084f31f2b802a42e39ffb4",
+   "after": "2b1e4559d51bbd5c5fbf73aad11bc44ab2b631cc",
+   "after_date": "2026-10-13T21:52:16Z",
+   "id": "P0020"
+  },
+  {
+   "repo": "LGDiMaggio/predictive-maintenance-mcp",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "9e0b60fe73278673c6d738f83bddd60a42547ad6",
+   "after": "c7904e2197e6c186c404e8220f9b389be412b48a",
+   "after_date": "2026-09-11T06:34:13Z",
+   "id": "P0021"
+  },
+  {
+   "repo": "LGDiMaggio/predictive-maintenance-mcp",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "c7904e2197e6c186c404e8220f9b389be412b48a",
+   "after": "f329b0e82452b0903e2b6095e4978f804c986765",
+   "after_date": "2026-11-10T08:53:15Z",
+   "id": "P0022"
+  },
+  {
+   "repo": "LGDiMaggio/predictive-maintenance-mcp",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "f329b0e82452b0903e2b6095e4978f804c986765",
+   "after": "177bebf3060b7ff59078380d13e631d44f471e6b",
+   "after_date": "2026-12-02T13:51:51Z",
+   "id": "P0023"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "4195efa839c77f4514c4e046e70e8f29ee0d3814",
+   "after": "e2ebd43921270a8bb2af796e0502e0eab00812d7",
+   "after_date": "2026-01-31T16:35:04Z",
+   "id": "P0024"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "e2ebd43921270a8bb2af796e0502e0eab00812d7",
+   "after": "55b27cda46bb6262570c0f0982fb2be79095b582",
+   "after_date": "2026-03-24T03:47:55Z",
+   "id": "P0025"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "55b27cda46bb6262570c0f0982fb2be79095b582",
+   "after": "ee6ffec884e93f34d9065eec4f357b3f848ec0bb",
+   "after_date": "2026-03-24T09:23:12Z",
+   "id": "P0026"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "ee6ffec884e93f34d9065eec4f357b3f848ec0bb",
+   "after": "3ef2337093ebfc8a396c06fb0129066d5ac2ece7",
+   "after_date": "2026-04-03T11:28:17Z",
+   "id": "P0027"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "3ef2337093ebfc8a396c06fb0129066d5ac2ece7",
+   "after": "9e7339fe0fceeb4b89c5ecd541b040caddc73b71",
+   "after_date": "2026-04-06T06:36:32Z",
+   "id": "P0028"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "9e7339fe0fceeb4b89c5ecd541b040caddc73b71",
+   "after": "92913b0c246ac8e57bcfa7154fcc9456689bba57",
+   "after_date": "2026-04-06T06:43:16Z",
+   "id": "P0029"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "92913b0c246ac8e57bcfa7154fcc9456689bba57",
+   "after": "316b4a759325bad0075190e87e6e8ef279c6f58f",
+   "after_date": "2026-04-09T17:03:16Z",
+   "id": "P0030"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "158f1e542d3960a403725be5d6551fd40f8f69d7",
+   "after": "095c6df3de5fc74ad3b45fdc0f8c730955a3499a",
+   "after_date": "2026-04-09T17:12:36Z",
+   "id": "P0031"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "095c6df3de5fc74ad3b45fdc0f8c730955a3499a",
+   "after": "df77c62995a0289465078967c99f8e072202a445",
+   "after_date": "2026-04-09T17:17:05Z",
+   "id": "P0032"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "df77c62995a0289465078967c99f8e072202a445",
+   "after": "3ca44b15c6b667288dda2eaacc86b338eb3057ce",
+   "after_date": "2026-04-09T18:02:30Z",
+   "id": "P0033"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "3ca44b15c6b667288dda2eaacc86b338eb3057ce",
+   "after": "41b9a540c6ddc4b1d40a249a7621358a9868b615",
+   "after_date": "2026-04-09T18:18:22Z",
+   "id": "P0034"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "0fa1458aff096edab35c246929c8964568a17d3d",
+   "after": "597d508321805db47fba0b122ec84324e08c05ee",
+   "after_date": "2026-04-09T18:30:18Z",
+   "id": "P0035"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "597d508321805db47fba0b122ec84324e08c05ee",
+   "after": "d51f182774a2bba40b3505612c40920bfd3ff993",
+   "after_date": "2026-04-09T18:53:31Z",
+   "id": "P0036"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "d51f182774a2bba40b3505612c40920bfd3ff993",
+   "after": "38810f6aa40c5a83a8da9a4c1cf9c87b4e4dcf7a",
+   "after_date": "2026-11-14T18:18:38Z",
+   "id": "P0037"
+  },
+  {
+   "repo": "MohitSingh-2335/DePIN-Guard",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "38810f6aa40c5a83a8da9a4c1cf9c87b4e4dcf7a",
+   "after": "423d362734db20addf4e8595606c1efeee3b7544",
+   "after_date": "2026-11-15T19:47:53Z",
+   "id": "P0038"
+  },
+  {
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "0378a99c43bfeb5ab6d0c7a533251c4ecf97a665",
+   "after": "5e25de2cce559a60dcba729513a5976c40cdefb9",
+   "after_date": "2026-06-25T13:12:35Z",
+   "id": "P0039"
+  },
+  {
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "5e25de2cce559a60dcba729513a5976c40cdefb9",
+   "after": "f5b4aea838a96c0fdedd0c14cd03daa71d4f8403",
+   "after_date": "2026-07-16T18:04:21Z",
+   "id": "P0040"
+  },
+  {
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "f5b4aea838a96c0fdedd0c14cd03daa71d4f8403",
+   "after": "3bbb2a92292b58b9f025e8b8d65687a60fc143b1",
+   "after_date": "2026-07-21T19:39:09Z",
+   "id": "P0041"
+  },
+  {
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "3bbb2a92292b58b9f025e8b8d65687a60fc143b1",
+   "after": "42e4d59bfab4a1adc231a018f8051cc8a09c9a18",
+   "after_date": "2026-08-04T15:26:12Z",
+   "id": "P0042"
+  },
+  {
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "42e4d59bfab4a1adc231a018f8051cc8a09c9a18",
+   "after": "b587d7d9792ebc61b1805d5b265767a24d365015",
+   "after_date": "2026-08-19T17:58:26Z",
+   "id": "P0043"
+  },
+  {
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "b587d7d9792ebc61b1805d5b265767a24d365015",
+   "after": "e12d3d4fb8baf8f686d62a1ab212c72a707f5b8a",
+   "after_date": "2026-10-27T09:48:07Z",
+   "id": "P0044"
+  },
+  {
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "e12d3d4fb8baf8f686d62a1ab212c72a707f5b8a",
+   "after": "0785c9a4735aa9aedcc7c64cb56ae5dbac46dfbb",
+   "after_date": "2026-10-27T14:03:07Z",
+   "id": "P0045"
+  },
+  {
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "0785c9a4735aa9aedcc7c64cb56ae5dbac46dfbb",
+   "after": "1e829b0d112e9abc4f2e32f07f698b568a60e976",
+   "after_date": "2026-10-29T13:39:48Z",
+   "id": "P0046"
+  },
+  {
+   "repo": "Mustry-Solutions/mustry-perspective-component-module",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "1e829b0d112e9abc4f2e32f07f698b568a60e976",
+   "after": "ee0d3bc50f4880f1d85f25c6517de1d13bc6f1ab",
+   "after_date": "2026-11-07T14:49:51Z",
+   "id": "P0047"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "a7b0c7ab6f3a630d5a7c1dfc8640a76ba5e1126d",
+   "after": "1ac38df6d98c8e3c977db8268c6b0ff3ebe58e1a",
+   "after_date": "2026-06-19T15:04:26Z",
+   "id": "P0048"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "f1b2985ffedc1a20f9423c708c497d6dd1dff903",
+   "after": "4bc062c983534772666410c13cb74441865011f2",
+   "after_date": "2026-06-27T08:19:25Z",
+   "id": "P0049"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "a70d74224db448d97c4d1182b1f91e8277766b37",
+   "after": "45d2528a1e611e07ac6f2b86d9f3ea021f9c2fc3",
+   "after_date": "2026-07-06T08:26:34Z",
+   "id": "P0050"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "126ab059d5c47d3444396ef3c29480a9ddd61012",
+   "after": "cf226095d096f6db396426d95d6f633ec36592cc",
+   "after_date": "2026-07-08T12:43:37Z",
+   "id": "P0051"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "e0845d48dfe7d54738e5bd4b71e86320371b309e",
+   "after": "2fe947c8edc1a2de2e653175d588686cbbac6b71",
+   "after_date": "2026-07-09T16:06:19Z",
+   "id": "P0052"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "da5e828ba6e99d304979a6b7b2d9f9f3e241ffb0",
+   "after": "5b6028a06119b1ab4ac38e65eb41097edc571531",
+   "after_date": "2026-07-10T11:59:15Z",
+   "id": "P0053"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "5c23d817b8c950b3667217482a7dd5633666b7ed",
+   "after": "6028b0706226a39f3c44b6f7ea00177f2b14b7e9",
+   "after_date": "2026-07-11T09:15:51Z",
+   "id": "P0054"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "62627eddf78ebcf7fc5b0237218a26ec3afc29f6",
+   "after": "81422ead0b9bdbb94e55dfb166f675dd53835748",
+   "after_date": "2026-07-12T13:25:52Z",
+   "id": "P0055"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "4dcde3b6796402b57f40009d25132a3454084afa",
+   "after": "bc68cb2d89004cf15683e97a37acd5ff831777d5",
+   "after_date": "2026-07-14T12:02:22Z",
+   "id": "P0056"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "36680aceae9bc4dfd315c060696a4daff1148928",
+   "after": "5f4c871af2627993090523bfa2f65dfa8e1b6077",
+   "after_date": "2026-07-16T15:36:07Z",
+   "id": "P0057"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "9bdd73a39c8a2b2a9471c82fcaf8ae93fbc4f2ce",
+   "after": "5345aedf25636fae2fc6ceb32662bd0683bd4bac",
+   "after_date": "2026-07-16T21:20:08Z",
+   "id": "P0058"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "888b5b3a39a66d51efacac94b26a52b2c220ffa0",
+   "after": "43401168c1d304635747da4dbbf0e1ee783744e7",
+   "after_date": "2026-07-17T13:12:44Z",
+   "id": "P0059"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "45dee79a5787a75bcef23c16b736da145c32b061",
+   "after": "33a882f37ef8a533ef6aa669a40f3b2c99d8e24d",
+   "after_date": "2026-07-26T05:44:17Z",
+   "id": "P0060"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "6c464146b3e6930ab8ccbfe5a19b85613e8aea7e",
+   "after": "ff67bbfee5d5fb96aaa7bc0be0308e916a29d341",
+   "after_date": "2026-07-28T06:21:02Z",
+   "id": "P0061"
+  },
+  {
+   "repo": "Navid-Moradimehr/Ravan",
+   "set": "held-out",
+   "path": "docker/docker-compose.yml",
+   "before": "30c1548e4e7fea7b1ab25834c4408bef0900a123",
+   "after": "ec6fb09ec59b676e77f645f2300de25bd808a3a9",
+   "after_date": "2026-08-22T16:52:39Z",
+   "id": "P0062"
+  },
+  {
+   "repo": "Veldkornet/ha-hyxi-cloud",
+   "set": "held-out",
+   "path": "dev_env/docker-compose.yml",
+   "before": "714137727c9aff33e5ea63065661251003cd2a43",
+   "after": "c6710b129abcb0ce8b0e08e356d003750929922e",
+   "after_date": "2026-03-05T10:35:03Z",
+   "id": "P0063"
+  },
+  {
+   "repo": "Veldkornet/ha-hyxi-cloud",
+   "set": "held-out",
+   "path": "dev_env/docker-compose.yml",
+   "before": "c6710b129abcb0ce8b0e08e356d003750929922e",
+   "after": "59c0b849808d7e760ee595bb7ac12d1fd5acb8dd",
+   "after_date": "2026-03-08T22:30:00Z",
+   "id": "P0064"
+  },
+  {
+   "repo": "Veldkornet/ha-hyxi-cloud",
+   "set": "held-out",
+   "path": "dev_env/docker-compose.yml",
+   "before": "59c0b849808d7e760ee595bb7ac12d1fd5acb8dd",
+   "after": "f90b6b1063945f75747f20bade18375a5fd75be3",
+   "after_date": "2026-03-16T20:31:57Z",
+   "id": "P0065"
+  },
+  {
+   "repo": "Veldkornet/ha-hyxi-cloud",
+   "set": "held-out",
+   "path": "dev_env/docker-compose.yml",
+   "before": "f90b6b1063945f75747f20bade18375a5fd75be3",
+   "after": "a082f9ec3f6e0ec61856d702128fc96a4ef28e1b",
+   "after_date": "2026-11-04T15:28:07Z",
+   "id": "P0066"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.dev.yml",
+   "before": "484d352377a6966cec1b93b019e3062a9b7eca38",
+   "after": "4a70d942164e322019e322dea06e7ea0b4cd719e",
+   "after_date": "2026-07-26T21:25:34Z",
+   "id": "P0067"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.dev.yml",
+   "before": "4a70d942164e322019e322dea06e7ea0b4cd719e",
+   "after": "2c8fccd76456cc1a101a777ec41887d98ec647fb",
+   "after_date": "2026-07-27T05:10:00Z",
+   "id": "P0068"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.dev.yml",
+   "before": "c4a7ce0b7d59a35adbf891a8442d8754f7249594",
+   "after": "84c781f068cbde42717906be7ec34b07a7ee3b02",
+   "after_date": "2026-08-14T13:16:57Z",
+   "id": "P0069"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.dev.yml",
+   "before": "84c781f068cbde42717906be7ec34b07a7ee3b02",
+   "after": "afecada6b9c8a90d160fa57e7b7acf182e977fe9",
+   "after_date": "2026-08-16T12:41:30Z",
+   "id": "P0070"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.dev.yml",
+   "before": "425a322daa46872de1bd4e5ba3efa1dbad26f25e",
+   "after": "13fe3272a60ca3ef6df7824de80b264faa8ada7a",
+   "after_date": "2026-12-18T06:34:09Z",
+   "id": "P0071"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.prod.yml",
+   "before": "afecada6b9c8a90d160fa57e7b7acf182e977fe9",
+   "after": "425a322daa46872de1bd4e5ba3efa1dbad26f25e",
+   "after_date": "2026-08-16T20:54:38Z",
+   "id": "P0072"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.prod.yml",
+   "before": "425a322daa46872de1bd4e5ba3efa1dbad26f25e",
+   "after": "13fe3272a60ca3ef6df7824de80b264faa8ada7a",
+   "after_date": "2026-12-18T06:34:09Z",
+   "id": "P0073"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "26f3e330112e1259aa4ac8a1e95002ae18cb8599",
+   "after": "136d86fd156c9577d3f485689199c6167c5e2b62",
+   "after_date": "2026-05-05T14:44:29Z",
+   "id": "P0074"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "136d86fd156c9577d3f485689199c6167c5e2b62",
+   "after": "484d352377a6966cec1b93b019e3062a9b7eca38",
+   "after_date": "2026-07-26T20:45:26Z",
+   "id": "P0075"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "484d352377a6966cec1b93b019e3062a9b7eca38",
+   "after": "4a70d942164e322019e322dea06e7ea0b4cd719e",
+   "after_date": "2026-07-26T21:25:34Z",
+   "id": "P0076"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "4a70d942164e322019e322dea06e7ea0b4cd719e",
+   "after": "2ee8cb323ef8919f6d540bff35bcd754ac23d2d2",
+   "after_date": "2026-08-02T12:48:15Z",
+   "id": "P0077"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "2ee8cb323ef8919f6d540bff35bcd754ac23d2d2",
+   "after": "96d04b5157907ec0ba17d8306fede1604f32c349",
+   "after_date": "2026-08-10T10:02:40Z",
+   "id": "P0078"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "96d04b5157907ec0ba17d8306fede1604f32c349",
+   "after": "84c781f068cbde42717906be7ec34b07a7ee3b02",
+   "after_date": "2026-08-14T13:16:57Z",
+   "id": "P0079"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "84c781f068cbde42717906be7ec34b07a7ee3b02",
+   "after": "425a322daa46872de1bd4e5ba3efa1dbad26f25e",
+   "after_date": "2026-08-16T20:54:38Z",
+   "id": "P0080"
+  },
+  {
+   "repo": "Virtual-Path/virtual-path-mes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "425a322daa46872de1bd4e5ba3efa1dbad26f25e",
+   "after": "4536934389db65cbae3f5ee8eab48bd1fb363f6b",
+   "after_date": "2026-08-24T03:29:57Z",
+   "id": "P0081"
+  },
+  {
+   "repo": "Zoel-Manchon/pyscan",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "448e2e24750682afc512c126e411053a86c5e7a4",
+   "after": "4d4898813ee1b25423e554b66fd5dd46dba8d2da",
+   "after_date": "2026-09-09T05:59:25Z",
+   "id": "P0082"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "docker-compose.yaml",
+   "before": "0a251f2e4850cfae5ff6888beb67f8eab867ad1d",
+   "after": "b2f89ee3490faa5e164c01283eda58f1a3775ecd",
+   "after_date": "2023-07-20T17:16:11Z",
+   "id": "P0083"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "docker-compose.yaml",
+   "before": "b2f89ee3490faa5e164c01283eda58f1a3775ecd",
+   "after": "dbbcbd5ab10248b915c309538d61e29a644d8ba0",
+   "after_date": "2024-01-21T09:25:39Z",
+   "id": "P0084"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "docker-compose.yaml",
+   "before": "dbbcbd5ab10248b915c309538d61e29a644d8ba0",
+   "after": "29aad05163c266fa6049bb11cae2e5841632033b",
+   "after_date": "2024-02-06T14:08:30Z",
+   "id": "P0085"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "docker-compose.yaml",
+   "before": "29aad05163c266fa6049bb11cae2e5841632033b",
+   "after": "45ffc58d848c202fce7eb0b22c19fa96223bace1",
+   "after_date": "2024-03-23T18:52:59Z",
+   "id": "P0086"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "docker-compose.yaml",
+   "before": "45ffc58d848c202fce7eb0b22c19fa96223bace1",
+   "after": "445ac102a31eed25fd49372938a53365c0e6fa83",
+   "after_date": "2025-07-31T16:36:34Z",
+   "id": "P0087"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "plc4go/tests/integration/bacnetip/docker-compose.yml",
+   "before": "d666d65b92d8659781a6c834c15adbc2a9ab9679",
+   "after": "a6f63121330791519a759c81e2d1ff7479fa0fc3",
+   "after_date": "2026-05-21T14:14:26Z",
+   "id": "P0088"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "tools/docker-compose.yaml",
+   "before": "dbbcbd5ab10248b915c309538d61e29a644d8ba0",
+   "after": "29aad05163c266fa6049bb11cae2e5841632033b",
+   "after_date": "2024-02-06T14:08:30Z",
+   "id": "P0089"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "tools/docker-compose.yaml",
+   "before": "29aad05163c266fa6049bb11cae2e5841632033b",
+   "after": "645eeba47283bbbb0513e9f56553e81325826753",
+   "after_date": "2024-03-13T17:45:29Z",
+   "id": "P0090"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "tools/docker-compose.yaml",
+   "before": "645eeba47283bbbb0513e9f56553e81325826753",
+   "after": "45ffc58d848c202fce7eb0b22c19fa96223bace1",
+   "after_date": "2024-03-23T18:52:59Z",
+   "id": "P0091"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "tools/docker-compose.yaml",
+   "before": "45ffc58d848c202fce7eb0b22c19fa96223bace1",
+   "after": "445ac102a31eed25fd49372938a53365c0e6fa83",
+   "after_date": "2025-07-31T16:36:34Z",
+   "id": "P0092"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "tools/docker-compose.yaml",
+   "before": "445ac102a31eed25fd49372938a53365c0e6fa83",
+   "after": "2ef3f7e1064804c5026503698f7cdee96998fa4e",
+   "after_date": "2026-07-27T12:12:05Z",
+   "id": "P0093"
+  },
+  {
+   "repo": "apache/plc4x",
+   "set": "development",
+   "path": "tools/docker-compose.yaml",
+   "before": "2ef3f7e1064804c5026503698f7cdee96998fa4e",
+   "after": "cc39e0a99586f37e72ff36928fb0967e482fbd47",
+   "after_date": "2026-09-20T16:40:38Z",
+   "id": "P0094"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": ".devcontainer/docker-compose.yml",
+   "before": "09c0ef60f8fe5a91e7d355e0b10a45bb1c8f4a8c",
+   "after": "43201a485fbd5c9146e6e27adc647c0c63ff8f59",
+   "after_date": "2026-11-17T09:10:39Z",
+   "id": "P0095"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "7a82857ea013627f69faa0e4cccca0f1e8bb38d8",
+   "after": "b0b157a4f148d947ff0915ab0861987cc592f0ba",
+   "after_date": "2020-11-11T14:31:51Z",
+   "id": "P0096"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "f5dfa33df708d3e6bd6284e4a90629a0bef0306b",
+   "after": "204bad66c3272a3e5d89b2ed390667cafda7ae01",
+   "after_date": "2024-07-24T15:24:41Z",
+   "id": "P0097"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "c39d0c4cac98bcb4f9ac044e587199e18bfde2cd",
+   "after": "e88e420a6662b84e34c31f2b24b65604095d4b31",
+   "after_date": "2026-11-01T21:23:04Z",
+   "id": "P0098"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/cli/deploy/standalone/backend/docker-compose.yml",
+   "before": "b88f11ba697fbb6aab03559893a50cec33c7392c",
+   "after": "80ae050bb7d095542699236e131f9336dbce1ec7",
+   "after_date": "2026-03-21T19:43:42Z",
+   "id": "P0099"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/cli/deploy/standalone/grafana/docker-compose.dev.yml",
+   "before": "876b84a698b01b97d74c8a877271c6a011034807",
+   "after": "5e886f7dc4d68bb1bf59a2eacfadb6b7ceaa2b28",
+   "after_date": "2025-01-02T15:13:40Z",
+   "id": "P0100"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/cli/deploy/standalone/mosquitto/docker-compose.yml",
+   "before": "876b84a698b01b97d74c8a877271c6a011034807",
+   "after": "5e886f7dc4d68bb1bf59a2eacfadb6b7ceaa2b28",
+   "after_date": "2025-01-02T15:13:40Z",
+   "id": "P0101"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/cli/deploy/standalone/mosquitto/docker-compose.yml",
+   "before": "5e886f7dc4d68bb1bf59a2eacfadb6b7ceaa2b28",
+   "after": "6ad054b27009798e8e254940e26d96f33c769d5f",
+   "after_date": "2026-09-18T07:28:05Z",
+   "id": "P0102"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/cli/deploy/standalone/opcua/docker-compose.yml",
+   "before": "3723c324ecf6e7ae9e0e15e5e94afdae4b04ff80",
+   "after": "b976584561d0b96ea2b9fdfff0a6d90520c9044c",
+   "after_date": "2026-05-04T06:58:46Z",
+   "id": "P0103"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/cli/deploy/standalone/postgis/docker-compose.dev.yml",
+   "before": "876b84a698b01b97d74c8a877271c6a011034807",
+   "after": "5e886f7dc4d68bb1bf59a2eacfadb6b7ceaa2b28",
+   "after_date": "2025-01-02T15:13:40Z",
+   "id": "P0104"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/cli/deploy/standalone/redis/docker-compose.dev.yml",
+   "before": "876b84a698b01b97d74c8a877271c6a011034807",
+   "after": "5e886f7dc4d68bb1bf59a2eacfadb6b7ceaa2b28",
+   "after_date": "2025-01-02T15:13:40Z",
+   "id": "P0105"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/cli/deploy/standalone/ui/docker-compose.yml",
+   "before": "41df8e1a17418d39a3da8b68e3a08365c1881c95",
+   "after": "5e886f7dc4d68bb1bf59a2eacfadb6b7ceaa2b28",
+   "after_date": "2025-01-02T15:13:40Z",
+   "id": "P0106"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/compose/docker-compose.minimal.yml",
+   "before": "31a957bc2b9fe1f6f67adc62582a217c91e2dff8",
+   "after": "140dc4af8210a9414f5366d948f91c478aefeabf",
+   "after_date": "2026-09-17T14:50:53Z",
+   "id": "P0107"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "installer/compose/docker-compose.yml",
+   "before": "ca9d9b33b18fa4afb4235cd7432c750b450e5e8e",
+   "after": "99b67f90dece65a014d03fb8c40507670642728e",
+   "after_date": "2023-01-27T21:12:19Z",
+   "id": "P0108"
+  },
+  {
+   "repo": "apache/streampipes",
+   "set": "development",
+   "path": "streampipes-client-e2e/docker-compose.yml",
+   "before": "b88f11ba697fbb6aab03559893a50cec33c7392c",
+   "after": "2a01656a3780dad8d569c020f4d12a790e173517",
+   "after_date": "2025-10-02T13:02:46Z",
+   "id": "P0109"
+  },
+  {
+   "repo": "com-pas/compas-sitipe-service",
+   "set": "held-out",
+   "path": "docker/docker-compose-m1.yml",
+   "before": "b093afa40fec7f96025cb3777460246228722288",
+   "after": "a5981b132b4250feebffd95c9e62452bd09f4f32",
+   "after_date": "2023-04-17T08:03:21Z",
+   "id": "P0110"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "basyx.aasregistry/docker-compose/docker-compose.yml",
+   "before": "89a8c146c5f84447d5c6aa9b517b92746535a5c3",
+   "after": "53bf9b5d47d7686dff22b3ec8d31a4c0bad429f0",
+   "after_date": "2026-01-15T09:37:12Z",
+   "id": "P0111"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "basyx.submodelservice/basyx.submodelservice.component/example/docker-compose.yml",
+   "before": "1737a3f61bfc4985087ecfc5036959fe3eb4243f",
+   "after": "24a002f0fc1c19b8c41c75c19221beb26993f639",
+   "after_date": "2025-04-30T09:51:23Z",
+   "id": "P0112"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "ci/docker-compose.yml",
+   "before": "7904300dbc006febd5edc995879dafc03327bd8e",
+   "after": "13251a69b644584520dd09899860f8259807b9c3",
+   "after_date": "2024-09-09T09:05:08Z",
+   "id": "P0113"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "ci/docker-compose.yml",
+   "before": "13251a69b644584520dd09899860f8259807b9c3",
+   "after": "d5f9b2466e27eecd59203cb370fbc03193084d8d",
+   "after_date": "2025-01-13T18:35:31Z",
+   "id": "P0114"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "ci/docker-compose.yml",
+   "before": "b93d532541ca49110520bee78a072dbf3d5b9280",
+   "after": "8bbddab7e89e8fcf067d7dfd338c88bd47a69c61",
+   "after_date": "2025-06-05T08:19:53Z",
+   "id": "P0115"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxDynamicRBAC/docker-compose.yaml",
+   "before": "53bf9b5d47d7686dff22b3ec8d31a4c0bad429f0",
+   "after": "834843789a9367eefdb2da93cb517a3c4293da7d",
+   "after_date": "2026-06-27T17:22:38Z",
+   "id": "P0116"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxMinimal/docker-compose-cd-repo.yml",
+   "before": "d2b9bb24f7ac0312f182d9f4f4fc3f6e322360b4",
+   "after": "a84f97b9ec48c5892d93e0bfaac4ed75fbdd9d86",
+   "after_date": "2025-05-05T08:48:07Z",
+   "id": "P0117"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxMinimal/docker-compose.yml",
+   "before": "d2b9bb24f7ac0312f182d9f4f4fc3f6e322360b4",
+   "after": "152e55181770a75ccd72cdd165132a7c5ae7778d",
+   "after_date": "2024-06-17T11:06:10Z",
+   "id": "P0118"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxMinimal/docker-compose.yml",
+   "before": "152e55181770a75ccd72cdd165132a7c5ae7778d",
+   "after": "7904300dbc006febd5edc995879dafc03327bd8e",
+   "after_date": "2024-06-18T09:12:40Z",
+   "id": "P0119"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxMinimal/docker-compose.yml",
+   "before": "a84f97b9ec48c5892d93e0bfaac4ed75fbdd9d86",
+   "after": "53bf9b5d47d7686dff22b3ec8d31a4c0bad429f0",
+   "after_date": "2026-01-15T09:37:12Z",
+   "id": "P0120"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxOperationDelegation/docker-compose.yml",
+   "before": "d2b9bb24f7ac0312f182d9f4f4fc3f6e322360b4",
+   "after": "152e55181770a75ccd72cdd165132a7c5ae7778d",
+   "after_date": "2024-06-17T11:06:10Z",
+   "id": "P0121"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxOperationDelegation/docker-compose.yml",
+   "before": "7904300dbc006febd5edc995879dafc03327bd8e",
+   "after": "cee34d6eaff9bfde4fdb31c7c1e0e0c07bc61d3d",
+   "after_date": "2024-08-02T13:32:37Z",
+   "id": "P0122"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxOperationDelegation/docker-compose.yml",
+   "before": "be03c1e167bf912c3520f828f817d75cf1b55daa",
+   "after": "a84f97b9ec48c5892d93e0bfaac4ed75fbdd9d86",
+   "after_date": "2025-05-05T08:48:07Z",
+   "id": "P0123"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxQueryLanguage/docker-compose.yml",
+   "before": "834843789a9367eefdb2da93cb517a3c4293da7d",
+   "after": "5dec3850b4d5413b7b9be1dc803a555784dff0d2",
+   "after_date": "2026-10-22T08:41:58Z",
+   "id": "P0124"
+  },
+  {
+   "repo": "eclipse-basyx/basyx-java-server-sdk",
+   "set": "development",
+   "path": "examples/BaSyxSecured/docker-compose.yaml",
+   "before": "92d43cce22889475a24d93902b9ad4517dd38881",
+   "after": "24a002f0fc1c19b8c41c75c19221beb26993f639",
+   "after_date": "2025-04-30T09:51:23Z",
+   "id": "P0125"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "ff35f4bf3f2751ab14b6b57c02bcf715655ce938",
+   "after": "0be631d937b719740a5c0a08fd0845ad8de3abc8",
+   "after_date": "2019-02-04T09:00:32Z",
+   "id": "P0126"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "0be631d937b719740a5c0a08fd0845ad8de3abc8",
+   "after": "d3eb1d2ac01e07334b76d59da046fe9a7f810dce",
+   "after_date": "2019-02-11T07:25:54Z",
+   "id": "P0127"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "dfdfe4089a3435e285609ec722f6114f7ee0d8db",
+   "after": "6cf231dd822efde880ca3bde1671e76a3681f8e1",
+   "after_date": "2019-03-08T07:54:06Z",
+   "id": "P0128"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "7f73596399575e2d31ab6ee06db9772754798335",
+   "after": "39ce8a2e1a3306a7a0665a918059fb74fceca9c1",
+   "after_date": "2020-11-25T14:44:30Z",
+   "id": "P0129"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "c353a7101742168d66ba2e21ee7ec9ee97e4da0b",
+   "after": "3cb62a59cf11cf3781532a73820f5b779e97516c",
+   "after_date": "2020-12-21T12:42:07Z",
+   "id": "P0130"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "9a6b7ad87d5671452b2548db1d6293933259ae98",
+   "after": "f986bb3fc4b00ded4709a9cba2b7586c1acd6a34",
+   "after_date": "2021-02-16T09:41:47Z",
+   "id": "P0131"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "bdf7fb630a44607e4ce9aa90ca785f517878f8da",
+   "after": "0c92562785b7483e074c5414ae1baf155f43e7e0",
+   "after_date": "2022-02-25T12:41:44Z",
+   "id": "P0132"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "d17250171bc2b6635e0fce66387e0a013538db54",
+   "after": "8a3100a785339b8bf3b7bb82461f2023902eee79",
+   "after_date": "2022-03-02T17:03:36Z",
+   "id": "P0133"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "26ba47e0529696f7522581e278af2c81e7a7573d",
+   "after": "356e5473ade56b04624705281252cb536dc85ed5",
+   "after_date": "2022-04-19T12:10:30Z",
+   "id": "P0134"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "356e5473ade56b04624705281252cb536dc85ed5",
+   "after": "ff38c4fbc33f706d75fc8e9dea7e78ff70838fab",
+   "after_date": "2022-05-03T15:59:32Z",
+   "id": "P0135"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "ff38c4fbc33f706d75fc8e9dea7e78ff70838fab",
+   "after": "bb52a4f03f5c8e6d76ebd0a333f25f69dd2fc9f6",
+   "after_date": "2022-05-20T06:24:29Z",
+   "id": "P0136"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "23f68e73c16305ca78667acf1d1793a4375ec0ad",
+   "after": "fb29be2df31c1bef568a25a80fd08b156b3fa0d6",
+   "after_date": "2022-09-28T13:04:38Z",
+   "id": "P0137"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "eec6253516fa5593e8bebdad81bef43d497d6e7b",
+   "after": "7211f17be8a45e6ab57b4e968811e7c1eba5de1d",
+   "after_date": "2023-09-20T08:01:17Z",
+   "id": "P0138"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "7211f17be8a45e6ab57b4e968811e7c1eba5de1d",
+   "after": "ec0276487389b2c3754e4e390c1abace4f9bbbdc",
+   "after_date": "2023-10-26T14:25:40Z",
+   "id": "P0139"
+  },
+  {
+   "repo": "eclipse-ditto/ditto",
+   "set": "development",
+   "path": "deployment/docker/docker-compose.yml",
+   "before": "38a926475baef09529340d868971e6a64ccfd545",
+   "after": "d01c2370c1b394a4f79a3ebb9cf618a793aa54d6",
+   "after_date": "2023-12-22T07:33:06Z",
+   "id": "P0140"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "docker-compose-arm64.yml",
+   "before": "92912c0b3ee2cdc66a1a6e6ea25b335cbe3f2057",
+   "after": "33a9026af1a820fe88d1714012b4180be7295c38",
+   "after_date": "2026-05-15T08:36:59Z",
+   "id": "P0141"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "docker-compose-no-secty-arm64.yml",
+   "before": "531b79b0b1367cc72255e1d13d0b90d66f5283e4",
+   "after": "51ea58842fadeff94a4c26221c8855bd3a399b44",
+   "after_date": "2024-01-10T15:32:22Z",
+   "id": "P0142"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "docker-compose-no-secty-with-app-sample-arm64.yml",
+   "before": "92912c0b3ee2cdc66a1a6e6ea25b335cbe3f2057",
+   "after": "33a9026af1a820fe88d1714012b4180be7295c38",
+   "after_date": "2026-05-15T08:36:59Z",
+   "id": "P0143"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "docker-compose-no-secty.yml",
+   "before": "531b79b0b1367cc72255e1d13d0b90d66f5283e4",
+   "after": "51ea58842fadeff94a4c26221c8855bd3a399b44",
+   "after_date": "2024-01-10T15:32:22Z",
+   "id": "P0144"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "docker-compose-zero-trust-arm64.yml",
+   "before": "05fa00a30a2ac2a7851874c5a88e622fb577b774",
+   "after": "c79dde13fe36179d4f6bd0e63f733ed4d504fc54",
+   "after_date": "2024-10-07T08:25:45Z",
+   "id": "P0145"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "docker-compose-zero-trust.yml",
+   "before": "58154f0309e855090ed78dbfdd98f9698946eb1c",
+   "after": "92912c0b3ee2cdc66a1a6e6ea25b335cbe3f2057",
+   "after_date": "2025-12-09T05:36:14Z",
+   "id": "P0146"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "4a9482abf69bb47de5e0713d32652b670cbfa154",
+   "after": "b0a1cf08f3a7306e8146aeacfd5dbdb7fb16dea3",
+   "after_date": "2021-05-21T21:52:40Z",
+   "id": "P0147"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "taf/docker-compose-taf-arm64.yml",
+   "before": "a9f3d901431a10e538dad6e2555ce7945ab9f35c",
+   "after": "3320254236008df884a155eb1e98987b40fd48fe",
+   "after_date": "2022-08-10T03:35:36Z",
+   "id": "P0148"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "taf/docker-compose-taf-arm64.yml",
+   "before": "3bc7ffc540bbc6c6e7ac49a0ad2cb814a1d6fea4",
+   "after": "8e3c1107ed1c171f22d3f749cea81537a72fb93a",
+   "after_date": "2023-06-12T15:39:23Z",
+   "id": "P0149"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "taf/docker-compose-taf-no-secty.yml",
+   "before": "89118a971040faeb22c7bc4416a0e20816bd74c4",
+   "after": "9dcfd4a1022a99db022965fa1e6c480bf3efbe96",
+   "after_date": "2021-09-24T20:11:52Z",
+   "id": "P0150"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "taf/docker-compose-taf-perf-arm64.yml",
+   "before": "89118a971040faeb22c7bc4416a0e20816bd74c4",
+   "after": "ee92bdf36e0d935b9bf569d063db2aea10495575",
+   "after_date": "2021-08-18T00:46:08Z",
+   "id": "P0151"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "taf/docker-compose-taf-perf-no-secty-arm64.yml",
+   "before": "05fa00a30a2ac2a7851874c5a88e622fb577b774",
+   "after": "a2c956dd4785fbb59e965ab814348576e0acd6b3",
+   "after_date": "2024-10-25T07:55:24Z",
+   "id": "P0152"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "taf/docker-compose-taf-perf-no-secty.yml",
+   "before": "92912c0b3ee2cdc66a1a6e6ea25b335cbe3f2057",
+   "after": "33a9026af1a820fe88d1714012b4180be7295c38",
+   "after_date": "2026-05-15T08:36:59Z",
+   "id": "P0153"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "taf/docker-compose-taf-perf.yml",
+   "before": "4881b28b2d12751088f1df2cc1f1c037e1faea0d",
+   "after": "d9cb801d94aaf26f608e5e415b6e594c7f86aaa9",
+   "after_date": "2022-09-28T00:49:06Z",
+   "id": "P0154"
+  },
+  {
+   "repo": "edgexfoundry/edgex-compose",
+   "set": "development",
+   "path": "taf/docker-compose-taf-perf.yml",
+   "before": "ecfff761a2500d6fabfd8dd0544fa9a370999609",
+   "after": "196c5b7d772641cbb956a8a671fbbd285cbb6749",
+   "after_date": "2023-03-16T00:58:55Z",
+   "id": "P0155"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "2b744eabf202dd6b6815abcddd8dca99273a5c9d",
+   "after": "513c75377acd398e684f7cebfe80712873eb2cea",
+   "after_date": "2026-03-28T09:24:43Z",
+   "id": "P0156"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "513c75377acd398e684f7cebfe80712873eb2cea",
+   "after": "f0c145eed297148e62c4bca7bf0f50aa7f8981f4",
+   "after_date": "2026-03-28T09:29:51Z",
+   "id": "P0157"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "f0c145eed297148e62c4bca7bf0f50aa7f8981f4",
+   "after": "94f2ccff7d3c2f73599ec9ee6d0ca36538621ee8",
+   "after_date": "2026-03-28T09:32:00Z",
+   "id": "P0158"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "94f2ccff7d3c2f73599ec9ee6d0ca36538621ee8",
+   "after": "93805d25455de109613c97a24e01be585df913bb",
+   "after_date": "2026-03-28T09:35:30Z",
+   "id": "P0159"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "93805d25455de109613c97a24e01be585df913bb",
+   "after": "a345f642ca57461aa3e7178afa5bdd61f8e02a98",
+   "after_date": "2026-03-28T19:17:32Z",
+   "id": "P0160"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "a345f642ca57461aa3e7178afa5bdd61f8e02a98",
+   "after": "009c9470ffc7c92e9a95395d3ba782a31582abcd",
+   "after_date": "2026-04-08T21:18:58Z",
+   "id": "P0161"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "009c9470ffc7c92e9a95395d3ba782a31582abcd",
+   "after": "05a393e96339aaeb012ec82858ece4cf2dd88301",
+   "after_date": "2026-05-09T04:04:45Z",
+   "id": "P0162"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "05a393e96339aaeb012ec82858ece4cf2dd88301",
+   "after": "43a5c31bf59c71591afa0cf10f2bf59f050d2e9b",
+   "after_date": "2026-05-09T04:21:54Z",
+   "id": "P0163"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "43a5c31bf59c71591afa0cf10f2bf59f050d2e9b",
+   "after": "3dd592350fe61219ea5ebab1fa2e7a2826057e45",
+   "after_date": "2026-05-10T18:14:06Z",
+   "id": "P0164"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "3dd592350fe61219ea5ebab1fa2e7a2826057e45",
+   "after": "05272d44a8f4f05dfa916360e8809544429e804a",
+   "after_date": "2026-05-10T19:42:14Z",
+   "id": "P0165"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "05272d44a8f4f05dfa916360e8809544429e804a",
+   "after": "fed801bdaa1e01918c076b76881c1419fbb535ee",
+   "after_date": "2026-05-10T19:46:50Z",
+   "id": "P0166"
+  },
+  {
+   "repo": "eris-ot/marlinspike",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "fed801bdaa1e01918c076b76881c1419fbb535ee",
+   "after": "242a1d15b577a7050c5c301158af4c0cf5edbf8d",
+   "after_date": "2026-05-18T07:26:05Z",
+   "id": "P0167"
+  },
+  {
+   "repo": "ezhuk/bacnet-mcp",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "8bf2771e0ae56a74f5c2b507042b93aa0df55294",
+   "after": "417af7fb21b89affbce7768620596047557474f5",
+   "after_date": "2025-08-10T21:40:26Z",
+   "id": "P0168"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose-ai.yml",
+   "before": "fb642c68863d8a45bd97c6cb7303daee66c2843b",
+   "after": "ee1561244f6d69409ec3a47c282a2782ace0b7fa",
+   "after_date": "2026-04-12T01:48:40Z",
+   "id": "P0169"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose-ai.yml",
+   "before": "ee1561244f6d69409ec3a47c282a2782ace0b7fa",
+   "after": "c7f44e67a93964e6d2f01e0add71b91813d598c9",
+   "after_date": "2026-04-12T04:52:21Z",
+   "id": "P0170"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose-ai.yml",
+   "before": "1c39bbdd3f7951accedcc64f6e73cdce333de907",
+   "after": "f66ed50f34ccd289f867bc7c183ac32bc84fa29d",
+   "after_date": "2026-06-12T01:40:29Z",
+   "id": "P0171"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose-ai.yml",
+   "before": "f66ed50f34ccd289f867bc7c183ac32bc84fa29d",
+   "after": "2a83cade432ed0829fd5a9c3a93638ace5134270",
+   "after_date": "2026-06-12T01:52:03Z",
+   "id": "P0172"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "41719a09c9fbe77130e6f830106a45bf09e1d48c",
+   "after": "a3742ef7bd1af78d124f8c0126918beb96fde1c4",
+   "after_date": "2026-04-10T00:44:58Z",
+   "id": "P0173"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "d5b36936fd4703ec0b5957329bf179113a27ff7a",
+   "after": "38855736a369eb655ce26997aee3293247577153",
+   "after_date": "2026-04-11T08:52:57Z",
+   "id": "P0174"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "38855736a369eb655ce26997aee3293247577153",
+   "after": "ee1561244f6d69409ec3a47c282a2782ace0b7fa",
+   "after_date": "2026-04-12T01:48:40Z",
+   "id": "P0175"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "fb771864797d6c1cfa61e2f9247b702a2e011948",
+   "after": "1b931f57f8a784d407dcd9d96681c219ae3989d8",
+   "after_date": "2026-05-16T10:32:57Z",
+   "id": "P0176"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "1b931f57f8a784d407dcd9d96681c219ae3989d8",
+   "after": "016280855214d94e462f3fa43cb4327bcf5fcced",
+   "after_date": "2026-06-11T11:24:56Z",
+   "id": "P0177"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "016280855214d94e462f3fa43cb4327bcf5fcced",
+   "after": "c2d59f930da8ae33218335a7ed00d5ac859160ad",
+   "after_date": "2026-06-11T13:14:08Z",
+   "id": "P0178"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "1c39bbdd3f7951accedcc64f6e73cdce333de907",
+   "after": "0394474301cb4f74f307d8b5498d51cd40bb7f26",
+   "after_date": "2026-06-12T01:21:57Z",
+   "id": "P0179"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "0394474301cb4f74f307d8b5498d51cd40bb7f26",
+   "after": "0255d7391236b32b4c0a545207da9374f7955a28",
+   "after_date": "2026-06-12T01:23:32Z",
+   "id": "P0180"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "2a83cade432ed0829fd5a9c3a93638ace5134270",
+   "after": "1e3a4ef04fb8d74355a6a2d64ec3d247b8c5de55",
+   "after_date": "2026-06-12T02:36:26Z",
+   "id": "P0181"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "1e3a4ef04fb8d74355a6a2d64ec3d247b8c5de55",
+   "after": "d485b5c20478574846a7695d4b2c99c09fea2a0b",
+   "after_date": "2026-06-12T02:47:44Z",
+   "id": "P0182"
+  },
+  {
+   "repo": "feitasIoT/CRose",
+   "set": "held-out",
+   "path": "webdav/compose.yml",
+   "before": "3414211ed228a93a5894b552c60778a6601ac13b",
+   "after": "1c39bbdd3f7951accedcc64f6e73cdce333de907",
+   "after_date": "2026-06-12T01:21:10Z",
+   "id": "P0183"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/docker-compose.clickhouse.yml",
+   "before": "5ff9dba5b1d268171538c8ac22a6807e3e275737",
+   "after": "ddc0f5b80b998186fe631539d6622817a6407a83",
+   "after_date": "2026-06-25T09:29:51Z",
+   "id": "P0184"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/docker-compose.cluster.yml",
+   "before": "d8dd54a4c44f268ff337e482c2625f5e4be5f0ba",
+   "after": "498954c1170c6d3eea4a525bdd59a460602dd8b3",
+   "after_date": "2026-07-05T11:48:34Z",
+   "id": "P0185"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/docker-compose.cluster.yml",
+   "before": "498954c1170c6d3eea4a525bdd59a460602dd8b3",
+   "after": "388ce663ce7c33ab885b6911e061d9f02e1023fd",
+   "after_date": "2026-10-13T08:47:23Z",
+   "id": "P0186"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/docker-compose.vps-cluster.yml",
+   "before": "e300eca87abc4342e0221387e3d40830a1b56398",
+   "after": "d8dd54a4c44f268ff337e482c2625f5e4be5f0ba",
+   "after_date": "2026-07-05T01:20:45Z",
+   "id": "P0187"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/docker-compose.vps-cluster.yml",
+   "before": "d8dd54a4c44f268ff337e482c2625f5e4be5f0ba",
+   "after": "9dea6d39c842263827324e64e7177f6a330a678e",
+   "after_date": "2026-07-05T02:46:03Z",
+   "id": "P0188"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/docker-compose.vps-cluster.yml",
+   "before": "498954c1170c6d3eea4a525bdd59a460602dd8b3",
+   "after": "6e8ce445dbec0f35133f2f8453f019768e602ed0",
+   "after_date": "2026-07-05T19:15:29Z",
+   "id": "P0189"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "before": "fa0fa45b47a68474ea55248955240403f28a17b1",
+   "after": "5eb2d664673d012ed36104027888e28b5ed46572",
+   "after_date": "2026-08-02T09:41:05Z",
+   "id": "P0190"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "before": "5eb2d664673d012ed36104027888e28b5ed46572",
+   "after": "b3b061821bd9261563ef8176cfdb39d369c0470c",
+   "after_date": "2026-09-06T03:06:42Z",
+   "id": "P0191"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "before": "b3b061821bd9261563ef8176cfdb39d369c0470c",
+   "after": "ca4104d9baafac61cdb3aa90b629bb00970f8399",
+   "after_date": "2026-09-06T03:29:25Z",
+   "id": "P0192"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "before": "b80ae5734727f65f13dc339f8b99b4b01132c237",
+   "after": "6b0ccc9389c5ac99a85340e94cd9f99a34e616e3",
+   "after_date": "2026-09-06T04:02:53Z",
+   "id": "P0193"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "before": "6b0ccc9389c5ac99a85340e94cd9f99a34e616e3",
+   "after": "22e86e6238981287f5b7e064ead3e299dd3e108d",
+   "after_date": "2026-09-06T04:14:07Z",
+   "id": "P0194"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "before": "22e86e6238981287f5b7e064ead3e299dd3e108d",
+   "after": "0b01da12760fa0652133f7133830169ed384aae2",
+   "after_date": "2026-09-06T12:29:16Z",
+   "id": "P0195"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "before": "0b01da12760fa0652133f7133830169ed384aae2",
+   "after": "bcdd54a5e6221b1fe456b6fc6212062dfe6c77d8",
+   "after_date": "2026-09-06T12:42:56Z",
+   "id": "P0196"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "before": "7968b3a21173f616bea292866c2dde03698fc878",
+   "after": "bab487f96bdb5a636324c9145acbb62ad15dc12f",
+   "after_date": "2026-09-06T13:28:25Z",
+   "id": "P0197"
+  },
+  {
+   "repo": "iot-solutions-ru/ispf",
+   "set": "held-out",
+   "path": "deploy/edge/arm64/docker-compose.yml",
+   "before": "d764731030b94a1ab8ce234a8c78ddd3c4b22fc7",
+   "after": "a57e29bd4998d916254dd6d1e20a58f73c27de06",
+   "after_date": "2026-12-17T10:53:25Z",
+   "id": "P0198"
+  },
+  {
+   "repo": "iplus-framework/iPlus",
+   "set": "held-out",
+   "path": "deploy/docker/docker-compose.yml",
+   "before": "8d72145051255d3f0de720f65020fbe2a62b3e72",
+   "after": "07669a5f706a0b8e1d2a097da36dacac818d0eef",
+   "after_date": "2026-10-27T15:14:09Z",
+   "id": "P0199"
+  },
+  {
+   "repo": "lgustavopalmieri/microbroker-mqtt-edge",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "954d982c637c33a33b30e92432a2f49dacedeee0",
+   "after": "b9139dc45c9d4d9875d003bc1c92d6dee17b8816",
+   "after_date": "2026-04-22T10:51:03Z",
+   "id": "P0200"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.external-llm.yml",
+   "before": "6847d26dad8101b68e6a62c1d37bfea942d38749",
+   "after": "61b4f3dc295f3836749c43fbfcfe84183e46daf0",
+   "after_date": "2026-09-12T12:03:31Z",
+   "id": "P0201"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "149b8316b4eb10541f7c41625a18a3985b820007",
+   "after": "2efea42e701dff702b06e5573150b31ad26a751f",
+   "after_date": "2026-06-15T12:47:18Z",
+   "id": "P0202"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "2efea42e701dff702b06e5573150b31ad26a751f",
+   "after": "5427b66b8e3e56308fc1a86bb91f2c664503f734",
+   "after_date": "2026-06-15T13:03:38Z",
+   "id": "P0203"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "5427b66b8e3e56308fc1a86bb91f2c664503f734",
+   "after": "3d9492ff6072f8972558124c9775995555be4eee",
+   "after_date": "2026-06-15T13:08:36Z",
+   "id": "P0204"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "3d9492ff6072f8972558124c9775995555be4eee",
+   "after": "7ddedd0b71ebb75f75f2abf32828061d2cbd811a",
+   "after_date": "2026-06-15T13:09:12Z",
+   "id": "P0205"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "7ddedd0b71ebb75f75f2abf32828061d2cbd811a",
+   "after": "c34e6207105ea284e6027609faa549a307a71452",
+   "after_date": "2026-06-15T13:09:56Z",
+   "id": "P0206"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "c34e6207105ea284e6027609faa549a307a71452",
+   "after": "7826e3b17bf2baf5c81a8f19ebf33ccb10af48d0",
+   "after_date": "2026-06-15T13:11:42Z",
+   "id": "P0207"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "7826e3b17bf2baf5c81a8f19ebf33ccb10af48d0",
+   "after": "c7bab5310fe480e5c036c95043f47a61448a353e",
+   "after_date": "2026-06-16T06:10:44Z",
+   "id": "P0208"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "c7bab5310fe480e5c036c95043f47a61448a353e",
+   "after": "40285ff4310e4170e8ec9a4c53754949f4f5e6b9",
+   "after_date": "2026-06-16T12:35:39Z",
+   "id": "P0209"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "40285ff4310e4170e8ec9a4c53754949f4f5e6b9",
+   "after": "46689f027e37b236fedcf723af7a323429c69885",
+   "after_date": "2026-06-16T12:47:44Z",
+   "id": "P0210"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "a8b8122f516a6bf0c05bf35814587e752cfe74e0",
+   "after": "1f357989fb1623bd48f0c586530208abf6e3f101",
+   "after_date": "2026-06-16T13:39:30Z",
+   "id": "P0211"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "1f357989fb1623bd48f0c586530208abf6e3f101",
+   "after": "99ee2c4b7e21bde18426f44ce0a776f2eaa55801",
+   "after_date": "2026-06-16T15:26:48Z",
+   "id": "P0212"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "99ee2c4b7e21bde18426f44ce0a776f2eaa55801",
+   "after": "61b4f3dc295f3836749c43fbfcfe84183e46daf0",
+   "after_date": "2026-09-12T12:03:31Z",
+   "id": "P0213"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "e4a551d329a45c228142cd1c15482ab18920821c",
+   "after": "f4fcb38a2ad39a2fd7f1bffa1ca9c6379da1a2a7",
+   "after_date": "2026-11-14T12:08:05Z",
+   "id": "P0214"
+  },
+  {
+   "repo": "martidu4/honey-ai",
+   "set": "held-out",
+   "path": "honeyfs/opt/app/docker-compose.yml",
+   "before": "770f758be988d1dfcf6b13c61dd3b338f2ad6144",
+   "after": "bca3b991fbe563ae035c08be2fa2c6e765a5ebcd",
+   "after_date": "2026-06-16T11:37:39Z",
+   "id": "P0215"
+  },
+  {
+   "repo": "mehmetemredereli9-glitch/FabrikaVerimlilik",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "8cada4d5140c7d8e6252369318431076d0306fbc",
+   "after": "d929b7632c2e672eed222255f145334d178fa313",
+   "after_date": "2026-12-09T09:35:58Z",
+   "id": "P0216"
+  },
+  {
+   "repo": "mehmetemredereli9-glitch/FabrikaVerimlilik",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "d929b7632c2e672eed222255f145334d178fa313",
+   "after": "756964ffdde6909b1ad9c700b12a33332082ab7f",
+   "after_date": "2026-12-12T18:01:45Z",
+   "id": "P0217"
+  },
+  {
+   "repo": "mehmetemredereli9-glitch/FabrikaVerimlilik",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "756964ffdde6909b1ad9c700b12a33332082ab7f",
+   "after": "b17b32b388009ee4bae1d63f8a1354f2632431f1",
+   "after_date": "2026-12-13T09:14:56Z",
+   "id": "P0218"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "before": "915ba2799decc2d1d912eb4905bd098bae45945d",
+   "after": "f944e0161c2323eb1fc30c8fcf60faa84b3b7bec",
+   "after_date": "2026-11-02T17:34:13Z",
+   "id": "P0219"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "before": "cca975b397199402d338a10acddcc9181d9ca495",
+   "after": "0417bce8bc7d0ab0511922d72b87fbfa02f188a8",
+   "after_date": "2026-11-07T20:55:39Z",
+   "id": "P0220"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "before": "ac7efc6863566a382ba705983cd9e9c6fb36ee01",
+   "after": "ae73eb37ce7fe3ad4b2673945c69cf1a443793aa",
+   "after_date": "2026-11-09T08:52:35Z",
+   "id": "P0221"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "before": "62d6fefd48da0b3111a6b4e3eb104e000bca74e2",
+   "after": "e2cc030965bb091fc85bf2fd06acbd0bc2bc0f02",
+   "after_date": "2026-11-11T22:39:11Z",
+   "id": "P0222"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "before": "76d67cf439fa3ef3b11abb6200010ceb0ecce35b",
+   "after": "80a9eaca4f9f49a0a5f06d7a45da8c8913f734b1",
+   "after_date": "2026-11-30T19:08:26Z",
+   "id": "P0223"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/base/docker-compose.yaml",
+   "before": "1d3b4dece08882dad424b28d1a4b305914e48ea5",
+   "after": "3cf5c3243d8d27fa6954d70657cd63a015d0ed4d",
+   "after_date": "2026-11-05T22:17:42Z",
+   "id": "P0224"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/base/docker-compose.yaml",
+   "before": "42d33b335db854cd4464f6700d802b5b3637b3be",
+   "after": "118ba4b7c0bfbaf33b13c7a89eb81a3496b9c559",
+   "after_date": "2026-12-08T16:19:22Z",
+   "id": "P0225"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/multi/docker-compose.yaml",
+   "before": "fe77e0bba3c34de15c2b4082dcfb0fcd110c181c",
+   "after": "1d3b4dece08882dad424b28d1a4b305914e48ea5",
+   "after_date": "2026-10-31T08:58:15Z",
+   "id": "P0226"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/multi/docker-compose.yaml",
+   "before": "fb36e7773809f58206a8de301017290940177c67",
+   "after": "a49e04029dc4d570137ddb95d6cf64de5b054592",
+   "after_date": "2026-11-10T22:49:05Z",
+   "id": "P0227"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/multi/docker-compose.yaml",
+   "before": "a49e04029dc4d570137ddb95d6cf64de5b054592",
+   "after": "c66263339728f201b71892693fcf0f2cdcd3135f",
+   "after_date": "2026-12-14T19:13:55Z",
+   "id": "P0228"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+   "before": "6c70fd23a549121fa557392f7ae677375059e1df",
+   "after": "8bec1013739916e3309400e9ef29b34b12d683f8",
+   "after_date": "2026-11-01T20:43:45Z",
+   "id": "P0229"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+   "before": "0417bce8bc7d0ab0511922d72b87fbfa02f188a8",
+   "after": "42d33b335db854cd4464f6700d802b5b3637b3be",
+   "after_date": "2026-11-07T21:26:58Z",
+   "id": "P0230"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+   "before": "42d33b335db854cd4464f6700d802b5b3637b3be",
+   "after": "6ea80d0d135f713534bc75f71da0be00e80606ae",
+   "after_date": "2026-11-07T21:54:15Z",
+   "id": "P0231"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+   "before": "6ea80d0d135f713534bc75f71da0be00e80606ae",
+   "after": "be797f1c2b6cb0fd7f47bcd0d0d353d1f30be334",
+   "after_date": "2026-11-19T14:50:48Z",
+   "id": "P0232"
+  },
+  {
+   "repo": "mskvarc/andromeda",
+   "set": "held-out",
+   "path": "tools/andromeda-test-suite/stacks/templates/docker-compose.yaml",
+   "before": "21141bcd2b8687a0205ff88ef8aebb59b634bc9e",
+   "after": "de93086dc3c86e585220bbbba90cbbabd2913738",
+   "after_date": "2026-11-23T17:33:09Z",
+   "id": "P0233"
+  },
+  {
+   "repo": "mushorg/conpot",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "b90da5210ad92715a39959fb6a08043b7de3108e",
+   "after": "33ad8d62ac09c4855b3b9bb7210fc662ab6d1336",
+   "after_date": "2017-06-15T11:49:36Z",
+   "id": "P0234"
+  },
+  {
+   "repo": "mushorg/conpot",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "33ad8d62ac09c4855b3b9bb7210fc662ab6d1336",
+   "after": "e800fed4fd646eb98fe04135744da381cb4dc797",
+   "after_date": "2017-06-15T12:01:51Z",
+   "id": "P0235"
+  },
+  {
+   "repo": "mushorg/conpot",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "e800fed4fd646eb98fe04135744da381cb4dc797",
+   "after": "9c90fe11d3820ecbc4e9880cc6fd75c5deb55c1b",
+   "after_date": "2017-06-15T12:20:31Z",
+   "id": "P0236"
+  },
+  {
+   "repo": "mushorg/conpot",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "9c90fe11d3820ecbc4e9880cc6fd75c5deb55c1b",
+   "after": "d4c05082345a8c2877a120df0271ba40b36a9dad",
+   "after_date": "2018-10-29T21:43:33Z",
+   "id": "P0237"
+  },
+  {
+   "repo": "mushorg/conpot",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "d4c05082345a8c2877a120df0271ba40b36a9dad",
+   "after": "68702a484aea70d91ee4da5e6d6a45056e4fccca",
+   "after_date": "2020-11-13T16:00:03Z",
+   "id": "P0238"
+  },
+  {
+   "repo": "mushorg/conpot",
+   "set": "development",
+   "path": "docker-compose.yml",
+   "before": "68702a484aea70d91ee4da5e6d6a45056e4fccca",
+   "after": "4124892470e73e58333a7a2130e55028afca6d78",
+   "after_date": "2022-02-20T10:30:19Z",
+   "id": "P0239"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "08176ed15805e2a7642e3118eb4246be4f09ed86",
+   "after": "82e734ff8b0ac48811799c945d637fe3cec75d93",
+   "after_date": "2026-11-11T20:52:26Z",
+   "id": "P0240"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "82e734ff8b0ac48811799c945d637fe3cec75d93",
+   "after": "28d0f0f3a3405910381e270f589eb8a99ddd0087",
+   "after_date": "2026-11-14T17:48:32Z",
+   "id": "P0241"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "28d0f0f3a3405910381e270f589eb8a99ddd0087",
+   "after": "fe8d34ecde7e138049a04c5cddf65fafcba9899d",
+   "after_date": "2026-11-15T07:58:05Z",
+   "id": "P0242"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "fe8d34ecde7e138049a04c5cddf65fafcba9899d",
+   "after": "672429b833039c3ba62b080e31c0955b5bd12f7d",
+   "after_date": "2026-11-15T10:39:00Z",
+   "id": "P0243"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "672429b833039c3ba62b080e31c0955b5bd12f7d",
+   "after": "491ff0045204193d238c7b0ac61b552f6826ca5f",
+   "after_date": "2026-11-15T18:42:24Z",
+   "id": "P0244"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "491ff0045204193d238c7b0ac61b552f6826ca5f",
+   "after": "78942f04b1b6f54d66adbacf905dd4e2f292064f",
+   "after_date": "2026-11-16T20:36:46Z",
+   "id": "P0245"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "78942f04b1b6f54d66adbacf905dd4e2f292064f",
+   "after": "9dab470ba18a9129a734f964defda952d2793181",
+   "after_date": "2026-11-19T11:59:20Z",
+   "id": "P0246"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "9dab470ba18a9129a734f964defda952d2793181",
+   "after": "9c617b0ead390057e956463a982a6fcc5f6e1aad",
+   "after_date": "2026-11-22T10:49:33Z",
+   "id": "P0247"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "9c617b0ead390057e956463a982a6fcc5f6e1aad",
+   "after": "166fe2ede1ff7565ea7ea4bcd26914eb85f5aa29",
+   "after_date": "2026-11-27T18:15:08Z",
+   "id": "P0248"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "166fe2ede1ff7565ea7ea4bcd26914eb85f5aa29",
+   "after": "07682daf560f50754377186dd391c7cc640bb24a",
+   "after_date": "2026-11-28T13:32:22Z",
+   "id": "P0249"
+  },
+  {
+   "repo": "nilres/OpenECraft",
+   "set": "development",
+   "path": "installer/docker/compose.yaml",
+   "before": "07682daf560f50754377186dd391c7cc640bb24a",
+   "after": "8a0a6de0d8b7d1821e05f9ae229142cfb5826122",
+   "after_date": "2026-12-04T06:51:17Z",
+   "id": "P0250"
+  },
+  {
+   "repo": "quentinnippert/bacnet-simulator",
+   "set": "held-out",
+   "path": "docker-compose.dev.yml",
+   "before": "99d1b3bc15d36cbc299e387b56130784f4ab7c21",
+   "after": "d06fccb963abd4c773f6b5dd74e12f9ec79a5edd",
+   "after_date": "2026-09-14T12:40:37Z",
+   "id": "P0251"
+  },
+  {
+   "repo": "radikonreturn/manufacture-balance",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "ff20b7fcebf62954938b8fe89ea5509f79b4a42c",
+   "after": "f6e8ba93cf5215d3a7c2c1e60108860e72a85bb8",
+   "after_date": "2026-07-09T18:43:54Z",
+   "id": "P0252"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose-host.yml",
+   "before": "456e1d807c396ac14da284817f4c98947466daef",
+   "after": "de73522894285f2ecbafa634a09fcbf166dd1053",
+   "after_date": "2020-08-08T10:33:05Z",
+   "id": "P0253"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose-host.yml",
+   "before": "6653f21d4a3ef2f8cb9b045bad826c4368b482c2",
+   "after": "cad06e568f97deb0283c9eb429e50c5ab76f77bf",
+   "after_date": "2020-08-10T09:50:09Z",
+   "id": "P0254"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose-host.yml",
+   "before": "868df091ba66cdfcc99c37438dbf68592d6bdd1e",
+   "after": "2c57471ec16093aa6f6fb9799b2c5010983f37b3",
+   "after_date": "2020-08-10T09:57:33Z",
+   "id": "P0255"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose-host.yml",
+   "before": "5ac5fef7abb1df80dc576eb6256632c1821de09a",
+   "after": "79bedaf55147d32888cf8eebeb20444c437dc93b",
+   "after_date": "2021-03-30T13:38:31Z",
+   "id": "P0256"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "ecd3518f01e56c26f3162ab1fcbaa82e6395ceb3",
+   "after": "d21432527b5f7b0b91446e623c5b8c900ee87957",
+   "after_date": "2020-05-25T16:24:39Z",
+   "id": "P0257"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "1049af1ea732272e241945cdc1a5b4fa4073ab26",
+   "after": "2acec0c762384e34e34cc588e26defad0e1c1a29",
+   "after_date": "2020-05-28T10:32:31Z",
+   "id": "P0258"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "2acec0c762384e34e34cc588e26defad0e1c1a29",
+   "after": "7620331d22d4927d4d89d95a60feeb4968af19a4",
+   "after_date": "2020-05-31T14:38:48Z",
+   "id": "P0259"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "7620331d22d4927d4d89d95a60feeb4968af19a4",
+   "after": "119e2b00db3bc286147eb5263707e02f7b61286a",
+   "after_date": "2020-06-01T07:53:19Z",
+   "id": "P0260"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "04807589c5dca0df976fc23159e9dfdc0044e8d6",
+   "after": "c3014c7392fef7fd5619912149635e178206d862",
+   "after_date": "2020-06-20T19:54:17Z",
+   "id": "P0261"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "c3014c7392fef7fd5619912149635e178206d862",
+   "after": "38b894e9b7c60a033e1ede427b46ecb7ff0f36c4",
+   "after_date": "2020-07-29T11:28:37Z",
+   "id": "P0262"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "4adb776feefe9b76989d5e6c5c4a138474654dbb",
+   "after": "868df091ba66cdfcc99c37438dbf68592d6bdd1e",
+   "after_date": "2020-08-10T09:57:33Z",
+   "id": "P0263"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "868df091ba66cdfcc99c37438dbf68592d6bdd1e",
+   "after": "906e0663c468efebe95644009ef9195d7eddf552",
+   "after_date": "2021-04-05T13:03:11Z",
+   "id": "P0264"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "0ebf8a380b34c07d7a1e333ff9801fba8c59184d",
+   "after": "809e61f497b0087b412584c22d5a18feac37d2db",
+   "after_date": "2021-04-21T21:28:05Z",
+   "id": "P0265"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "63e80f2f4e44a6d0a720c8ec61b3c5df6ca33354",
+   "after": "d3119c9a33cd4ace89ffeb24ee7c11b344b924d0",
+   "after_date": "2021-07-28T21:54:08Z",
+   "id": "P0266"
+  },
+  {
+   "repo": "referefref/Python-Honeypot-nx",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "d3119c9a33cd4ace89ffeb24ee7c11b344b924d0",
+   "after": "50b110792cbea4a2d4bca4cb289c8ca7337b0f51",
+   "after_date": "2021-07-28T22:23:40Z",
+   "id": "P0267"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "compile-docker/docker-compose.yaml",
+   "before": "ef03382da82f7be3099d3ad801de33dcf5a81096",
+   "after": "a909c7fe2f62f8c080e2204bf6960fd41faafe25",
+   "after_date": "2021-03-04T14:58:41Z",
+   "id": "P0268"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "compile-docker/docker-compose.yaml",
+   "before": "32d7cfb786375eecb3efd25cc30394833bb00b89",
+   "after": "491e8fd9f9b54aecd0dea16957ab6f02f830d276",
+   "after_date": "2021-03-21T21:11:41Z",
+   "id": "P0269"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "compile-docker/docker-compose.yaml",
+   "before": "1b393a7293949695837a39e0695e3c8b6b6ddac6",
+   "after": "31d99b4afc03384e830294f53ffb304ffa2a209f",
+   "after_date": "2021-06-25T17:30:02Z",
+   "id": "P0270"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "compile-docker/docker-compose.yaml",
+   "before": "4da3d55c6474d78479956018d258131e05162653",
+   "after": "7e6a0de3cb936a23190d7a9d4e2f8b6531862106",
+   "after_date": "2023-03-18T19:52:11Z",
+   "id": "P0271"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "compile-docker/docker-compose.yaml",
+   "before": "89b70b4fb3600cfa998c6f7563ad9ba5d9de1c01",
+   "after": "1c8798dda956525aa9e2d9c3d93901f0dabf326c",
+   "after_date": "2024-09-15T17:15:09Z",
+   "id": "P0272"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "compile-docker/docker-compose.yaml",
+   "before": "d4650729621011fd883947c5f5f697542cf8f113",
+   "after": "55a7de30b3e07a411d70c61919f807166b054149",
+   "after_date": "2024-11-12T14:55:52Z",
+   "id": "P0273"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "demo-docker/docker-compose-alt.yaml",
+   "before": "c1419d09572a052e54a43ae1560f9351221c6f37",
+   "after": "38bfe623e128c506728893e5b148d5ff16224fdc",
+   "after_date": "2026-08-25T13:10:23Z",
+   "id": "P0274"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "demo-docker/docker-compose.yaml",
+   "before": "051c32a8adecab014724e4d21facb3b54d608dbf",
+   "after": "d0ce3687bd54d8f866fd7acd9f6bf7e133efd5f6",
+   "after_date": "2020-08-04T23:48:45Z",
+   "id": "P0275"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "demo-docker/docker-compose.yaml",
+   "before": "d0ce3687bd54d8f866fd7acd9f6bf7e133efd5f6",
+   "after": "a77df8c49d8c3036341f119c5a1e86bbcc16bd75",
+   "after_date": "2020-08-30T20:40:08Z",
+   "id": "P0276"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "demo-docker/docker-compose.yaml",
+   "before": "86c34f4339a5e161101153a890524e1b5a31bd75",
+   "after": "457e4c693dcf7d543bb9f4e359d336e215e87c77",
+   "after_date": "2021-01-14T18:58:01Z",
+   "id": "P0277"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "demo-docker/docker-compose.yaml",
+   "before": "936bb2603b154c0bf573afeddac021ed27254db6",
+   "after": "b843c14f7e2edbdba2364a42f737dfbae695168d",
+   "after_date": "2021-02-23T13:33:47Z",
+   "id": "P0278"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "demo-docker/docker-compose.yaml",
+   "before": "aa83b67cec824294b70445b1f70015727f520573",
+   "after": "b4568495599552ba2b7ca5ffcb77641c0f82fa60",
+   "after_date": "2024-12-13T14:44:37Z",
+   "id": "P0279"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "demo-docker/docker-compose.yaml",
+   "before": "51a0104a88d8a770444e674d1b4698bb79e97363",
+   "after": "3f4931b1467d3c8c78793205f038a2a289b21823",
+   "after_date": "2024-12-15T13:28:58Z",
+   "id": "P0280"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "demo-docker/docker-compose.yaml",
+   "before": "62efacce3aee0c610b259fa7ddf8c165418ed7ff",
+   "after": "57b007cc7306a64b38660dbd9c902c84d68579e9",
+   "after_date": "2026-08-02T21:24:08Z",
+   "id": "P0281"
+  },
+  {
+   "repo": "riclolsen/json-scada",
+   "set": "development",
+   "path": "demo-docker/docker-compose.yaml",
+   "before": "38bfe623e128c506728893e5b148d5ff16224fdc",
+   "after": "3a37f103f794975182072b35cf27deaa28b9d53f",
+   "after_date": "2026-11-04T13:52:10Z",
+   "id": "P0282"
+  },
+  {
+   "repo": "sagoo-cloud/sagooiot",
+   "set": "held-out",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "before": "8b6c562e0e304e9fa6dd663866b236955534de15",
+   "after": "af3798e4ffbb4e73827033cd030ade036353528b",
+   "after_date": "2023-09-06T15:01:24Z",
+   "id": "P0283"
+  },
+  {
+   "repo": "sagoo-cloud/sagooiot",
+   "set": "held-out",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "before": "af3798e4ffbb4e73827033cd030ade036353528b",
+   "after": "8acf841ece662fe8b1c2992c157370d74e6f448d",
+   "after_date": "2023-09-07T09:43:44Z",
+   "id": "P0284"
+  },
+  {
+   "repo": "sagoo-cloud/sagooiot",
+   "set": "held-out",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "before": "8acf841ece662fe8b1c2992c157370d74e6f448d",
+   "after": "6caa6c3fefc57860f7a17886fd5d4dc6a692498a",
+   "after_date": "2023-11-28T15:25:06Z",
+   "id": "P0285"
+  },
+  {
+   "repo": "sagoo-cloud/sagooiot",
+   "set": "held-out",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "before": "6caa6c3fefc57860f7a17886fd5d4dc6a692498a",
+   "after": "dc697ccfee2b36213fc8aefce027e3790ab0effb",
+   "after_date": "2024-02-27T06:49:18Z",
+   "id": "P0286"
+  },
+  {
+   "repo": "sagoo-cloud/sagooiot",
+   "set": "held-out",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "before": "dc697ccfee2b36213fc8aefce027e3790ab0effb",
+   "after": "86b63ea809496f4565386035bb332303a77d121a",
+   "after_date": "2024-02-28T08:41:40Z",
+   "id": "P0287"
+  },
+  {
+   "repo": "silverlabs-dev/Silver-OPCUA-Toolkit",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "848a6eb70d95bf6b57eb856fb7768736610c0bb2",
+   "after": "866b472fc4047fbceab43009db5a66cc55a0385e",
+   "after_date": "2026-05-23T22:36:53Z",
+   "id": "P0288"
+  },
+  {
+   "repo": "silverlabs-dev/Silver-OPCUA-Toolkit",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "866b472fc4047fbceab43009db5a66cc55a0385e",
+   "after": "f586b73ef94f9c3bf8d303b93734d24b252789d6",
+   "after_date": "2026-06-08T07:48:22Z",
+   "id": "P0289"
+  },
+  {
+   "repo": "silverlabs-dev/Silver-OPCUA-Toolkit",
+   "set": "held-out",
+   "path": "docker-compose.yml",
+   "before": "f586b73ef94f9c3bf8d303b93734d24b252789d6",
+   "after": "4a960be7dc9580d972fc33bf788603481139f6a4",
+   "after_date": "2026-06-08T22:08:00Z",
+   "id": "P0290"
+  }
+ ],
+ "population": {
+  "Engineering-Research-and-Development/iotagent-opcua": {
+   "available": 24,
+   "selected": 15,
+   "set": "held-out"
+  },
+  "Gr33ndev/OpenAmpere": {
+   "available": 6,
+   "selected": 6,
+   "set": "held-out"
+  },
+  "LGDiMaggio/predictive-maintenance-mcp": {
+   "available": 3,
+   "selected": 3,
+   "set": "held-out"
+  },
+  "MohitSingh-2335/DePIN-Guard": {
+   "available": 18,
+   "selected": 15,
+   "set": "development"
+  },
+  "Mustry-Solutions/mustry-perspective-component-module": {
+   "available": 9,
+   "selected": 9,
+   "set": "development"
+  },
+  "Navid-Moradimehr/Ravan": {
+   "available": 95,
+   "selected": 15,
+   "set": "held-out"
+  },
+  "Veldkornet/ha-hyxi-cloud": {
+   "available": 4,
+   "selected": 4,
+   "set": "held-out"
+  },
+  "Virtual-Path/virtual-path-mes": {
+   "available": 18,
+   "selected": 15,
+   "set": "development"
+  },
+  "Zoel-Manchon/pyscan": {
+   "available": 1,
+   "selected": 1,
+   "set": "held-out"
+  },
+  "apache/plc4x": {
+   "available": 12,
+   "selected": 12,
+   "set": "development"
+  },
+  "apache/streampipes": {
+   "available": 243,
+   "selected": 15,
+   "set": "development"
+  },
+  "com-pas/compas-sitipe-service": {
+   "available": 1,
+   "selected": 1,
+   "set": "held-out"
+  },
+  "eclipse-basyx/basyx-java-server-sdk": {
+   "available": 62,
+   "selected": 15,
+   "set": "development"
+  },
+  "eclipse-ditto/ditto": {
+   "available": 56,
+   "selected": 15,
+   "set": "development"
+  },
+  "edgexfoundry/edgex-compose": {
+   "available": 1894,
+   "selected": 15,
+   "set": "development"
+  },
+  "eris-ot/marlinspike": {
+   "available": 12,
+   "selected": 12,
+   "set": "development"
+  },
+  "ezhuk/bacnet-mcp": {
+   "available": 1,
+   "selected": 1,
+   "set": "held-out"
+  },
+  "feitasIoT/CRose": {
+   "available": 38,
+   "selected": 15,
+   "set": "held-out"
+  },
+  "iot-solutions-ru/ispf": {
+   "available": 33,
+   "selected": 15,
+   "set": "held-out"
+  },
+  "iplus-framework/iPlus": {
+   "available": 1,
+   "selected": 1,
+   "set": "held-out"
+  },
+  "lgustavopalmieri/microbroker-mqtt-edge": {
+   "available": 1,
+   "selected": 1,
+   "set": "held-out"
+  },
+  "martidu4/honey-ai": {
+   "available": 18,
+   "selected": 15,
+   "set": "held-out"
+  },
+  "mehmetemredereli9-glitch/FabrikaVerimlilik": {
+   "available": 3,
+   "selected": 3,
+   "set": "held-out"
+  },
+  "mskvarc/andromeda": {
+   "available": 91,
+   "selected": 15,
+   "set": "held-out"
+  },
+  "mushorg/conpot": {
+   "available": 6,
+   "selected": 6,
+   "set": "development"
+  },
+  "nilres/OpenECraft": {
+   "available": 11,
+   "selected": 11,
+   "set": "development"
+  },
+  "quentinnippert/bacnet-simulator": {
+   "available": 1,
+   "selected": 1,
+   "set": "held-out"
+  },
+  "radikonreturn/manufacture-balance": {
+   "available": 1,
+   "selected": 1,
+   "set": "held-out"
+  },
+  "referefref/Python-Honeypot-nx": {
+   "available": 31,
+   "selected": 15,
+   "set": "held-out"
+  },
+  "riclolsen/json-scada": {
+   "available": 137,
+   "selected": 15,
+   "set": "development"
+  },
+  "sagoo-cloud/sagooiot": {
+   "available": 5,
+   "selected": 5,
+   "set": "held-out"
+  },
+  "silverlabs-dev/Silver-OPCUA-Toolkit": {
+   "available": 3,
+   "selected": 3,
+   "set": "held-out"
+  }
+ },
+ "summary": {
+  "development": {
+   "repositories": 12,
+   "available_pairs": 2478,
+   "selected_pairs": 155
+  },
+  "held-out": {
+   "repositories": 20,
+   "available_pairs": 361,
+   "selected_pairs": 136
+  }
+ }
+}

@@ -1,0 +1,2234 @@
+{
+  "alias-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "alias-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "alias-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "alias-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "alias-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "anchor-interpolation": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "anchor-local-override": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-all-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-all-minus-drop": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-all-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-all-upper": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-all-with-overlap": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-and-drop-all": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-and-drop-all-minus-drop": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-control-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-control-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-control-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-control-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-control-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-read-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-read-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-read-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-read-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-read-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-write-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-write-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-write-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-write-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-audit-write-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-block-suspend-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-block-suspend-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-block-suspend-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-block-suspend-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-block-suspend-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-bpf-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-bpf-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-bpf-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-bpf-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-bpf-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-checkpoint-restore-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-checkpoint-restore-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-checkpoint-restore-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-checkpoint-restore-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-checkpoint-restore-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-chown-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-chown-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-chown-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-chown-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-chown-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-override-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-override-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-override-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-override-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-override-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-read-search-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-read-search-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-read-search-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-read-search-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-dac-read-search-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-empty": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fowner-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fowner-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fowner-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fowner-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fowner-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fsetid-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fsetid-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fsetid-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fsetid-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-fsetid-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-lock-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-lock-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-lock-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-lock-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-lock-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-owner-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-owner-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-owner-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-owner-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-ipc-owner-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-kill-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-kill-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-kill-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-kill-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-kill-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-lease-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-lease-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-lease-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-lease-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-lease-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-linux-immutable-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-linux-immutable-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-linux-immutable-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-linux-immutable-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-linux-immutable-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-admin-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-admin-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-admin-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-admin-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-admin-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-override-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-override-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-override-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-override-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mac-override-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mknod-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mknod-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mknod-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mknod-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-mknod-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-admin-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-admin-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-admin-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-admin-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-admin-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-bind-service-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-bind-service-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-bind-service-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-bind-service-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-bind-service-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-broadcast-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-broadcast-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-broadcast-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-broadcast-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-broadcast-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-raw-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-raw-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-raw-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-raw-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-net-raw-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-pair": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-perfmon-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-perfmon-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-perfmon-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-perfmon-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-perfmon-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setfcap-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setfcap-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setfcap-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setfcap-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setfcap-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setgid-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setgid-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setgid-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setgid-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setgid-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setpcap-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setpcap-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setpcap-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setpcap-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setpcap-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setuid-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setuid-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setuid-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setuid-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-setuid-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-admin-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-admin-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-admin-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-admin-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-admin-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-boot-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-boot-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-boot-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-boot-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-boot-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-chroot-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-chroot-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-chroot-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-chroot-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-chroot-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-module-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-module-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-module-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-module-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-module-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-nice-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-nice-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-nice-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-nice-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-nice-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-pacct-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-pacct-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-pacct-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-pacct-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-pacct-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-ptrace-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-ptrace-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-ptrace-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-ptrace-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-ptrace-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-rawio-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-rawio-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-rawio-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-rawio-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-rawio-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-resource-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-resource-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-resource-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-resource-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-resource-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-time-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-time-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-time-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-time-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-time-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-tty-config-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-tty-config-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-tty-config-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-tty-config-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-sys-tty-config-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-syslog-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-syslog-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-syslog-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-syslog-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-syslog-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-wake-alarm-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-wake-alarm-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-wake-alarm-lower-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-wake-alarm-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-add-wake-alarm-prefix": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-all-lower": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-all-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-all-plus-add": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-all-plus-nondefault": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-all-upper": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-and-add-different": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-and-add-same": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-default-subset": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-empty": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-drop-subset": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-privileged-add-all-minus-drop": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-privileged-drop-all": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-privileged-drop-all-plus-add": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cap-privileged-drop-default": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cgroup-host": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cgroup-parent": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "cgroup-private": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "combined-host-privileges": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "combined-isolation-controls": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-content-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-content-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-environment-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-environment-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-external-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-external-name-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-external-name-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-external-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-file-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-file-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "configs-unused": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "depends-on-completed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "depends-on-empty": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "depends-on-healthy": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "depends-on-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "depends-on-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "device-cdi": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "device-empty": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "device-empty-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "device-paths": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "device-permissions": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "expose-empty": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "expose-low": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "expose-published": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "expose-published-other": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "expose-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "expose-range-udp": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "expose-single": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "expose-tcp": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "expose-udp": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-file-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-file-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-file-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-file-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-file-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-local-override": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-local-string": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extends-sequence": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-list-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-list-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-list-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-list-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-list-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-unused-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-unused-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-unused-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-unused-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extension-unused-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extra-hosts-colon": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extra-hosts-equals": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extra-hosts-ipv6": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extra-hosts-ipv6-brackets": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extra-hosts-ipv6-colon": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "extra-hosts-map": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "image-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "image-digest": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "image-namespace": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "image-registry": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "image-registry-port": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "image-tag": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-file-list": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-long-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-long-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-long-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-long-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-long-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-long-relative-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-merge-replace": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-merge-reset": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-merge-volume-target": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-recursive": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-relative-parent-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "include-short-relative-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-alternative-nonempty": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-alternative-set": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-nonempty-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-nonempty-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-nonempty-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-nonempty-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-nonempty-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-unset-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-unset-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-unset-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-unset-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-default-unset-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-braced-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-braced-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-braced-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-braced-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-braced-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-env-file-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-literal-dollar": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-nested": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-override-default": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-required-nonempty": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "interpolation-required-set": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "invalid-cap-add-map": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-cap-add-string": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-config-undeclared": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-empty-file": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-extends-service": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-interpolation-required": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-malformed-yaml": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-network-mode-conflict": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-network-undeclared": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-ports-number": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-privileged-type": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-profiles-reference": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-secret-undeclared": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-service-string": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-services-sequence": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-user-integer": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-volume-external-driver": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "invalid-volumes-map": {
+    "exit_status": 1,
+    "status": "invalid"
+  },
+  "ipc-service": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ipc-shareable": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "merge-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "merge-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "merge-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "merge-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "merge-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-bridge": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-container": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-container-default": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-container-host": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-container-internal": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-container-none": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-container-service-name": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-host": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-none": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-service": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-service-chain": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-service-host": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-service-internal": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "network-mode-service-none": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-aliases": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-attach-priority": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-default-internal": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-empty-list": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-empty-map": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-endpoint-opts": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-external": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-external-contradiction": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-external-false": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-external-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-external-name": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-gateway-priority": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-interface": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-internal-false": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-internal-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-internal-multiple": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-internal-true": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-link-local": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-list": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-mac": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-map": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-map-null": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-unused-internal": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-use-alias": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-v4": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "networks-v6": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "pid-container": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "pid-host": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "pid-service": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-cross-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-hint": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-host-mode": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-ingress-mode": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-ipv6": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-loopback": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-published": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-published-unprivileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-target-only": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-long-udp": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-candidate-cross-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-candidate-high-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-candidate-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-host-ipv4": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-host-ipv4-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-host-ipv6-brackets": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-host-ipv6-plain": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-mapping": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-paired-cross-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-paired-ranges": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-privileged-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-published-low": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-target": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-target-low": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-target-low-mapping": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-target-range": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-tcp": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-threshold-1023": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-threshold-1024": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "ports-short-udp": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "privileged-false": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "privileged-true": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-active-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-active-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-active-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-active-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-active-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-inactive-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-inactive-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-inactive-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-inactive-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-inactive-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-wildcard-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-wildcard-capability": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-wildcard-network": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-wildcard-pid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "profile-wildcard-privileged": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "read-only-false": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "read-only-true": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-environment-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-environment-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-external-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-external-name-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-external-name-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-external-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-file-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-file-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "secrets-unused": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "security-bare": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "security-colon": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "security-disabled": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "security-equals": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "security-label-role": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "security-label-user": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "sysctls-list": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "sysctls-map": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "tmpfs-list": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "tmpfs-scalar": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-bridge": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-host": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-ipvlan": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-macvlan": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-macvlan-internal": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-none": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-none-internal": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-none-mixed": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-opts": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-driver-overlay": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-ipam": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-ipvlan-l2-literal": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-network-ipvlan-l3-literal": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-volume-bind": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-volume-bind-application": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-volume-driver": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-volume-external": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-volume-external-false": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-volume-external-name": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-volume-nfs": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "top-volume-unused": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "user-name-unknown": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "user-root-id": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "user-root-idgroup": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "user-root-name": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "user-root-namegroup": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "user-uid": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "user-usergroup": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "userns-host": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "uts-host": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-anonymous": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-absolute": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-home": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-long-home": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-long-options": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-long-relative": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-long-relative-parent": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-ordinary": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-relative-dot": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-relative-dotted-name": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-relative-inner-parent": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-relative-parent": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-ro": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-rw": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-selinux-private": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-selinux-shared": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-socket": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-bind-var": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-cluster-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-image-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-named-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-named-ro": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-named-short": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-npipe-long": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-tmpfs-bytes": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volume-tmpfs-unit": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volumes-from-container": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volumes-from-container-ro": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volumes-from-container-rw": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volumes-from-service": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volumes-from-service-parent": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volumes-from-service-ro": {
+    "exit_status": 0,
+    "status": "valid"
+  },
+  "volumes-from-service-rw": {
+    "exit_status": 0,
+    "status": "valid"
+  }
+}

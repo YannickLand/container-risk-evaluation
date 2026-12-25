@@ -1,0 +1,5 @@
+x-base1: &base1 {cap_drop: [ALL], expose: ["8080"], volumes: ["data:/data"]}  # trailing note
+# note 72
+services: {app: {<<: *base1, image: "alpine:3.20", user: "10001:10001", read_only: true, security_opt: ["no-new-privileges:true"], networks: {backend: null}, tmpfs: [/tmp]}}  # trailing note
+networks: {backend: {internal: true}}
+volumes: {data: {}}

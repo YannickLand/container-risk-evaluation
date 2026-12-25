@@ -1,0 +1,26 @@
+version: "3.9"
+services:
+  tool:
+    uts: host
+    pid: host
+    cap_add:
+    - NEt_ADmIN
+    - net_bind_service
+    - CAP_syS_MOdULE
+    - CAP_sys_admin
+    - CAP_SYS_pTrACE
+    privileged: true
+    network_mode: host
+    ipc: host
+    sysctls:
+      net.core.somaxconn: "1024"
+    devices:
+    - "/dev/sda:/dev/xvda"
+    image: "alpine:3.20"
+    volumes:
+    - "/etc:/host_etc:ro"
+    - "/var/run/docker.sock:/var/run/docker.sock"
+    - "/:/host"
+    labels:
+      org.example.note: stability-check
+    cgroup: host

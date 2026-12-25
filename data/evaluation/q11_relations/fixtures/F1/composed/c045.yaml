@@ -1,0 +1,5 @@
+---
+x-base1: &base1 {ports: ["3000:3000"], pid: "host", user: "1001:1001"}  # trailing note
+networks: {reverse-proxy: {external: true}}  # trailing note
+version: "3.8"
+services: {analyzer: {<<: *base1, volumes: ["/var:/host-var"], cgroup: "host", networks: {reverse-proxy: null}, image: "analyzer:latest", cap_drop: ["ALL"], cap_add: ["SYS_PTRACE"]}}

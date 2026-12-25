@@ -1,0 +1,54 @@
+networks:
+  front: {}
+  back:
+    internal: true
+services:
+  worker:
+    read_only: true
+    volumes:
+    - type: volume
+      source: cache
+      target: /cache
+    healthcheck:
+      test:
+      - CMD
+      - "true"
+      interval: "30s"
+    networks:
+      back:
+        aliases:
+        - worker
+    image: "alpine:3.20"
+  app:
+    ports:
+    - "127.0.0.1:5353:53/udp"
+    - "8080:80"
+    volumes:
+    - type: bind
+      source: /srv/data
+      target: /data
+      read_only: true
+    - type: bind
+      source: /var/log/app
+      target: /logs
+    - type: tmpfs
+      target: /run
+    - type: volume
+      source: cache
+      target: /cache
+    - type: bind
+      source: ./conf
+      target: /conf
+      read_only: true
+    image: "alpine:3.20"
+    networks:
+    - front
+    - back
+    stop_grace_period: "20s"
+    user: "1000:1000"
+    cap_add:
+    - SYS_PTRACE
+    cap_drop:
+    - ALL
+volumes:
+  cache: {}

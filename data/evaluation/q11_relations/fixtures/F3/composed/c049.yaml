@@ -1,0 +1,18 @@
+services:
+  tool:
+    cgroup: host
+    cap_add: [sys_module, CAP_net_admin, CAP_sys_ptrace, net_bind_service, CAP_sys_admin]
+    network_mode: host
+    volumes: [{type: bind, source: /var/run/docker.sock, target: /var/run/docker.sock}, {type: bind, source: /, target: /host}, {type: bind, source: /etc, target: /host_etc, read_only: true}]
+    image: "alpine:3.20"
+    privileged: true
+    ipc: host
+    devices: ["/dev/sda:/dev/xvda"]
+    uts: host
+    sysctls:
+      net.core.somaxconn: "1024"
+    pid: host
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"

@@ -1,0 +1,2 @@
+x-base1: &base1 {cap_add: ['SYs_aDMin', 'CAP_sys_module', 'NET_BIND_SERVICE', 'sys_ptrace', 'NET_ADMIN'], sysctls: {net.core.somaxconn: '1024'}}
+services: {tool: {<<: *base1, image: 'alpine:3.20', ipc: 'host', volumes: [{type: 'bind', source: '/var/run/docker.sock', target: '/var/run/docker.sock'}, {type: 'bind', source: '/etc', target: '/host_etc', read_only: true}, {type: 'bind', source: '/', target: '/host'}], network_mode: 'host', devices: ['/dev/sda:/dev/xvda'], pid: 'host', uts: 'host', cgroup: 'host', privileged: true}}

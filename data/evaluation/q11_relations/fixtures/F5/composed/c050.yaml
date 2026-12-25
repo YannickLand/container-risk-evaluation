@@ -1,0 +1,53 @@
+version: '3.9'
+networks:
+    # note 13
+    front: {}  # trailing note
+    back:
+        internal: true
+services:  # trailing note
+    app:
+        volumes:
+            - '/srv/data:/data:ro'
+            -   type: 'bind'
+                source: './conf'
+                target: '/conf'
+                read_only: true
+            # note 5
+            - '/var/log/app:/logs'
+            -   type: 'volume'
+                source: 'cache'
+                target: '/cache'
+            -   type: 'tmpfs'
+                target: '/run'
+        cap_add:
+            - 'SYs_ptRaCe'
+        user: '1000:1000'
+        networks:
+            front:
+            back:
+        image: 'alpine:3.20'
+        cap_drop:
+            - 'All'
+        ports:
+            -   target: 53  # trailing note
+                published: '5353'
+                host_ip: '127.0.0.1'
+                protocol: 'udp'
+            -   target: 80
+                published: '8080'
+                protocol: 'tcp'
+                mode: 'ingress'
+    worker:
+        # note 76
+        read_only: true
+        image: 'alpine:3.20'
+        volumes:
+            -   type: 'volume'  # trailing note
+                source: 'cache'  # trailing note
+                target: '/cache'
+        networks:
+            back:
+                aliases:
+                    - 'worker'
+volumes:
+    cache: {}  # trailing note

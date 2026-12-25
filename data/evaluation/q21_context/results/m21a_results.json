@@ -1,0 +1,296 @@
+{
+ "checks": {
+  "all assumption weights non-negative": true,
+  "likelihood matrix non-decreasing in exploitability and exposure": true,
+  "risk matrix non-decreasing in likelihood and impact": true,
+  "state scores order Dissatisfied < Unknown < Satisfied": true
+ },
+ "distinct_signatures": 17,
+ "groups": [
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:CISCompliantScenario",
+   "csro:NISTCompliantScenario",
+   "csro:ProductionScenario"
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:HardenedScenario",
+   "csro:MixedScenario"
+  ],
+  [
+   "csro:AirGappedScenario"
+  ],
+  [
+   "csro:BasicContainerSecurityScenario"
+  ],
+  [
+   "csro:CICDSecurityScenario"
+  ],
+  [
+   "csro:DevelopmentScenario"
+  ],
+  [
+   "csro:EdgeComputingScenario"
+  ],
+  [
+   "csro:HighRiskScenario"
+  ],
+  [
+   "csro:HybridCloudScenario"
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario"
+  ],
+  [
+   "csro:MicroservicesScenario"
+  ],
+  [
+   "csro:NetworkHardenedScenario"
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario"
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario"
+  ],
+  [
+   "csro:OutdatedContainersScenario"
+  ],
+  [
+   "csro:RapidPrototypeScenario"
+  ],
+  [
+   "csro:RuntimeHardenedScenario"
+  ]
+ ],
+ "negative_weights": [],
+ "per_technique": {
+  "csro:ContainerCgroupDoS": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerCgroupResourceHijacking": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Significant"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerDataFromLocalSystem": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Significant"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerExploitPublicFacingApp": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Major"
+   ],
+   "signatures": 4
+  },
+  "csro:ContainerFirewallDisable": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerKernelModuleLoading": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerLayer2MitM": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 4
+  },
+  "csro:ContainerNetworkBridgeEvasion": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerOTNetworkAttack": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 4
+  },
+  "csro:ContainerPrivilegedPortNetworkDoS": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Significant"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerPrivilegedPortServiceImpersonation": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerPrivilegedPortTrafficCapture": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerPtraceInjection": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Likely",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 5
+  },
+  "csro:ContainerPtraceProcessDiscovery": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible"
+   ],
+   "risk_levels": [
+    "Minor",
+    "Moderate"
+   ],
+   "signatures": 3
+  },
+  "csro:ContainerSystemAdminEscape": {
+   "likelihood_levels": [
+    "Very Unlikely",
+    "Unlikely",
+    "Possible",
+    "Very Likely"
+   ],
+   "risk_levels": [
+    "Moderate",
+    "Significant",
+    "Major"
+   ],
+   "signatures": 4
+  }
+ },
+ "scenarios": 22,
+ "techniques": 15
+}

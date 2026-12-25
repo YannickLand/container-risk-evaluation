@@ -1,0 +1,21 @@
+networks:
+    reverse-proxy:
+        external: true
+version: "3.8"
+services:  # trailing note
+    analyzer:
+        image: "analyzer:latest"
+        pid: "host"
+        networks:
+        - "reverse-proxy"
+        cap_add:
+        - "SYS_PTRACE"
+        cap_drop:
+        - "ALL"
+        user: "1001:1001"
+        ports:
+        # note 67
+        - "3000:3000"
+        cgroup: "host"
+        volumes:  # trailing note
+        - "/var:/host-var"

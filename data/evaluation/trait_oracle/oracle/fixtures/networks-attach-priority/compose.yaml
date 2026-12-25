@@ -1,0 +1,10 @@
+services:
+  app:
+    image: alpine:3.20
+    networks:
+      net:
+        priority: 1000
+      another: {}
+networks:
+  net: {}
+  another: {}

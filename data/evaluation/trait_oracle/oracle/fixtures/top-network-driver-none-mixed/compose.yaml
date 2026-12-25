@@ -1,0 +1,9 @@
+services:
+  app:
+    image: alpine:3.20
+    networks: [net, isolated]
+networks:
+  net:
+    driver: none
+  isolated:
+    internal: true

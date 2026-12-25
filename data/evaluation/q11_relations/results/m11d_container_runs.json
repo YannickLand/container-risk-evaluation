@@ -1,0 +1,422 @@
+[
+ {
+  "name": "d1-web-db-one",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d1-web-db-one.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d1-db-web-one",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d1-db-web-one.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d1-web-db-two",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d1-web-db-two.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d1-db-web-two",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d1-db-web-two.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d1-one-service-two",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d1-one-service-two.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d2-hadolint",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d2-hadolint.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d2-no-hadolint",
+  "hadolint_visible": false,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d2-no-hadolint.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d2-clean-hadolint",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d2-clean-hadolint.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d2-clean-no-hadolint",
+  "hadolint_visible": false,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d2-clean-no-hadolint.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-baseline",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-baseline.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-k-dash",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-k-dash.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-k-underscore",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-k-underscore.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-k-iri",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-k-iri.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-k-lower",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-k-lower.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-k-category",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-k-category.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-k-category-lower",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-k-category-lower.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-v-lower",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-v-lower.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-v-upper",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-v-upper.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-v-padded",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-v-padded.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-v-invalid",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-v-invalid.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-v-empty",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-v-empty.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-unknown-key",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-unknown-key.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-malformed-json",
+  "hadolint_visible": true,
+  "exit_status": 1,
+  "stderr": " \"/usr/local/lib/python3.12/site-packages/yaml/parser.py\", line 98, in check_event\n    self.current_event = self.state()\n                         ^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/yaml/parser.py\", line 549, in parse_flow_mapping_key\n    raise ParserError(\"while parsing a flow mapping\", self.marks[-1],\nyaml.parser.ParserError: while parsing a flow mapping\n  in \"<unicode string>\", line 1, column 1:\n    {\"NET-2\": \"Satisfied\"\n    ^\nexpected ',' or '}', but got '<stream end>'\n  in \"<unicode string>\", line 1, column 22:\n    {\"NET-2\": \"Satisfied\"\n                         ^\n",
+  "output_exists": false
+ },
+ {
+  "name": "d3-inline-cli",
+  "hadolint_visible": true,
+  "exit_status": 2,
+  "stderr": "Usage: -c generate-factsheet [OPTIONS] COMPOSE_FILE\nTry '-c generate-factsheet --help' for help.\n\nError: Invalid value for '--overrides': File '{\"NET-2\":\"Satisfied\"}' does not exist.\n",
+  "output_exists": false
+ },
+ {
+  "name": "d3-p-cat-then-id",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-p-cat-then-id.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-p-id-then-cat",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-p-id-then-cat.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-p-dash-then-underscore",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-p-dash-then-underscore.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-p-underscore-then-dash",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-p-underscore-then-dash.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-p-iri-then-dash",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-p-iri-then-dash.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-p-dash-then-iri",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-p-dash-then-iri.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-f-inline-as-json-file",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-f-inline-as-json-file.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-f-json-file",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-f-json-file.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-f-yaml-file",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-f-yaml-file.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-f-conf-file",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-f-conf-file.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-f-json-in-conf",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-f-json-in-conf.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-f-conf-in-json",
+  "hadolint_visible": true,
+  "exit_status": 1,
+  "stderr": ", **ctx.params)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/site-packages/click/core.py\", line 911, in invoke\n    return callback(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/factsheet/cli.py\", line 121, in generate_factsheet\n    overrides_dict = _load_overrides(overrides)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/factsheet/cli.py\", line 46, in _load_overrides\n    return {str(k): str(v) for k, v in raw.items()}\n                                       ^^^^^^^^^\nAttributeError: 'str' object has no attribute 'items'\n",
+  "output_exists": false
+ },
+ {
+  "name": "d3-c-inline_comment",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-inline_comment.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-c-line_comment",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-line_comment.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-c-spaces",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-spaces.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-c-quoted",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-quoted.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-c-crlf",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-crlf.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-c-bom",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-bom.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-c-duplicate",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-duplicate.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-c-colon",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-colon.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-c-trailing_space",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-trailing_space.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d3-c-lowercase_value",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d3-c-lowercase_value.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d4-case7",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d4-case7.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d4-case7-swapped",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d4-case7-swapped.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d4-case8",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d4-case8.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d4-case8-swapped",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d4-case8-swapped.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F1-container",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-F1-container.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F2-container",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-F2-container.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F3-container",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-F3-container.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F4-container",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-F4-container.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F5-container",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-F5-container.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-cwd-root",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-cwd-root.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-cwd-fixture",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-cwd-fixture.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-lc-all-c",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-lc-all-c.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-tz",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-tz.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-bom-container",
+  "hadolint_visible": true,
+  "exit_status": 0,
+  "stderr": "Factsheet written to /out/d6-bom-container.json\n",
+  "output_exists": true
+ }
+]

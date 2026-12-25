@@ -1,0 +1,60 @@
+services:
+    worker:
+        image: "alpine:3.20"  # trailing note
+        networks:
+            back:
+                aliases:
+                - "worker"
+        volumes:
+        -   type: "volume"
+            source: "cache"
+            target: "/cache"
+        read_only: true
+        logging:
+            driver: "json-file"
+            options:
+                max-size: "10m"
+    app:
+        ports:
+        -   target: 80
+            # note 27
+            published: "8080"
+            # note 60
+            protocol: "tcp"
+            mode: "ingress"
+        -   target: 53
+            published: "5353"
+            host_ip: "127.0.0.1"
+            protocol: "udp"
+        cap_drop:
+        - "ALL"
+        user: "1000:1000"
+        # note 47
+        volumes:
+        -   type: "volume"
+            # note 73
+            source: "cache"
+            target: "/cache"
+        - "/var/log/app:/logs"  # trailing note
+        -   type: "tmpfs"
+            target: "/run"
+        # note 20
+        - "/srv/data:/data:ro"
+        -   type: "bind"
+            source: "./conf"
+            # note 78
+            target: "/conf"
+            read_only: true
+        image: "alpine:3.20"
+        cap_add:
+        - "SYS_PTRACE"
+        networks:
+            front:
+            back:
+        stop_grace_period: "20s"
+networks:
+    front: {}
+    back:
+        internal: true  # trailing note
+volumes:
+    cache: {}

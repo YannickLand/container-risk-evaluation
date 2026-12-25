@@ -1,0 +1,7 @@
+services:
+  app:
+    image: alpine:3.20
+    volumes:
+      - type: npipe
+        source: //./pipe/oracle-fixture
+        target: //./pipe/oracle-fixture

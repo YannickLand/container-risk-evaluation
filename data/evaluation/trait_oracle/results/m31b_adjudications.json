@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "note": "Author adjudications of the first M3.1b comparison, before amendment 1 of the oracle. Decisions: tool defect, oracle amended (the oracle was wrong or too broad), design scope (the knowledge model or tool is meant not to cover it, reported as a limitation), robustness limit (documented composition feature that is not resolved).",
+  "patterns": {
+    "P01": {"decision": "tool defect", "rationale": "The image identity trait should be reported."},
+    "P02": {"decision": "design scope", "rationale": "privileged_flag should be modelled so that it enables all capability-related attacks; this is a gap of the knowledge model, not of extraction."},
+    "P03": {"decision": "robustness limit", "rationale": ""},
+    "P04": {"decision": "robustness limit", "rationale": ""},
+    "P05": {"decision": "robustness limit", "rationale": "The malformed capability identifiers built from unresolved text remain a misreading to report with this pattern."},
+    "P06": {"decision": "robustness limit", "rationale": ""},
+    "P07": {"decision": "tool defect", "rationale": ""},
+    "P08": {"decision": "tool defect", "rationale": ""},
+    "P09": {"decision": "tool defect", "rationale": ""},
+    "P10": {"decision": "oracle amended", "rationale": "depends_on controls only the startup order and does not affect privileges; the trait is expected only for an explicit depends_on key (amendment 1, ruling A)."},
+    "P11": {"decision": "design scope", "rationale": "host_network should also be modelled to enable external network threats; a gap of the knowledge model."},
+    "P12": {"decision": "tool defect", "rationale": "The none driver removes all network access, is a hardening measure, and must not count as an external network."},
+    "P13": {"decision": "tool defect", "rationale": ""},
+    "P14": {"decision": "tool defect and oracle amended", "rationale": "A published port is classified by its host binding (the tool classifies by the container target: tool defect). For ranges and candidate lists on the host side a mapping is privileged if any candidate is below 1024 (amendment 1, ruling B)."},
+    "P15": {"decision": "tool defect", "rationale": "internal_port is not reported when any port is published (oracle kept)."},
+    "P16": {"decision": "tool defect", "rationale": ""},
+    "P17": {"decision": "design scope", "rationale": "Tool traits outside the ontology vocabulary; informational."},
+    "P18": {"decision": "tool defect", "rationale": ""}
+  }
+}

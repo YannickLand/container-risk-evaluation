@@ -1,0 +1,69 @@
+networks:
+  front: {}
+  back:
+    internal: true
+  lan:
+    driver: macvlan
+    driver_opts:
+      parent: eth0
+  ext:
+    external: true
+    name: shared-net
+version: "3"
+services:
+  api:
+    expose:
+    - "8000"
+    networks:
+      back:
+        aliases:
+        - api
+      ext:
+    user: "1000:1000"
+    container_name: api-ctr
+    image: "alpine:3.20"
+  edge:
+    cap_add:
+    - NET_ADMIN
+    - NeT_raw
+    healthcheck:
+      test:
+      - CMD
+      - "true"
+      interval: "30s"
+    networks:
+    - lan
+    image: "alpine:3.20"
+    cap_drop:
+    - all
+  web:
+    read_only: true
+    networks:
+    - front
+    - back
+    cap_add:
+    - NET_BiNd_seRVICe
+    image: "nginx:1.27-alpine"
+    cap_drop:
+    - CAP_ALL
+    restart: unless-stopped
+    ports:
+    - "127.0.0.1:8443:443/tcp"
+    - "80:80"
+  db:
+    cap_drop:
+    - CAP_alL
+    image: "alpine:3.20"
+    volumes:
+    - "db:/var/lib/data"
+    - "/srv/backup:/backup:ro"
+    - "./conf:/conf"
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+    user: "999:999"
+    networks:
+    - back
+volumes:
+  db: {}

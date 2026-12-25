@@ -1,0 +1,9 @@
+services:
+  app:
+    image: alpine:3.20
+    depends_on:
+      peer:
+        condition: service_completed_successfully
+        required: false
+  peer:
+    image: alpine:3.20

@@ -1,0 +1,67 @@
+x-base1: &base1
+  healthcheck:
+    test:  # trailing note
+    - 'CMD'
+    - 'true'
+    # note 65
+    interval: '30s'  # trailing note
+  read_only: true  # trailing note
+version: '3'
+services:  # trailing note
+  # note 82
+  app:
+    image: 'alpine:3.20'
+    user: '1000:1000'
+    ports:
+    - '8080:80'
+    - '127.0.0.1:5353:53/udp'  # trailing note
+    volumes:  # trailing note
+    - type: 'bind'
+      source: '/srv/data'  # trailing note
+      target: '/data'
+      read_only: true
+    - type: 'bind'
+      source: '/var/log/app'
+      target: '/logs'  # trailing note
+    - type: 'bind'  # trailing note
+      source: './conf'
+      target: '/conf'
+      read_only: true
+    # note 23
+    - type: 'volume'
+      source: 'cache'
+      # note 34
+      target: '/cache'
+    - type: 'tmpfs'
+      target: '/run'
+    networks:
+      front:  # trailing note
+      # note 46
+      back:
+    # note 22
+    cap_add:
+    - 'SYS_PTRACE'
+    cap_drop:
+    - 'ALL'
+    container_name: 'app-ctr'
+  worker:
+    <<: *base1
+    image: 'alpine:3.20'
+    # note 36
+    networks:
+      back:
+        aliases:
+        - 'worker'
+    volumes:
+    - type: 'volume'
+      source: 'cache'
+      target: '/cache'
+# note 83
+networks:
+  front: {}  # trailing note
+  # note 7
+  back:
+    internal: true
+volumes:
+  # note 33
+  cache: {}

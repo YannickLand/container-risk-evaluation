@@ -1,0 +1,26 @@
+x-base1: &base1
+  sysctls:
+    net.core.somaxconn: "1024"
+  volumes:
+  - "/var/run/docker.sock:/var/run/docker.sock"
+  - "/:/host"
+  - "/etc:/host_etc:ro"
+services:
+  tool:
+    <<: *base1
+    ipc: host
+    network_mode: host
+    image: "alpine:3.20"
+    uts: host
+    privileged: true
+    pid: host
+    cgroup: host
+    devices:
+    - "/dev/sda:/dev/xvda"
+    cap_add:
+    - Net_BInd_SeRviCe
+    - net_admin
+    - sYs_MoDulE
+    - sYS_aDmIn
+    - SYs_PtrACE
+    container_name: tool-ctr

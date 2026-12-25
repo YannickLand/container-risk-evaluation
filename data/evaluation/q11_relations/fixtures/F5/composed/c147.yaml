@@ -1,0 +1,56 @@
+services:
+    app:
+        image: 'alpine:3.20'
+        user: '1000:1000'
+        ports:
+            -   target: 80
+                published: '8080'  # trailing note
+                # note 71
+                protocol: 'tcp'
+                mode: 'ingress'  # trailing note
+            -   target: 53  # trailing note
+                published: '5353'
+                host_ip: '127.0.0.1'  # trailing note
+                # note 43
+                protocol: 'udp'
+        volumes:
+            - '/srv/data:/data:ro'
+            - '/var/log/app:/logs'
+            -   type: 'bind'
+                source: './conf'  # trailing note
+                # note 87
+                target: '/conf'
+                read_only: true
+            -   type: 'volume'
+                # note 29
+                source: 'cache'
+                target: '/cache'
+            # note 39
+            -   type: 'tmpfs'
+                target: '/run'  # trailing note
+        networks:
+            front:
+            back:
+        cap_add:
+            - 'SYS_PTRACE'
+        cap_drop:
+            - 'all'
+    worker:  # trailing note
+        image: 'alpine:3.20'
+        networks:
+            back:
+                aliases:
+                    - 'worker'
+        volumes:
+            # note 63
+            -   type: 'volume'  # trailing note
+                source: 'cache'
+                target: '/cache'  # trailing note
+        read_only: true
+networks:  # trailing note
+    front: {}
+    back:
+        internal: true  # trailing note
+# note 68
+volumes:
+    cache: {}  # trailing note

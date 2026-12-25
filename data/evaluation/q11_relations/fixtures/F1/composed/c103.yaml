@@ -1,0 +1,25 @@
+services:
+    analyzer:
+        image: "analyzer:latest"
+        user: "1001:1001"
+        ports:
+        # note 65
+        -   target: 3000
+            published: "3000"
+        # note 96
+        pid: host
+        cgroup: host  # trailing note
+        # note 14
+        cap_drop:
+        - ALL  # trailing note
+        # note 33
+        cap_add:
+        - SYS_PTRACE
+        networks:
+        - reverse-proxy
+        volumes:
+        - "/var:/host-var"
+# note 72
+networks:
+    reverse-proxy:
+        external: true  # trailing note

@@ -1,0 +1,4 @@
+deepfounder-ai/castor
+Tscherno/bluetti-ups-emulator
+sixb-ai/sixb
+Mustry-Solutions/ignition-designer-dark-mode-module

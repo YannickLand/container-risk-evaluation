@@ -1,0 +1,290 @@
+---
+services:
+  slave-plc-3:
+    container_name: railroad-slave-plc-3
+    hostname: slave-plc-3
+    networks:
+      ot-network:
+        ipv4_address: "172.25.3.10"
+    depends_on:
+    - master-plc
+    restart: unless-stopped
+    build:
+      context: ./slave-plc
+      dockerfile: Dockerfile
+    volumes:
+    - "slave-plc-3-data:/data"
+    - "./slave-plc/config:/app/config"
+    - "./slave-plc:/app"
+    ports:
+    - target: 502
+      published: "5023"
+    environment:
+    - "PYTHONUNBUFFERED=1"
+    - "PLC_ROLE=slave"
+    - "SLAVE_ID=3"
+    - "SEGMENT_NAME=South"
+    - "LISTEN_PORT=502"
+    - "MASTER_IP=172.25.0.10"
+    - "MASTER_PORT=502"
+    - "LOG_LEVEL=INFO"
+  slave-plc-1:
+    environment:
+    - "PYTHONUNBUFFERED=1"
+    - "PLC_ROLE=slave"
+    - "SLAVE_ID=1"
+    - "SEGMENT_NAME=North"
+    - "LISTEN_PORT=502"
+    - "MASTER_IP=172.25.0.10"
+    - "MASTER_PORT=502"
+    - "LOG_LEVEL=INFO"
+    restart: unless-stopped
+    networks:
+      ot-network:
+        ipv4_address: "172.25.1.10"
+    depends_on:
+    - master-plc
+    container_name: railroad-slave-plc-1
+    volumes:
+    - "slave-plc-1-data:/data"
+    - "./slave-plc/config:/app/config"
+    - "./slave-plc:/app"
+    ports:
+    - target: 502
+      published: "5021"
+      protocol: tcp
+    build:
+      context: ./slave-plc
+      dockerfile: Dockerfile
+    hostname: slave-plc-1
+  master-plc:
+    ports:
+    - target: 502
+      published: "5020"
+      protocol: tcp
+    volumes:
+    - "./master-plc:/app"
+    - "master-plc-data:/data"
+    hostname: master-plc
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - "-f"
+      - "http://localhost:8080/health"
+      interval: "30s"
+      timeout: "10s"
+      retries: 3
+    networks:
+      ot-network:
+        ipv4_address: "172.25.0.10"
+    container_name: railroad-master-plc
+    build:
+      context: ./master-plc
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+    - "PYTHONUNBUFFERED=1"
+    - "PLC_ROLE=master"
+    - "LISTEN_IP=0.0.0.0"
+    - "LISTEN_PORT=502"
+    - "LOG_LEVEL=INFO"
+  logstash:
+    depends_on:
+    - elasticsearch
+    ports:
+    - target: 5001
+      published: "5001"
+      protocol: udp
+    - target: 9600
+      published: "9600"
+    - target: 5000
+      published: "5000"
+      protocol: tcp
+    hostname: logstash
+    container_name: railroad-logstash
+    networks:
+      ot-network:
+        ipv4_address: "172.25.0.52"
+    volumes:
+    - "./monitoring/logstash.conf:/usr/share/logstash/pipeline/logstash.conf"
+    image: "docker.elastic.co/logstash/logstash:8.0.0"
+    restart: unless-stopped
+    environment:
+    - "ELASTICSEARCH_HOSTS=elasticsearch:9200"
+  kibana:
+    networks:
+      ot-network:
+        ipv4_address: "172.25.0.51"
+    restart: unless-stopped
+    depends_on:
+    - elasticsearch
+    environment:
+    - "ELASTICSEARCH_HOSTS=http://elasticsearch:9200"
+    - "ELASTICSEARCH_USERNAME=elastic"
+    - "ELASTICSEARCH_PASSWORD=changeme"
+    healthcheck:
+      test: "curl -s http://localhost:5601/api/status >/dev/null || exit 1"
+      interval: "30s"
+      timeout: "10s"
+      retries: 5
+    ports:
+    - target: 5601
+      published: "5601"
+    image: "docker.elastic.co/kibana/kibana:8.0.0"
+    container_name: railroad-kibana
+    hostname: kibana
+  slave-plc-2:
+    networks:
+      ot-network:
+        ipv4_address: "172.25.2.10"
+    restart: unless-stopped
+    build:
+      context: ./slave-plc
+      dockerfile: Dockerfile
+    container_name: railroad-slave-plc-2
+    depends_on:
+    - master-plc
+    volumes:
+    - "slave-plc-2-data:/data"
+    - "./slave-plc/config:/app/config"
+    - "./slave-plc:/app"
+    hostname: slave-plc-2
+    ports:
+    - target: 502
+      published: "5022"
+      protocol: tcp
+    environment:
+    - "PYTHONUNBUFFERED=1"
+    - "PLC_ROLE=slave"
+    - "SLAVE_ID=2"
+    - "SEGMENT_NAME=Central"
+    - "LISTEN_PORT=502"
+    - "MASTER_IP=172.25.0.10"
+    - "MASTER_PORT=502"
+    - "LOG_LEVEL=INFO"
+  elasticsearch:
+    environment:
+    - "discovery.type=single-node"
+    - "xpack.security.enabled=false"
+    - "ES_JAVA_OPTS=-Xms512m -Xmx512m"
+    image: "docker.elastic.co/elasticsearch/elasticsearch:8.0.0"
+    container_name: railroad-elasticsearch
+    hostname: elasticsearch
+    restart: unless-stopped
+    healthcheck:
+      test: "curl -s http://localhost:9200 >/dev/null || exit 1"
+      interval: "30s"
+      timeout: "10s"
+      retries: 5
+    networks:
+      ot-network:
+        ipv4_address: "172.25.0.50"
+    volumes:
+    - "./monitoring/elasticsearch.yml:/usr/share/elasticsearch/config/elasticsearch.yml"
+    - "elasticsearch-data:/usr/share/elasticsearch/data"
+    ports:
+    - target: 9200
+      published: "9200"
+    - target: 9300
+      published: "9300"
+  collector:
+    build:
+      context: ./monitoring
+      dockerfile: Dockerfile.collector
+    environment:
+    - "PYTHONUNBUFFERED=1"
+    - "SYSLOG_PORT=514"
+    - "LISTEN_IP=0.0.0.0"
+    container_name: railroad-collector
+    ports:
+    - target: 5000
+      published: "5000"
+      protocol: tcp
+    - target: 514
+      published: "514"
+      protocol: udp
+    volumes:
+    - "collector-logs:/logs"
+    - "./monitoring:/app"
+    networks:
+      ot-network:
+        ipv4_address: "172.25.0.40"
+    restart: unless-stopped
+    hostname: collector
+  zeek:
+    volumes:
+    - "./monitoring/zeek-rules.sig:/opt/zeek/etc/site.sig"
+    - "zeek-logs:/zeek/logs"
+    environment:
+    - "ZEEK_INSTALL_DIR=/opt/zeek"
+    image: "zeek/zeek:latest"
+    networks:
+      ot-network:
+        ipv4_address: "172.25.0.30"
+    ports:
+    - target: 5901
+      published: "5901"
+    restart: unless-stopped
+    hostname: zeek
+    container_name: railroad-zeek
+  scada:
+    depends_on:
+    - master-plc
+    restart: unless-stopped
+    networks:
+      dmz-network:
+        ipv4_address: "172.27.0.20"
+      ot-network:
+        ipv4_address: "172.25.0.20"
+    build:
+      context: ./scada
+      dockerfile: Dockerfile
+    ports:
+    - target: 8080
+      published: "8080"
+      protocol: tcp
+    volumes:
+    - "scada-data:/data"
+    - "./scada:/app"
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - "-f"
+      - "http://localhost:8080/health"
+      interval: "30s"
+      timeout: "10s"
+      retries: 3
+    container_name: railroad-scada
+    environment:
+    - "PYTHONUNBUFFERED=1"
+    - "MASTER_PLC_IP=172.25.0.10"
+    - "MASTER_PLC_PORT=502"
+    - "LOG_LEVEL=INFO"
+    hostname: scada
+volumes:
+  master-plc-data:
+  slave-plc-1-data:
+  slave-plc-2-data:
+  slave-plc-3-data:
+  scada-data:
+  elasticsearch-data:
+  zeek-logs:
+  collector-logs:
+networks:
+  ot-network:
+    driver: bridge
+    ipam:
+      config:
+      - subnet: "172.25.0.0/16"
+  dmz-network:
+    driver: bridge
+    ipam:
+      config:
+      - subnet: "172.27.0.0/16"
+  it-network:
+    driver: bridge
+    ipam:
+      config:
+      - subnet: "172.26.0.0/16"

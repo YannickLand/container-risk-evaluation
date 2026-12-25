@@ -1,0 +1,7 @@
+services:
+  app:
+    image: alpine:3.20
+    network_mode: host
+    networks: [net]
+networks:
+  net: {}

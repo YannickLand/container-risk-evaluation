@@ -1,0 +1,788 @@
+\section{Phase I: Composing the Security-Risk Knowledge Model}\label{sec:method_application_model}
+
+The Phase~I result is the conceptual schema that organises the security knowledge represented in CSRO~\cite{landeckYannickLandCSRO2025}.
+Iteration~1 showed that security reasoning had to connect different stakeholder perspectives and responsibilities, while Iteration~2 showed that policy findings alone did not explain application functions, contextual conditions, risk consequences, or suitable treatments (Sections~\ref{sec:method_development_it1_consequences} and~\ref{sec:method_development_it2_consequences}).
+Table~\ref{tab:method_application_traceability} traces these design consequences to the elements of the schema, its instantiation, and the tool.
+Phase~I does not require an ontology as its output; other knowledge-modelling schemas or languages may be more appropriate for different applications of the method.
+For Case~1, we selected an ontology as the formalism for defining and instantiating the knowledge model because it provides an explicit shared vocabulary of concepts and relations that can be interpreted across stakeholders and connected to structured external knowledge~\cite{uscholdOntologiesPrinciplesMethods1996, yahyaSemanticWebKnowledge2021, baderKnowledgeGraphIndustry2020}.
+
+Ontology engineering supports the iterative refinement, reuse, alignment, and extension of a model as its scope and required level of detail evolve~\cite{noyGuideCreatingYour2001, suarez-figueroaNeOnMethodologyOntology2012}.
+This flexibility suited the development process because tool integration and knowledge-base instantiation could reveal a need to revisit Phase~I, refine an abstraction, or represent additional contextual concepts.
+Ontology languages such as OWL also provide formal constructs for declaring classes, properties, axioms, and restrictions, which can support logical reasoning over represented facts~\cite{consortiumOWL2Web2012, krotzschDescriptionLogics2013}.
+Formal links to external security knowledge relate a model's concepts to established vocabularies; in CSRO, the link to the D3FEND vocabulary connects container attack techniques to MITRE ATT\&CK (Adversarial Tactics, Techniques, and Common Knowledge) Enterprise techniques, and the same approach could be extended to other security-risk or vulnerability resources discussed in Section~\ref{sec:related_work_knowledge}~\cite{MITRED3FENDKnowledge}.
+SPARQL~\cite{SPARQL11Query} provides a standard query language for retrieving and aggregating linked data.
+We used SPARQL to query the relations between technical artefacts, deployment traits, contextual assumptions, and risk concepts, thereby supporting the identification and assessment of risks relevant to the analysed deployment.
+
+In description-logic terminology, the T-Box comprises axioms that describe the schema, including concepts and their relations, whereas the A-Box comprises assertions about individuals and their relationships~\cite{krotzschDescriptionLogics2013}.
+These terms distinguish the model structure from its instantiation, but they do not imply separate artefacts: an ontology source may combine both in one canonical document~\cite{consortiumOWL2Web2012}.
+In the evaluated application, CSRO combines its schema and instances in one ontology source, serialised in Turtle (TTL), a textual RDF syntax selected for being both human-readable and machine-readable.
+The ontology is published under the IRI \url{https://w3id.org/csro/ontology}.
+This section focuses on the T-Box perspective, while Section~\ref{sec:method_application_knowledge_base} describes the A-Box instantiation and application-specific calculation rules.
+CSRO is a proof-of-concept knowledge model and knowledge base composed in the context of the Case~1 investigations, rather than a production-ready ontology.
+
+The CSRO schema declares 32 classes, 33 object properties, and 10 datatype properties, together with one annotation property.
+The class hierarchy contains 31 subclass relations and is organised primarily beneath the root class \textsc{Container Security Risk Thing}.
+Most classes are direct specialisations of this root, while selected subclasses distinguish container security assumptions, container artefact types, and calculation-rule types.
+The ontology also declares two disjointness axioms: one separates the difficulty-level class from the exploitability, exposure, likelihood, and risk-level classes, and the other separates the four calculation-rule classes.
+It further declares \texttt{isTreatedBy} as the inverse of \texttt{treats}.
+The schema expresses its principal semantic structure through class hierarchies and property declarations, including domains and ranges where specified; it does not declare OWL class restrictions.
+The complete schema inventory, including classes, object, datatype, and annotation properties, definitions, hierarchy, axioms, and declared domains and ranges, is provided in Appendix~\ref{app:csro_schema}.
+Figure~\ref{fig:method_application_csro_schema} gives an overview of the core classes and relations.
+
+The schema connects deployment evidence to security-relevant traits.
+\textsc{Container Artefact} represents evidence that can be analysed, with \textsc{Docker Compose Setting} and \textsc{Hadolint Dockerfile Rule} as specialised artefact classes.
+\textsc{Container Deployment Trait} abstracts properties derived from such evidence, and the \texttt{isDerivedFrom} relation links traits to artefacts.
+\textsc{Container Attack Technique} instances can then be associated with the traits required for an attack pattern to apply.
+This separation addresses a practical difficulty observed in Case~1: several Docker deployment options can provide similar privileges, while less common options can make those privileges difficult to recognise in policy findings.
+\textit{Security Experts} discovered privilege-sensitive settings incrementally as they sought to cover them in the policy, and found comprehensive coverage difficult to achieve.
+\textit{System Operators} also found some findings too technically detailed to interpret consistently, including distinctions among volume configurations.
+We therefore represent observable configuration evidence separately from higher-level traits that express its security-relevant meaning.
+Because the traits are not tied to Docker-specific syntax, evidence from other deployment formats, such as Kubernetes manifests, could in principle be mapped to the same traits without changing the risk model.
+This potential extension follows from the model's separation of technology-specific evidence from the more general concepts used for risk interpretation; it is not an implemented or evaluated extension in Case~1.
+
+The schema represents contextual security information through assumptions and context scenarios.
+\textsc{Security Assumption} provides the general concept, with \textsc{Container Security Assumption} representing assumptions about container security.
+\textsc{Assumption Category} groups assumptions, while each \textsc{Context Scenario} includes \textsc{Assumption in Scenario} instances that link a \textsc{Security Assumption} to a \textsc{Satisfaction State}.
+Representing assumptions and their satisfaction states makes explicit which contextual conditions inform an interpretation, rather than treating a policy outcome as a complete description of the deployment.
+It also allows a scenario's context to be represented separately from any one attack technique, so that context can inform the interpretation of multiple risks.
+
+The threat and consequence concepts connect attack techniques with context-dependent actions and their effects.
+\textsc{Container Attack Technique} represents a container-relevant technique and links to the corresponding ATT\&CK Enterprise technique through the imported D3FEND vocabulary~\cite{MITREATTCK, MITRED3FENDKnowledge}.
+\textsc{Attack Action} represents a technique in a context scenario and relates it to affected \textsc{Component} instances and \textsc{Impact} instances.
+\textsc{Impact} is associated with an \textsc{Impact Rating} and indicates a \textsc{Risk}, which can be assigned a \textsc{Risk Level} based on likelihood and impact~\cite{refsdalCyberRiskManagement2015}.
+This structure bridges deployment configuration and threat modelling: configuration-derived traits can be related to established attack techniques, while scenario-specific actions and impacts express how a technique may apply in a particular context.
+The external alignment provides a point of connection to established threat and defensive knowledge, rather than treating configuration findings as risks in themselves.
+This focus is consistent with Iteration~3's decision to bound the method to security risk identification, rather than claim comprehensive application-security assurance (cf.\ Section~\ref{sec:method_development_it3_starting_point}).
+
+The calculation-rule schema describes the types of rule and rating involved in the assessment without prescribing their execution in this section.
+\textsc{Container Attack Technique Calculation Rule} is specialised into \textsc{Exploitability Calculation Rule} and \textsc{Exposure Calculation Rule}, which assign technique-specific weights to assumptions, whereas \textsc{Likelihood Calculation Rule} and \textsc{Risk Calculation Rule} are separate rule classes.
+\textsc{Assumption Weight} represents the relation between an assumption and its weight in a calculation rule.
+Separate classes represent \textsc{Difficulty Level}, \textsc{Exploitability Rating}, \textsc{Exposure Rating}, \textsc{Likelihood}, \textsc{Impact Rating}, and \textsc{Risk Level}.
+Distinguishing these rule and rating concepts provides explicit places to represent the factors and intermediate judgements that contribute to risk, supporting inspection of how contextual assumptions and deployment traits inform an assessment.
+The schema-level concepts remain distinct from the particular rules and values instantiated for Case~1.
+The specific rule instances, ratings, and query-derived risk results are described in Section~\ref{sec:method_application_knowledge_base}, while Section~\ref{sec:method_application_tool} describes their integration into the tool.
+
+The schema also links risks and assumptions to treatments and external guidance.
+\textsc{Risk Treatment} can address a risk or assumption, be implemented through deployment traits, and refer to a \textsc{Container Security Guideline}.
+\textsc{Container Security Standard} and \textsc{Container Security Standard Section} provide a structure for referencing the standards from which security assumptions originate.
+A treatment must be related to the risk or assumption it addresses and to the deployment traits through which it can be implemented; its suitability remains dependent on the function being enabled and the operational conditions of the deployment (cf.\ Section~\ref{sec:method_development_it2_evidence}).
+Links to guidelines and standards provide provenance for assumptions and a basis for locating supporting security guidance.
+
+CSRO therefore provides one integrated schema for relating container evidence, contextual assumptions, security techniques, risk consequences, calculation concepts, and treatments.
+The conceptual organisation is not limited to the particular deployment traits or context scenarios instantiated for Case~1.
+Section~\ref{sec:method_application_knowledge_base} describes how the schema is populated for this application.
+
+\section{Phase II: Instantiating the Semantic Security Risk Knowledge Base}\label{sec:method_application_knowledge_base}
+
+Phase~II instantiates the CSRO schema with security knowledge and context-specific relations to form the semantic security risk knowledge base.
+The Case~1 instantiation follows the schema from deployment evidence and context assumptions through attack consequences and rating rules to risk treatments.
+The current instantiation contains 15 container attack techniques, 66 deployment traits, 45 container security assumptions, 22 context scenarios, 330 attack actions, 16 impacts, 16 risks, and 45 risk treatments.
+The inventory below reports the breadth of the instantiated knowledge without reproducing every assertion.
+The running \texttt{pid=host} example introduced in Chapter~\ref{chapter:introduction}, in which a container shares the host's process identifier (PID) namespace, is traced through the tool application in Phase~III.
+
+\subsection*{Threat Techniques and Deployment Traits}
+
+The deployment-trait vocabulary emerged from privilege analysis conducted across Iterations~1--3.
+Iteration~1 established the need to relate application privileges to protection goals and deployment context (Section~\ref{sec:method_development_it1_consequences}), while Iteration~2 examined policy-checked properties such as runtime privileges, Linux capabilities, host mounts, host networking, process namespaces, ports, and Layer~2 access (Section~\ref{sec:method_development_it2_evidence}).
+The Case~1 Open Policy Agent (OPA) policy provided a repeatable way to flag or block broad privilege-sensitive patterns, but did not express their combined implications for specific attack techniques.
+CSRO therefore refines some policy findings by representing individual Linux capability grants as distinct deployment traits, allowing a technique precondition to identify a specific capability rather than a general capability pattern.
+
+The 15 selected container attack techniques reflect concerning privilege configurations identified in discussions with \textit{Security Experts} across the research, rather than an exhaustive enumeration of container threats.
+We selected ATT\&CK Enterprise techniques whose preconditions can be enabled by the identified deployment properties and linked each technique to one or two required traits through D3FEND~\cite{MITREATTCK, MITRED3FENDKnowledge}.
+The descriptions in Table~\ref{tab:method_application_technique_traits} are the CSRO descriptions~\cite{landeckYannickLandCSRO2025}.
+They include denial-of-service (DoS), privilege, information-access, and network threat vectors.
+
+\begin{table}[htbp]
+	\centering
+	\footnotesize
+	\caption{Container attack techniques, ATT\&CK identifiers, descriptions, and required deployment traits in CSRO.}
+	\label{tab:method_application_technique_traits}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 19] Q[l, 8] Q[l, 43] Q[l, 30]},
+			row{1} = {font=\bfseries},
+			rowsep = 1pt,
+			colsep = 3pt,
+		}
+		\toprule
+		Container attack technique & ATT\&CK ID & Description in CSRO & Required deployment traits \\
+		\midrule
+		Container Cgroup DoS & \texttt{T1499} & Manipulating cgroup limits to cause denial of service by exhausting host system resources & \texttt{host\_cgroup} \\
+		Container Cgroup Resource Hijacking & \texttt{T1496} & Manipulating cgroup resource allocations to hijack compute resources for cryptomining or other unauthorised resource consumption & \texttt{host\_cgroup} \\
+		Container Data from Local System & \texttt{T1005} & Accessing sensitive host system files and directories through privileged host volume mounts to exfiltrate confidential information & \texttt{privileged\_host\_volume} \\
+		Container Exploit Public-Facing App & \texttt{T1190} & Exploiting application vulnerabilities in containers with external network exposure to compromise the container process & \texttt{external\_network} \\
+		Container Firewall Disable & \texttt{T1562.004} & Disabling or modifying host firewall rules from containers with \texttt{CAP\_NET\_ADMIN} capability to remove network security controls & \texttt{cap\_add\_CAP\_NET\_ADMIN}, \texttt{host\_network} \\
+		Container Kernel Module Loading & \texttt{T1547.006} & Loading malicious kernel modules from containers with \texttt{CAP\_SYS\_MODULE} capability to achieve persistence and host-level compromise & \texttt{cap\_add\_CAP\_SYS\_MODULE} \\
+		Container Layer 2 Man-in-the-Middle & \texttt{T1557} & Performing Address Resolution Protocol (ARP) spoofing or similar Layer 2 attacks to intercept network traffic between containers or with external systems & \texttt{layer2\_network} \\
+		Container Network Bridge Evasion & \texttt{T1599.001} & Manipulating network bridges and routing tables using \texttt{CAP\_NET\_ADMIN} to bypass network segmentation controls & \texttt{cap\_add\_CAP\_NET\_ADMIN}, \texttt{host\_network} \\
+		Container OT Network Attack & \texttt{T1200} & Exploiting Layer 2 network access to attack Operational Technology (OT) networks and industrial control systems through protocol manipulation & \texttt{layer2\_network} \\
+		Container Privileged Port Network DoS & \texttt{T1498} & Binding to privileged ports to disrupt legitimate services by port hijacking and service blocking & \texttt{cap\_add\_CAP\_NET\_BIND\_SERVICE}, \texttt{privileged\_port} \\
+		Container Privileged Port Service Impersonation & \texttt{T1556} & Binding to privileged ports to impersonate legitimate services and capture authentication credentials & \texttt{cap\_add\_CAP\_NET\_BIND\_SERVICE}, \texttt{privileged\_port} \\
+		Container Privileged Port Traffic Capture & \texttt{T1040} & Binding to privileged ports to intercept or redirect legitimate service traffic for credential theft or data exfiltration & \texttt{cap\_add\_CAP\_NET\_BIND\_SERVICE}, \texttt{privileged\_port} \\
+		Container Ptrace Injection & \texttt{T1055.008} & Using \texttt{ptrace(2)} for process injection to achieve container escape where \texttt{CAP\_SYS\_PTRACE} and host PID namespace access are available & \texttt{cap\_add\_CAP\_SYS\_PTRACE}, \texttt{host\_pid} \\
+		Container Ptrace Process Discovery & \texttt{T1057} & Leveraging \texttt{CAP\_SYS\_PTRACE} and host PID namespace access to discover and enumerate host processes for information gathering & \texttt{cap\_add\_CAP\_SYS\_PTRACE}, \texttt{host\_pid} \\
+		Container System Admin Escape & \texttt{T1611} & Leveraging \texttt{CAP\_SYS\_ADMIN} to escape a container by mounting host filesystems, manipulating namespaces, or exploiting kernel interfaces & \texttt{cap\_add\_CAP\_SYS\_ADMIN} \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+The tool and knowledge-base instantiation developed in parallel: the tool's trait catalogue and extraction logic operationalised trait identifiers, and the selected identifiers were then represented in CSRO as \textsc{Container Deployment Trait} individuals linked to assumptions and attack techniques~\cite{landeckContainerRiskFactsheet2026}.
+The factsheet tool normalises and analyses Docker Compose properties; for example, the Compose field \texttt{pid: host} maps to the \texttt{host\_pid} trait.
+Its Dockerfile analyser also maps Hadolint findings to trait identifiers and records analysis outcomes, while the detailed extraction and factsheet flow is described in Phase~III.
+The 66 traits in CSRO include the 12 attack preconditions listed in Table~\ref{tab:method_application_deployment_traits} and additional traits for other deployment and analysis evidence, including individual Linux capability additions.
+The table focuses on attack preconditions and omits the remaining deployment and analysis traits, including capabilities not used by the selected techniques.
+The Linux capabilities manual describes the semantics of individual capabilities (see \url{https://man7.org/linux/man-pages/man7/capabilities.7.html}); the full trait descriptions are available in the CSRO repository at \url{https://github.com/YannickLand/CSRO}.
+
+\begin{table}[htbp]
+	\centering
+	\small
+	\caption{Deployment traits used as attack preconditions and their CSRO descriptions.}
+	\label{tab:method_application_deployment_traits}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 32] Q[l, 68]},
+			row{1} = {font=\bfseries},
+			rowsep = 2pt,
+			colsep = 5pt,
+		}
+		\toprule
+		Trait identifier & Description in CSRO \\
+		\midrule
+		\texttt{cap\_add\_CAP\_NET\_ADMIN} & Adding the \texttt{CAP\_NET\_ADMIN} capability to a container \\
+		\texttt{cap\_add\_CAP\_NET\_BIND\_SERVICE} & Adding \texttt{CAP\_NET\_BIND\_SERVICE} capability to bind a socket to Internet domain privileged ports (port numbers less than 1024) \\
+		\texttt{cap\_add\_CAP\_SYS\_ADMIN} & Adding the \texttt{CAP\_SYS\_ADMIN} capability to a container \\
+		\texttt{cap\_add\_CAP\_SYS\_MODULE} & Adding \texttt{CAP\_SYS\_MODULE} capability to load and unload kernel modules \\
+		\texttt{cap\_add\_CAP\_SYS\_PTRACE} & Adding \texttt{CAP\_SYS\_PTRACE} capability to trace arbitrary processes using \texttt{ptrace} \\
+		\texttt{external\_network} & Container is connected to external network interfaces \\
+		\texttt{host\_cgroup} & Container shares cgroup namespace with host \\
+		\texttt{host\_network} & Container uses host network namespace \\
+		\texttt{host\_pid} & Container shares PID namespace with host \\
+		\texttt{layer2\_network} & Container has layer 2 network connectivity \\
+		\texttt{privileged\_host\_volume} & Container mounts privileged host directories as volumes \\
+		\texttt{privileged\_port} & Container binds to privileged ports (below 1024) \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+\subsection*{Assumptions and Context Scenarios}
+
+CSRO instantiates 45 container security assumptions organised into nine categories: container image security; runtime security; authentication and access; network security; secrets and configuration management; host and infrastructure security; monitoring, detection, and response; continuous integration and continuous delivery (CI/CD) and supply chain; and compliance and risk management.
+The source set comprises prominent container-security standards and best-practice documents used in Case~1: the National Institute of Standards and Technology (NIST) SP 800-190, the Center for Internet Security (CIS) Docker Benchmark, and two Open Web Application Security Project (OWASP) resources, the Docker Top 10 and Docker Security Cheat Sheet~\cite{souppayaApplicationContainerSecurity2017, centerforinternetsecurityCISDockerBenchmark2024, OWASPDockerTop, DockerSecurityOWASP}.
+These documents were shared and referenced as general container-security guidance between stakeholders because tailored container-hardening and risk-treatment practices had not yet been established in the case.
+We derived the nine categories from commonalities across these documents, whose detail and guideline categories vary, and from earlier stakeholder discussions that addressed container-security hardening measures and context factors for risk assessment, such as the application-development discussions on 19~June (M09), 31~October (M15), and 5~December~2024 (M18) and the risk-model discussion on 31~January~2025 (M22).
+The \textit{Security Experts} in the review workshop on 21~November~2025 (M29) subsequently reviewed the assumptions bundled as context scenarios and commented on the selection of assumptions.
+The complete assumption identifiers, descriptions, categories, and clause-level sources are provided in Appendix~\ref{app:csro_assumptions}, Table~\ref{tab:csro_assumptions_full}.
+
+The 19 representative scenarios form a curated design set grounded in Case~1 observations and the selected standards and guidelines.
+We selected the profiles to span contrasting and mixed assumption states, including fully dissatisfied and fully satisfied profiles, as well as profiles with many \textit{Unknown} states.
+The set was not derived from an established scientific taxonomy, statistically sampled from container deployments, or optimised through an empirical procedure.
+Since each of the 45 assumptions can take one of three satisfaction states, exhaustive enumeration would produce up to $3^{45}$ profiles and require substantial modelling effort while greatly enlarging the knowledge base.
+We therefore use the 19 profiles as a practical baseline for estimating context and deriving scenario-specific risk ratings, rather than as an exhaustive or definitive account of container deployments.
+Judging by their descriptions, four of the 19 representative scenarios follow an individual standard or guideline, four emphasise one control family (image security, CI/CD, network, or runtime), eight model a deployment context such as an air-gapped, edge, hybrid-cloud, development, or production environment, and three represent a general security posture (basic, balanced, or high risk).
+Case~1 observations also indicated that container configurations in development environments may differ from those in production, which informed the inclusion of distinct development and production profiles.
+The \textit{Security Experts} in the review workshop reviewed the modelled attack techniques and context scenarios and raised concerns about the complexity of assessing all techniques in many scenarios, but this feedback does not establish the completeness, optimality, or statistical representativeness of the set.
+
+Three additional scenarios, \textit{Basic Scenario}, \textit{Mixed Scenario}, and \textit{Hardened Scenario}, originated in the Pub5 example, which illustrates risk-level calculation using six assumption states rather than presenting an end-to-end factsheet~\cite{landeckOntologyBasedApproachSecurity2026}.
+Each of these initial scenarios assigns states to only six assumptions, while the 19 representative scenarios assign states to all 45.
+We retain the initial scenarios to preserve the six-assumption calculation example, but they do not define the representative set.
+In the query-generated risk export, an assumption without a scenario-specific assignment is interpreted as \textit{Unknown}, so the initial profiles remain meaningful candidates when a deployment matches their six specified states and the other assumptions are unknown.
+Their names and descriptions indicate the intended example context, not that every assumption is satisfied; for example, the \textit{Hardened Scenario} specifies six satisfied assumptions, while the remaining assumptions default to \textit{Unknown}.
+The 19 representative and three initial scenarios contain 873 explicit \textsc{Assumption in Scenario} individuals in the canonical CSRO source.
+The query-generated export completes each scenario profile with 45 states, including defaulted \textit{Unknown} values.
+Appendix~\ref{app:csro_impacts_scenarios}, Table~\ref{tab:method_application_scenarios} lists all 22 context scenarios and their descriptions in CSRO.
+The descriptions summarise intended deployment contexts and should be interpreted together with the per-assumption states.
+
+CSRO instantiates an \textsc{Attack Action} for each pairing of the 15 techniques and 22 scenarios, resulting in 330 individuals.
+For example, \textit{ContainerExploitPublicFacingAppAttack\_AirGappedScenario} applies the public-facing application technique in the air-gapped scenario, affects the application, and causes the compromised-container-process impact.
+\textit{ContainerPtraceInjectionAttack\_BasicScenario} applies the process-injection technique in the basic scenario and links it to host-process manipulation.
+These examples show how each action contextualises a technique and links it to affected components and impacts.
+The following subsections describe the instantiated impacts and calculation rules, then explain how assumption-oriented treatments support targeted responses.
+
+\subsection*{Impacts}
+
+The instantiated consequence model contains 16 impacts, each linked to a distinct risk.
+Appendix~\ref{app:csro_impacts_scenarios}, Table~\ref{tab:method_application_impacts} lists each impact with its assigned impact rating and the corresponding risk.
+Five impacts are rated \textit{Disastrous}, seven \textit{Critical}, and four \textit{Moderate}, and none is rated \textit{Negligible}.
+The ratings range from host process manipulation and OT system compromise (\textit{Disastrous}) to exposed host system files (\textit{Moderate}).
+
+The impact set is an initial proof-of-concept rather than a complete or mature model of container consequences.
+Fourteen of the 15 techniques map to one impact each, while \textit{Container Kernel Module Loading} maps to two impacts, demonstrating that the model permits multiple consequences for one technique.
+Each impact is linked to a distinct risk, and its rating remains fixed across the context scenarios.
+During instantiation, we focused on context-aware likelihood calculation through exploitability and exposure, and assigned impact ratings statically to bound the modelling effort.
+This design demonstrates how attack-specific impacts can participate in automated risk identification and was valued as a useful starting point, but it does not establish that the impact set or ratings are complete or correct.
+A formative risk-modelling discussion on 31~January~2025 (M22) noted that threat and risk assessment processes require external input on exposure and impact, and deriving impact ratings from the operational context rather than assigning them statically remains a direction for future development.
+
+\subsection*{Rating Values and Calculation Rules}
+
+The instantiated rating vocabulary distinguishes intermediate judgements, context states, and final risk levels.
+The risk, likelihood, and impact values build on the instantiated scales described by Freund and Jones~\cite{freundMeasuringManagingInformation2014}, while the Low/Medium/High exploitability and exposure categories reflect Case~1 practice.
+Table~\ref{tab:method_application_rating_values} lists the values represented for each rating class.
+
+\begin{table}[htbp]
+	\centering
+	\small
+	\caption{Rating values instantiated in CSRO.}
+	\label{tab:method_application_rating_values}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 28] Q[l, 72]},
+			row{1} = {font=\bfseries},
+			rowsep = 2pt,
+			colsep = 5pt,
+		}
+		\toprule
+		Rating class & Instantiated values \\
+		\midrule
+		Difficulty level & Low, Medium, High \\
+		Exploitability rating & Low, Medium, High \\
+		Exposure rating & Low, Medium, High \\
+		Likelihood & Very Unlikely, Unlikely, Possible, Likely, Very Likely \\
+		Impact rating & Negligible, Moderate, Critical, Disastrous \\
+		Risk level & Minor, Moderate, Significant, Major \\
+		Satisfaction state & Satisfied, Unknown, Dissatisfied \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+The difficulty level is a technique-level descriptor of the base difficulty of executing an attack pattern; the current calculation query does not use it to derive exploitability or exposure ratings.
+
+The likelihood and risk matrices adapt matrix-based calculation practices described in prior work~\cite{freundMeasuringManagingInformation2014, refsdalCyberRiskManagement2015}.
+However, the cited works do not prescribe how to derive exploitability and exposure ratings from scenario assumption states.
+We therefore define a transparent, deterministic heuristic for this proof of concept.
+Exploitability and exposure are each represented by 15 calculation rules, with 1,350 \textsc{Assumption Weight} individuals assigning technique-specific weights to the 45 assumptions.
+Each technique has separate weights for exploitability and exposure, which we assigned manually as ordinal estimates of each assumption's modelled relevance to the corresponding rating and documented with a rationale.
+The weights range from 0 to 3, representing no, low, medium, and high modelled relevance, respectively.
+The review process used category-based defaults with the option of assigning individual-assumption exceptions.
+
+During risk export, the SPARQL query maps \textit{Satisfied}, \textit{Unknown}, and \textit{Dissatisfied} states to scores of 1, 0.5, and 0, respectively.
+The score of 0.5 for \textit{Unknown} is a midpoint convention, not a probability.
+For each rule, the query calculates a weighted security score and applies thresholds at one-third and two-thirds of the rule's total weight.
+These thresholds divide the attainable score range into three equal bands: scores at or above two-thirds yield low ratings, scores from one-third to below two-thirds yield medium ratings, and lower scores yield high ratings.
+Because the score represents satisfied security conditions, a higher score yields a lower exploitability or exposure rating.
+We selected this equal-band scheme for simplicity; the thresholds are not empirically calibrated.
+
+The nine likelihood rules map all combinations of three exploitability ratings and three exposure ratings, and the 20 risk rules map all combinations of five likelihood values and four impact ratings.
+Tables~\ref{tab:method_application_likelihood_rules} and~\ref{tab:method_application_risk_rules} present these complete deterministic mappings.
+
+\begin{table}[htbp]
+	\centering
+	\small
+	\caption{Likelihood calculation matrix for exploitability and exposure ratings.}
+	\label{tab:method_application_likelihood_rules}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 24] Q[c, 25] Q[c, 25] Q[c, 26]},
+			row{1} = {font=\bfseries},
+			rowsep = 3pt,
+			colsep = 4pt,
+		}
+		\toprule
+		Exploitability & Low exposure & Medium exposure & High exposure \\
+		\midrule
+		Low & Very Unlikely & Unlikely & Possible \\
+		Medium & Unlikely & Possible & Likely \\
+		High & Possible & Likely & Very Likely \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+\begin{table}[htbp]
+	\centering
+	\small
+	\caption{Risk calculation matrix for likelihood and impact ratings.}
+	\label{tab:method_application_risk_rules}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 20] Q[c, 20] Q[c, 20] Q[c, 20] Q[c, 20]},
+			row{1} = {font=\bfseries},
+			rowsep = 3pt,
+			colsep = 3pt,
+		}
+		\toprule
+		Likelihood & Negligible impact & Moderate impact & Critical impact & Disastrous impact \\
+		\midrule
+		Very Unlikely & Minor & Minor & Minor & Moderate \\
+		Unlikely & Minor & Moderate & Moderate & Moderate \\
+		Possible & Minor & Moderate & Moderate & Significant \\
+		Likely & Minor & Moderate & Significant & Major \\
+		Very Likely & Moderate & Significant & Major & Major \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+During export, the query applies the likelihood and risk matrices to each attack action in a context scenario to derive scenario-specific likelihood and risk ratings.
+Impact ratings remain statically assigned, whereas the exploitability, exposure, likelihood, and risk ratings are derived from the scenario assumptions and the instantiated rules.
+To make the calculated results available to the tool, the query produces a separate JavaScript Object Notation for Linked Data (JSON-LD) snapshot; this derived export does not replace CSRO's canonical Turtle ontology source.
+
+The matrices make the stored assessment logic inspectable, but they do not represent dynamically updated threat intelligence or an exhaustive model of container risk.
+The knowledge base instead uses a finite set of curated assumptions and context scenarios, bounding the instantiated scope while supporting deterministic application of the calculation rules.
+The resulting ratings are ordinal estimates for the proof of concept, not calibrated probabilities or validated predictions.
+Future work could examine the weights and thresholds through sensitivity analysis and structured assessment by security experts.
+
+\subsection*{Risk Treatments}
+
+The 45 instantiated risk treatments follow the same assumption structure as the 45 container security assumptions, with each treatment addressing one distinct assumption.
+This one-to-one mapping allows an assumption that is not satisfied to be interpreted as a potential treatment need, while maintaining a direct link between the assessed condition and a possible response.
+For each scenario-specific risk, the SPARQL export query derives \texttt{isTreatedBy} links to treatments addressing assumptions with a positive weight in either the technique's exploitability or exposure rule.
+The factsheet tool removes a treatment when its addressed assumption is already \textit{Satisfied}, so that only outstanding recommendations are presented.
+For example, \textit{Run As Non Root User} addresses the assumption that application containers run as a non-root user, while \textit{Implement Seccomp} addresses the assumption that Seccomp is implemented on the device.
+
+Some assumptions can be assessed from the available container artefacts, whereas others require evidence beyond the current Docker Compose and Dockerfile analysis.
+For example, Dockerfile analysis can provide evidence about non-root execution, while assessing a Seccomp policy or the host firewall requires additional configuration evidence.
+This difference is reflected in CSRO: five treatments have \texttt{isImplementedBy} links to deployment traits, comprising six trait links, while five treatments link to container security guidelines through \texttt{hasGuideline}.
+The trait links record modelled implementation relations and do not imply that every corresponding property is currently verified from the supported artefacts.
+Assumptions such as host firewall configuration and Seccomp identify opportunities to integrate further evidence sources; although the firewall treatment is linked to a deployment trait, the current artefact analysis does not verify the host-level firewall state.
+The guideline links provide container-specific written references for \textit{Container Developers} and could support role-specific presentation, such as how-to guidance for \textit{Container Developers} or configuration templates for \textit{System Operators}.
+
+\begin{table}[htbp]
+	\centering
+	\footnotesize
+	\caption{Examples of assumption-oriented risk treatment relations instantiated in CSRO.}
+	\label{tab:method_application_treatments}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 26] Q[l, 31] Q[l, 23] Q[l, 20]},
+			row{1} = {font=\bfseries},
+			rowsep = 2pt,
+			colsep = 4pt,
+		}
+		\toprule
+		Assumption & Risk treatment & Implementation trait & Guideline \\
+		\midrule
+		RTS-1: App containers are run as non-root user & Run As Non Root User & \texttt{non-root\_user} & Container User Configuration Guidelines \\
+		NET-2: Host-level firewall rules and network policies are applied & Configure Host Firewall & \texttt{host-level\_firewall} & Container Network Security Guidelines \\
+		RTS-4: Seccomp is implemented on the device & Implement Seccomp & No link in CSRO & None \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+The one-to-one treatment-to-assumption mapping also supports technique-specific treatment prioritisation.
+Exploitability and exposure rules assign weights to assumptions for each attack technique, so a treatment addressing an assumption with greater weight can be prioritised as more relevant to that technique.
+These weights express modelled relevance rather than empirically measured treatment effectiveness.
+If subsequent evidence records the addressed assumption as \textit{Satisfied}, the treatment is no longer an outstanding recommendation in the next identification, while the updated assumption profile can also affect the contextual calculation.
+The full set of treatment instances is represented in CSRO; Table~\ref{tab:method_application_treatments} illustrates the relation pattern rather than enumerating all 45 treatments.
+Phase~III describes how the tool consumes the bundled JSON-LD snapshot, derives deployment traits and contextual information, filters satisfied treatments, and presents guidance for container artefacts, as well as the rationale for choosing this self-contained export over live querying.
+
+\section{Phase III: Integrating the Tool for Security Risk Identification}\label{sec:method_application_tool}
+
+\subsection*{Knowledge Snapshot and Integration Boundary}
+
+Phase~III applies the model and instantiated knowledge through a tool integration that separates knowledge preparation from per-deployment analysis.
+For Case~1, SPARQL queries the instantiated CSRO knowledge base and derives scenario-specific risk results using the calculation rules described in Section~\ref{sec:method_application_knowledge_base}.
+The query constructs a result graph, which is serialised as a JavaScript Object Notation for Linked Data (JSON-LD) snapshot and distributed with the factsheet tool~\cite{landeckContainerRiskFactsheet2026}.
+The snapshot supplements, but does not replace, CSRO's canonical Turtle ontology source described in Section~\ref{sec:method_application_model}.
+Figure~\ref{fig:method_application_pipeline} summarises the resulting flow from knowledge preparation and deployment artefacts to the factsheet.
+
+At runtime, the factsheet tool consumes the bundled snapshot rather than issuing live SPARQL queries against the ontology.
+It also loads a separate bundled JSON-LD export of the calculation rules and assumption weights to annotate treatments with technique-specific context.
+We selected this design so that the tool can be delivered with a self-contained view of the instantiated knowledge and calculated results, without depending on a live knowledge-base endpoint.
+This boundary connects Phase~II's instantiated knowledge and query-derived results to Phase~III's deployment-level processing, while keeping knowledge retrieval separate from artefact analysis and factsheet generation.
+The risk and rule exports must represent a consistent version of the instantiated knowledge.
+Consequently, changes to the ontology or export queries are reflected in the tool only after the affected exports are regenerated and redistributed.
+
+The export query applies the Phase~I relations to the Phase~II instances to construct the snapshot.
+Algorithm~\ref{alg:method_application_risk_export} summarises this operation at the level of the modelled concepts; the SPARQL implementation uses graph patterns and aggregation rather than executing the steps as a procedural loop.
+The query starts from instantiated attack actions and their associated techniques and scenarios, then joins scenario assumption states with the corresponding technique-specific calculation rules.
+It derives exploitability and exposure ratings from the weighted states and uses the instantiated matrices to obtain likelihood and risk levels for the associated impacts.
+The query also constructs scenario-specific impact and risk individuals and links treatments whose addressed assumptions have positive weights in either calculation rule.
+The tool later filters treatments that are already satisfied in a particular deployment.
+
+\begin{algorithm}[htbp]
+	\caption{Construction of the scenario-specific risk export.}
+	\label{alg:method_application_risk_export}
+	\SetKwInOut{Input}{Input}
+	\SetKwInOut{Output}{Output}
+	\DontPrintSemicolon
+	\Input{Instantiated CSRO knowledge graph}
+	\Output{Result graph for the JSON-LD risk snapshot}
+	\ForEach{\textsc{Context Scenario}}{
+		Complete its assumption profile, interpreting missing states as \textit{Unknown}\;
+	}
+	\ForEach{\textsc{Attack Action}}{
+		Retrieve its technique, context scenario, affected components, and impacts\;
+		Join the scenario assumption states with the technique's exploitability and exposure weights\;
+		Calculate exploitability and exposure ratings from weighted scores and thresholds\;
+		Derive likelihood using the instantiated likelihood matrix\;
+		\ForEach{associated \textsc{Impact}}{
+			Derive the risk level from likelihood and the assigned impact rating\;
+			Link treatments addressing assumptions with positive exploitability or exposure weight\;
+			Construct scenario-specific impact and risk relations with their ratings\;
+		}
+	}
+	Include scenario profiles, technique details, traits, and available treatment guidance in the result graph\;
+\end{algorithm}
+
+Listing~\ref{lst:method_application_exploitability_query} shows the exploitability-scoring subquery as an example of how the model relations are used in SPARQL.
+The shared variables join an attack action to its technique and scenario, the technique to its calculation rule, and the rule's weights to the corresponding scenario assumptions.
+The optional graph pattern and \texttt{COALESCE} supply \textit{Unknown} when an assumption has no linked scenario state, and \texttt{SUM} aggregates the weighted scores for each action, scenario, and rule.
+Exposure is calculated with a separate rule and weight set using the same structure.
+This representation permits partial scenario profiles in the canonical ontology while applying the midpoint convention consistently during export.
+The full query is provided in Appendix~\ref{app:csro_risk_export_query}, Listing~\ref{lst:csro_risk_export_query}.
+
+[A source-code listing is not part of this package.]
+
+\subsection*{Artefact Processing and Assumption Evaluation}
+
+The factsheet tool translates deployment artefacts into the trait vocabulary instantiated in Phase~II.
+Docker Compose describes a deployment through service definitions, each specifying a container configuration that can be used for one or more container instances.
+The tool reads a Docker Compose file, normalises supported variations in configuration syntax, and extracts deployment traits separately for each service~\cite{landeckContainerRiskFactsheet2026}.
+The tool treats each service definition as the configuration of an individual container for risk identification; it does not inspect or distinguish running container instances of that service.
+For example, the Compose setting \texttt{pid: host} produces the \texttt{host\_pid} trait, while \texttt{cap\_add: SYS\_PTRACE} produces \texttt{cap\_add\_CAP\_SYS\_PTRACE}.
+The extracted traits retain source details that connect these identifiers to the analysed configuration.
+This processing operationalises the Phase~I separation between technology-specific artefact evidence and security-relevant traits: the tool interprets Docker settings, while CSRO relates the resulting traits to assumptions and attack techniques.
+The common trait vocabulary also reflects the parallel development of the extraction logic and CSRO instantiation described in Section~\ref{sec:method_application_knowledge_base}.
+
+The current analysis boundary is therefore a single service's container configuration, even when a Compose file defines a multi-container deployment.
+The tool produces a separate risk picture for each service but does not analyse attack paths that combine the configurations or interactions of multiple containers.
+Other applications on the same system are also outside the input of an individual Compose-file analysis.
+This boundary provides a direct link between the analysed container's configuration and the modelled attack techniques without requiring a system-wide deployment model.
+
+Multi-container analysis is a potential extension of the knowledge model, knowledge base, and tool integration.
+For example, an attacker could compromise a publicly exposed container and, if a communication path and further exploitable conditions exist, reach another container without a direct public connection.
+If the attacker can then execute code in the second container, its privileges, such as access to the host PID namespace together with \texttt{CAP\_SYS\_PTRACE}, could enable further attack actions against the host.
+Identifying such a path would require modelling communication and attack progression between containers rather than assessing their configurations independently.
+A further extension could combine the Compose files of applications on a system to analyse interactions across application boundaries.
+These paths are not identified by the current tool.
+
+Dockerfile analysis supplies an additional, optional source of deployment evidence.
+When Dockerfiles are provided and the Hadolint linter~\cite{hadolintcontributorsGitHubHadolintHadolint2022} is available, the tool maps its findings to trait identifiers and combines them with the Compose-derived traits.
+For instance, a finding for Hadolint rule \texttt{DL3002} is represented by the \texttt{dockerfile\_root\_user} trait.
+The tool associates supplied Dockerfiles with Compose services in their input order; it does not infer that association from the deployment configuration.
+If Hadolint is unavailable, the tool records that the analysis was unavailable rather than deriving findings from the Dockerfile.
+The supported artefacts therefore provide selected evidence about a deployment, not a complete account of its security posture.
+
+The tool evaluates container security assumptions using the trait-verification relations included in the exported knowledge.
+The relations \texttt{isVerifiableBy} and \texttt{isVerifiableByAbsence} identify traits whose presence or absence is used in the assessment of an assumption.
+If a trait required to be absent is present, the tool assigns \textit{Dissatisfied}; otherwise, it assigns \textit{Satisfied} when all required presence checks are met, or when an assumption has only absence checks and none is violated.
+If required presence evidence is missing, or no verification relation is available, it assigns \textit{Unknown}.
+For example, CSRO relates the network-segmentation assumption \texttt{NET-1} to the absence of \texttt{external\_network}; detecting this trait therefore yields \textit{Dissatisfied} under the instantiated verification rule.
+Conversely, an absent trait is interpreted according to that rule and the supported extraction logic, not as independent proof that the corresponding control is effective.
+
+Explicit assumption-state overrides allow stakeholders to supply context that cannot be established from the analysed artefacts.
+An override takes precedence over the trait-based evaluation and may target an individual assumption or a category; the supplied override set is applied to each analysed service.
+Listing~\ref{lst:method_application_assumption_overrides} illustrates a configuration that can be supplied to the tool through the \texttt{--overrides} option.
+For example, a \textit{System Operator} can record that the CI/CD and supply-chain assumptions are satisfied except for \texttt{CIC-5}, which concerns reproducible builds.
+The individual \texttt{CIC-5} assignment takes precedence over the broader \texttt{CIC} category assignment.
+The configuration also records that the container-image-security assumptions are satisfied, while the host-firewall assumption \texttt{NET-2} and the Seccomp assumption \texttt{RTS-4} are dissatisfied.
+Assumptions outside these assignments retain their trait-based evaluation.
+
+\paragraph{Listing: Example configuration for assumption-state overrides.}
+\begin{verbatim}
+# Container image security assumptions
+IMG=Satisfied
+# CI/CD and supply-chain security assumptions
+CIC=Satisfied
+# Reproducible builds in the CI/CD pipeline
+CIC-5=Dissatisfied
+# Host firewall rules and network policies
+NET-2=Dissatisfied
+# Seccomp is implemented on the device
+RTS-4=Dissatisfied
+\end{verbatim}
+
+This design supports the Phase~I distinction between observable deployment evidence and contextual knowledge, while retaining \textit{Unknown} where no state can be determined or supplied.
+It allows stakeholders to incorporate assumptions about the system and its environment even when the available artefacts cannot verify them.
+The supplied states express stakeholder-provided context and do not by themselves establish that the corresponding controls have been independently verified.
+The evaluated deployment-specific states are subsequently compared with the context-scenario profiles in the snapshot.
+
+\subsection*{Scenario Matching and Attack-Action Selection}
+
+The tool relates each analysed service to the instantiated knowledge in two steps: it selects a context scenario based on assumption states and then identifies attack actions based on deployment traits.
+For scenario selection, it compares the evaluated deployment-specific state of each assumption with its state in each scenario profile in the snapshot.
+The current snapshot contains all 22 scenarios described in Phase~II, including the three initial scenarios whose missing canonical assignments are exported as \textit{Unknown}.
+Each exported profile contains a state for all 45 assumptions, allowing the same comparison to be applied across the scenario set.
+This use of a finite set of profiles connects the Phase~II modelling decision to the self-contained integration in Phase~III: the tool can select among precomputed results without constructing a new scenario for each deployment.
+
+The tool assigns a scenario-fit score by summing the points for the individual state comparisons shown in Table~\ref{tab:method_application_scenario_fit}.
+An exact match receives three points, including a comparison of \textit{Unknown} with \textit{Unknown}.
+When the scenario state is \textit{Unknown} but the deployment state is known, the comparison receives two points; when the scenario state is known but the deployment state is \textit{Unknown}, it receives one point.
+Opposing \textit{Satisfied} and \textit{Dissatisfied} states receive no points.
+This scoring distinguishes an unknown deployment state from an unknown scenario state without discarding either comparison.
+
+\begin{table}[htbp]
+	\centering
+	\small
+	\caption{Points assigned to assumption-state comparisons for scenario matching.}
+	\label{tab:method_application_scenario_fit}
+	\begin{tabular}{lccc}
+		\toprule
+		& \multicolumn{3}{c}{Evaluated deployment state} \\
+		\cmidrule(lr){2-4}
+		Scenario state & \textit{Satisfied} & \textit{Unknown} & \textit{Dissatisfied} \\
+		\midrule
+		\textit{Satisfied} & 3 & 1 & 0 \\
+		\textit{Unknown} & 2 & 3 & 2 \\
+		\textit{Dissatisfied} & 0 & 1 & 3 \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+The scenario with the highest total score is selected.
+If scores are tied, the tool selects the scenario with more exact state matches; if this also ties, it retains the first scenario encountered in the snapshot.
+The points are an implementation heuristic for comparing profiles, distinct from the exploitability and exposure weights in Phase~II.
+They do not represent probabilities or empirically calibrated distances, and the selected scenario need not reproduce the deployment's assumption states exactly.
+The tool uses the precomputed ratings associated with the selected scenario's actions rather than recalculating ratings directly from the deployment profile.
+Consequently, a changed assumption state can be reported without changing the selected scenario or its ratings.
+
+The tool then filters the selected scenario's attack actions using the trait requirements of their associated container attack techniques.
+This step applies the Phase~I relations between actions, techniques, and traits to the instances curated in Phase~II: an action is retained when all traits required by its technique are present for the service.
+The instantiated techniques and their required traits are listed in Table~\ref{tab:method_application_technique_traits} in Section~\ref{sec:method_application_knowledge_base}.
+For example, the \textit{ContainerPtraceInjection} technique requires both \texttt{host\_pid} and \texttt{cap\_add\_CAP\_SYS\_PTRACE}.
+Detecting only one of these traits is therefore insufficient for the corresponding action to pass the trait check.
+Matching both traits identifies a modelled possible action, not proof that an attack will succeed.
+Changes to deployment traits can therefore alter the selected actions even if the scenario remains unchanged.
+
+\subsection*{Factsheet Assembly and Treatment Selection}
+
+The tool assembles the results into a JSON factsheet for each analysed service.
+Each service entry combines the extracted deployment traits, evaluated assumption states, selected context scenario, and possible attack actions.
+This structure brings the deployment evidence together with the Phase~II knowledge used to interpret it, while preserving the distinction between the evaluated assumption states and the selected scenario's precomputed profile.
+Table~\ref{tab:method_application_factsheet_structure} summarises the four fields in each service entry and their contents.
+Listing~\ref{lst:factsheet-extract} in Appendix~\ref{app:factsheet-example} illustrates these elements in an abbreviated factsheet.
+
+\begin{table}[htbp]
+	\centering
+	\footnotesize
+	\caption{Structure of a service entry in the container security risk factsheet.}
+	\label{tab:method_application_factsheet_structure}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 45] Q[l, 55]},
+			row{1} = {font=\bfseries},
+			rowsep = 2pt,
+			colsep = 4pt,
+		}
+		\toprule
+		Field & Contents \\
+		\midrule
+		\texttt{DeploymentTraits} & Extracted trait identifiers and their source details. \\
+		\texttt{ContainerSecurityAssumption\allowbreak States} & Evaluated assumption states, verification traits, and available standard references. \\
+		\texttt{MatchingContextScenario} & Selected scenario description and its assumption-state profile. \\
+		\texttt{PossibleAttackActions} & Retained actions with technique, component, and rating information; impacts contain risks and their linked treatments. \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+The factsheet retains information that supports inspection of the resulting security risk identification.
+Trait entries include their source and source details, while assumption entries include their calculated state, verification traits, and, where available, references to the standard sections from which the assumptions originate.
+The selected scenario is represented with its label, description, and assumption-state assignments.
+Each retained attack action can include its technique and required traits, affected components, impact, and the scenario-specific ratings and risk level derived during knowledge preparation.
+These linked elements allow stakeholders to inspect the modelled path from deployment evidence and contextual assumptions to the reported actions and risks.
+The calculated assumption state does not, however, indicate whether it resulted from a stakeholder override or trait-based evaluation; interpreting supplied context therefore also requires access to the override configuration.
+
+Treatment selection combines the technique-specific links prepared in Phase~II with the deployment-specific assumption states.
+The export links a risk to treatments addressing assumptions with positive weights in the corresponding exploitability or exposure rule, as described in Section~\ref{sec:method_application_knowledge_base}.
+Before assembling the final factsheet, the tool removes a linked treatment if the assumption it addresses is \textit{Satisfied} for the analysed service.
+It retains linked treatments for assumptions evaluated as \textit{Dissatisfied} or \textit{Unknown}, so that missing evidence does not by itself suppress a potentially relevant response.
+For each retained treatment, the tool adds the addressed assumption's evaluated state and its exploitability and exposure weights for the action's technique, including the associated rule identifiers and effect descriptions where available.
+The weights describe the assumption's modelled influence on the calculation rules rather than a measured treatment effect, and the tool does not calculate a treatment ranking from them.
+For example, the \textit{Implement Seccomp} treatment remains available for a linked risk when \texttt{RTS-4} is \textit{Unknown} or \textit{Dissatisfied}, but is removed when that assumption is \textit{Satisfied}.
+The treatment and its assumption are among the Phase~II examples in Table~\ref{tab:method_application_treatments}.
+Because overrides also determine deployment-specific states, a stakeholder-provided \textit{Satisfied} state has the same filtering effect as a trait-based state; neither is independent proof that the treatment has been implemented.
+
+The remaining treatments and any linked guidelines or implementation traits provide stakeholders with possible responses to the reported risks.
+The absence of a reported action or treatment is bounded by the instantiated knowledge, the available evidence, and the matching and filtering rules.
+The factsheet therefore supports stakeholder interpretation and further assessment rather than replacing them.
+
+\section{End-to-End Application of the Running Example}\label{sec:method_application_example}
+
+The \texttt{pid=host} example illustrates how the tool combines container artefacts and stakeholder-provided context to identify possible security risks.
+The configuration is illustrative, and the stakeholder-supplied assumption states are hypothetical.
+The analysed service is defined by the Docker Compose configuration in Listing~\ref{lst:method_application_running_compose} and the Dockerfile in Listing~\ref{lst:method_application_running_dockerfile}.
+We supplement these artefacts with the assumption configuration in Listing~\ref{lst:method_application_assumption_overrides}.
+An abbreviated extract of the resulting factsheet is shown in Appendix~\ref{app:factsheet-example}, Listing~\ref{lst:factsheet-extract}.
+
+\paragraph{Listing: Docker Compose configuration for the running example.}
+\begin{verbatim}
+version: '3.8'
+services:
+  analyzer:
+    image: analyzer:latest
+    user: "1001:1001"
+    ports:
+      - "3000:3000"
+    pid: "host"
+    cgroup: "host"
+    cap_drop:
+      - ALL
+    cap_add:
+      - SYS_PTRACE
+    networks:
+      - reverse-proxy
+    volumes:
+      - /var:/host-var
+networks:
+  reverse-proxy:
+    external: true
+\end{verbatim}
+
+\paragraph{Listing: Dockerfile for the running example.}
+\begin{verbatim}
+FROM node:18-alpine
+
+# Set working directory
+WORKDIR /app
+
+# Copy package files
+COPY package*.json ./
+
+# Create non-root user, install dependencies and tools, copy source, and set permissions
+RUN addgroup -g 1001 -S nodejs && \
+    adduser -S analyzeruser -u 1001 && \
+    npm ci --only=production && \
+    apk add --no-cache --update \
+        curl=8.2.1-r0 \
+        wget=1.21.4-r0 \
+        vim
+
+# Copy source code
+COPY . .
+
+# Change ownership to non-root user
+RUN chown -R analyzeruser:nodejs /app
+
+# Expose port
+EXPOSE 3000
+
+# Switch to non-root user
+USER analyzeruser
+
+# Use exec form for CMD
+CMD ["npm", "start"]
+\end{verbatim}
+
+The Compose configuration gives the \texttt{analyzer} service access to the host PID and cgroup namespaces and adds \texttt{SYS\_PTRACE} after dropping the default capabilities.
+It also specifies a non-root user, an external network attachment, a host volume mount, and a port mapping.
+The tool extracts the corresponding deployment traits, including \texttt{host\_pid}, \texttt{host\_cgroup}, \texttt{cap\_add\_CAP\_SYS\_PTRACE}, \texttt{non-root\_user}, \texttt{external\_network}, and \texttt{privileged\_host\_volume}.
+These traits connect technology-specific settings to the Phase~II assumption and technique relations without requiring the instantiated security knowledge to refer directly to Docker Compose syntax.
+
+The artefact-based assumption evaluation distinguishes the detected properties from their security interpretation.
+The tool evaluates the non-root-user assumption \texttt{RTS-1} as \textit{Satisfied} from the Compose user setting and the network-segmentation assumption \texttt{NET-1} as \textit{Dissatisfied} because \texttt{external\_network} is present.
+The minimal-capabilities assumption \texttt{RTS-3} is also \textit{Satisfied} under its instantiated verification rule.
+These results reflect the modelled checks and available configuration, not proof that the non-root user, network, or granted capability is secure in every operational context.
+
+Hadolint adds Dockerfile-specific evidence to the same trait vocabulary.
+It reports rule \texttt{DL3018} for the unpinned \texttt{vim} package, which the tool maps to \texttt{dockerfile\_unpinned\_packages}.
+The Dockerfile also specifies a non-root user, but the current Hadolint integration does not derive a positive user trait from that instruction; in this example, the Compose user setting supplies that trait.
+Hadolint checks Dockerfile instructions and does not replace a thorough vulnerability scan of the built image.
+The current instantiation nevertheless uses a finding-free Hadolint result as a verifier for the image-scanning assumption \texttt{IMG-1}, as an approximation and a first step towards image-level evidence.
+The absence of Hadolint findings provides only limited supporting evidence for this assumption, and we claim neither that it establishes the assumption nor that the check is complete.
+
+The assumption configuration represents a hypothetical stakeholder assessment of conditions not determined by the analysed artefacts.
+It records the image-security and CI/CD categories as \textit{Satisfied}, except that reproducible builds (\texttt{CIC-5}) are \textit{Dissatisfied}; it also records \texttt{NET-2} and \texttt{RTS-4} as \textit{Dissatisfied}.
+All assumptions addressed by these assignments would otherwise be \textit{Unknown} for the example, so the supplied context does not replace an artefact-derived \textit{Satisfied} or \textit{Dissatisfied} state.
+For example, \texttt{IMG-1} is supplied as \textit{Satisfied} by the stakeholder rather than inferred from the Hadolint result.
+The resulting profile contains 13 \textit{Satisfied}, four \textit{Dissatisfied}, and 28 \textit{Unknown} states.
+
+The tool selects the \textit{Image Security Focused Scenario} by comparing the evaluated profile with the 22 instantiated profiles.
+Its score of 119 comprises 35 exact matches, five comparisons with an unknown scenario state and a known deployment state, four with a known scenario state and an unknown deployment state, and one opposing-state comparison: $35 \cdot 3 + 5 \cdot 2 + 4 \cdot 1 + 1 \cdot 0 = 119$.
+Of the exact matches, 24 are shared \textit{Unknown} states.
+This calculation makes the selection inspectable, and Table~\ref{tab:example_calculations} in Appendix~\ref{app:example_calculations} lists all 45 comparisons.
+The shared unknown states and remaining differences show that the scenario is an approximation rather than a complete description of the deployment.
+
+Six attack actions satisfy the selected scenario and technique-trait checks, as summarised in Table~\ref{tab:method_application_example_actions}.
+The two process-oriented actions require both \texttt{host\_pid} and \texttt{cap\_add\_CAP\_SYS\_PTRACE}, while the two cgroup actions require \texttt{host\_cgroup}.
+The host-file and public-facing-application actions are associated with the host-volume and external-network traits, respectively.
+The selected scenario's precomputed results indicate \textit{Unlikely} likelihood and \textit{Moderate} risk for the process, host-file, and public-facing-application actions, and \textit{Very Unlikely} likelihood and \textit{Minor} risk for the cgroup actions.
+The external-network trait is a modelled precondition for the public-facing-application action, not proof that the application is publicly reachable or vulnerable.
+Sharing the host cgroup namespace does not by itself establish that the container can modify host cgroups.
+
+\begin{table}[htbp]
+	\centering
+	\footnotesize
+	\caption{Attack actions identified for the example container.}
+	\label{tab:method_application_example_actions}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 28] Q[l, 13] Q[l, 23] Q[l, 12] Q[l, 12] Q[l, 12]},
+			row{1} = {font=\bfseries},
+			rowsep = 2pt,
+			colsep = 3pt,
+		}
+		\toprule
+		Container attack technique & ATT\&CK ID & Modelled impact & Impact & Likelihood & Risk \\
+		\midrule
+		Container Ptrace Injection & \texttt{T1055.008} & Host-process manipulation & \textit{Disastrous} & \textit{Unlikely} & \textit{Moderate} \\
+		Container Data from Local System & \texttt{T1005} & Host-system files exposed & \textit{Moderate} & \textit{Unlikely} & \textit{Moderate} \\
+		Container Exploit Public-Facing App & \texttt{T1190} & Compromised container process & \textit{Critical} & \textit{Unlikely} & \textit{Moderate} \\
+		Container Cgroup DoS & \texttt{T1499} & Host resource exhaustion & \textit{Critical} & \textit{Very Unlikely} & \textit{Minor} \\
+		Container Cgroup Resource Hijacking & \texttt{T1496} & Compute resource theft & \textit{Moderate} & \textit{Very Unlikely} & \textit{Minor} \\
+		Container Ptrace Process Discovery & \texttt{T1057} & Host-process information disclosure & \textit{Moderate} & \textit{Unlikely} & \textit{Moderate} \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+The difference between the Ptrace injection and cgroup denial-of-service actions illustrates the technique-specific exposure rules.
+For example, the six image-security assumptions each have an exposure weight of 0 for Ptrace injection and 3 for cgroup denial of service.
+In the selected scenario, those assumptions are \textit{Satisfied}; together with the other scenario states and weights, they yield exposure security scores of 32.5 out of 53 for Ptrace injection and 54 out of 78 for cgroup denial of service (Table~\ref{tab:example_calculations}).
+The first score is below its two-thirds threshold of approximately 35.33, whereas the second exceeds its threshold of 52, resulting in \textit{Medium} and \textit{Low} exposure, respectively.
+Combined with \textit{Low} exploitability for both actions, these ratings yield the different likelihoods shown in the table.
+The calculation uses the selected scenario's assumption states, not a direct recalculation from the evaluated deployment profile.
+
+The factsheet links the identified risks to treatments and the assumptions they address.
+For the Ptrace injection action, it retains \textit{Implement Seccomp} because the supplied \texttt{RTS-4} state is \textit{Dissatisfied}, and records an exploitability weight of 3 and an exposure weight of 0 for that technique (cf.\ Listing~\ref{lst:factsheet-extract}).
+Conversely, treatments addressing \texttt{RTS-1} are filtered because the Compose-derived state is \textit{Satisfied}.
+Table~\ref{tab:method_application_example_treatments} presents selected treatments for Ptrace injection, their associated assumption states, and their technique-specific weights.
+It also shows how many of the six identified actions link to each treatment in this factsheet.
+These counts indicate shared treatment links, not proven effectiveness against each action.
+
+\begin{table}[htbp]
+	\centering
+	\footnotesize
+	\caption{Selected treatments for Ptrace injection and their links to the example actions.}
+	\label{tab:method_application_example_treatments}
+	\begin{tblr}{
+			width = \linewidth,
+			colspec = {Q[l, 24] Q[l, 15] Q[c, 11] Q[c, 10] Q[l, 40]},
+			row{1} = {font=\bfseries},
+			rowsep = 2pt,
+			colsep = 3pt,
+		}
+		\toprule
+		Treatment & Assumption state & Weights E/X & Actions & Rationale and qualification \\
+		\midrule
+		Implement Seccomp & \texttt{RTS-4}: \textit{Dissatisfied} & 3/0 & 2 & A tailored profile can restrict relevant system calls. \\
+		Enable Read Only Filesystem & \texttt{RTS-2}: \textit{Unknown} & 2/0 & 3 & Limits filesystem changes, but does not itself prevent Ptrace injection. \\
+		Segment Networks & \texttt{NET-1}: \textit{Dissatisfied} & 0/2 & 6 & Can restrict network access where segmentation applies. \\
+		Configure Host Firewall & \texttt{NET-2}: \textit{Dissatisfied} & 0/2 & 6 & Can restrict traffic, subject to the network and firewall configuration. \\
+		Enforce API Authentication & \texttt{AUTH-1}: \textit{Unknown} & 0/2 & 6 & Restricts access through protected APIs, but not necessarily other entry routes. \\
+		Monitor Process Behavior & \texttt{MON-2}: \textit{Unknown} & 0/3 & 6 & Supports detection of suspicious process behaviour rather than preventing injection. \\
+		Enable Reproducible Builds & \texttt{CIC-5}: \textit{Dissatisfied} & 2/2 & 5 & Supports build consistency, but does not alone detect malicious code. \\
+		\bottomrule
+	\end{tblr}
+\end{table}
+
+The E/X pairs are the exploitability and exposure weights for Ptrace injection, respectively.
+The same treatment can have different weights for another technique: network segmentation has weights of 0/2 for Ptrace injection and 2/3 for the public-facing-application action.
+The weights express modelled relevance within their respective rules, not a measured reduction in risk or a guarantee that a treatment prevents an attack.
+The \textit{Unknown} states also mean that the corresponding controls have not been established from the available evidence, rather than that they are absent.
+The connection between evidence, assumptions, actions, and treatment context applies the Phase~I relations to the Phase~II instantiation while leaving treatment suitability and implementation to stakeholder assessment.
+
+\section{Scope, Assumptions, and Limitations of the Application}\label{sec:method_application_limitations}
+
+The Case~1 application realises the method for a bounded scope, and its results must be interpreted within the assumptions and limitations stated here.
+
+\paragraph{Modelled Knowledge.}
+CSRO is a proof-of-concept knowledge model and knowledge base for the privileged container configurations selected in Case~1, not a production-ready ontology or an exhaustive model of container threats.
+The 15 container attack techniques reflect privilege configurations identified in discussions with \textit{Security Experts}, and the 16 impacts and their ratings were assigned statically to bound the modelling effort.
+The formal reasoning capabilities of ontology languages have not been explored exhaustively.
+Other deployment technologies, such as Kubernetes, are a possible extension but are neither implemented nor evaluated.
+Maintaining the knowledge base requires effort, and we did not evaluate its long-term maintenance and governance, although the handover to the Case~1 company included instructions for maintaining and extending it.
+
+\paragraph{Ratings and Scenario Matching.}
+The 22 context scenarios are a curated set rather than a taxonomy or a statistical sample of container deployments.
+The exploitability and exposure weights are manually assigned ordinal estimates, the thresholds divide the score range into equal bands, and \textit{Unknown} is scored at a midpoint; none of these choices is empirically calibrated, and the resulting ratings are ordinal estimates rather than probabilities.
+The factsheet tool reports the precomputed ratings of the best-matching scenario, and the scenario-fit points are an implementation heuristic, so the selected scenario may differ from the deployment's assumption states.
+Remaining ties are resolved by the order of scenarios in the snapshot, so reproducible selection depends on a stable order of the exported scenarios.
+
+\paragraph{Artefact Evidence and Context.}
+The factsheet tool analyses Docker Compose files and, optionally, Dockerfiles through Hadolint.
+It evaluates one service configuration at a time and does not identify attack paths across containers or applications.
+Several assumptions, such as those concerning Seccomp and host firewall rules, cannot be verified from these artefacts and remain \textit{Unknown} unless stakeholders supply a state, which does not constitute independent verification.
+A detected trait supports a modelled inference only, an absent trait is not proof that a control is effective, and the Hadolint-based verifier for the image-scanning assumption is an approximation that does not replace thorough vulnerability scanning (cf.\ Section~\ref{sec:method_application_example}).
+
+\paragraph{Interpretation of Results.}
+A retained attack action indicates that the modelled trait preconditions are present, not that an attack will succeed, and the absence of an action or treatment is bounded by the instantiated knowledge and the available evidence.
+Treatment weights express modelled relevance rather than measured effectiveness.
+The factsheet does not record whether an assumption state resulted from artefact analysis or from a stakeholder override, so its interpretation also requires the assumption configuration.
+The application evidence consists of formative discussions, intermediate technical explorations, and unstructured assessment of results; it does not establish the correctness, completeness, or usefulness of the knowledge base or the factsheets.

@@ -1,0 +1,44 @@
+[
+ {
+  "name": "d2-native",
+  "exit_status": 0,
+  "stderr": "Factsheet written to <temp>/q11d_run\\native\\d2-native.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F1-native",
+  "exit_status": 0,
+  "stderr": "Factsheet written to <temp>/q11d_run\\native\\d6-F1-native.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F2-native",
+  "exit_status": 0,
+  "stderr": "Factsheet written to <temp>/q11d_run\\native\\d6-F2-native.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F3-native",
+  "exit_status": 0,
+  "stderr": "Factsheet written to <temp>/q11d_run\\native\\d6-F3-native.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F4-native",
+  "exit_status": 0,
+  "stderr": "Factsheet written to <temp>/q11d_run\\native\\d6-F4-native.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-F5-native",
+  "exit_status": 0,
+  "stderr": "Factsheet written to <temp>/q11d_run\\native\\d6-F5-native.json\n",
+  "output_exists": true
+ },
+ {
+  "name": "d6-bom-native",
+  "exit_status": 0,
+  "stderr": "Factsheet written to <temp>/q11d_run\\native\\d6-bom-native.json\n",
+  "output_exists": true
+ }
+]

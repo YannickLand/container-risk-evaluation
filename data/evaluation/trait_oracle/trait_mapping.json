@@ -1,0 +1,15 @@
+{
+  "description": "Proposed mapping between the identifiers of the oracle (ontology vocabulary) and of the tool. Identifiers not listed are identical in both. For approval by the author.",
+  "renames_oracle_to_tool": {
+    "cap_drop: ALL": "cap_drop_all"
+  },
+  "oracle_traits_without_tool_counterpart": [
+    "cap_add",
+    "cap_drop",
+    "device_access"
+  ],
+  "tool_traits_outside_ontology_vocabulary": [
+    "unprivileged_port"
+  ],
+  "note": "Oracle traits without a tool counterpart cannot be extracted by the tool whatever the input; their absence is reported separately from extraction misses. Tool traits outside the vocabulary are reported separately from spurious traits of the vocabulary."
+}

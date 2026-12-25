@@ -1,0 +1,4 @@
+---
+networks: {backend: {internal: true}}  # trailing note
+volumes: {data: {}}  # trailing note
+services: {app: {tmpfs: ["/tmp"], cap_drop: ["ALL"], networks: {backend: null}, volumes: ["data:/data"], user: "10001:10001", container_name: "app-ctr", read_only: true, expose: ["8080"], security_opt: ["no-new-privileges:true"], image: "alpine:3.20"}}

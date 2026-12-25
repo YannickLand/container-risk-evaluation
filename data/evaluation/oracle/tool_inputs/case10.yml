@@ -1,0 +1,17 @@
+services:
+  case10:
+    image: alpine:3.20
+    pid: host
+    cap_drop:
+      - ALL
+    cap_add:
+      - SYS_PTRACE
+      - NET_ADMIN
+    ports:
+      - "80:80"
+    networks:
+      - lan
+networks:
+  lan:
+    driver: macvlan
+    internal: true

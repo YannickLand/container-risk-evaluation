@@ -1,0 +1,6 @@
+x-settings: &settings
+  pid: host
+services:
+  app:
+    image: alpine:3.20
+    <<: *settings

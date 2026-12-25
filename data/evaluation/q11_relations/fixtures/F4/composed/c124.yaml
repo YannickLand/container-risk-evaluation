@@ -1,0 +1,52 @@
+x-base1: &base1
+  cap_add: [net_adMiN, CAP_net_raw]
+  cap_drop: [all]  # trailing note
+services:
+  web:
+    image: "nginx:1.27-alpine"
+    ports: [{target: 80, published: "80", protocol: tcp}, {target: 443, published: "8443", host_ip: "127.0.0.1", protocol: tcp}]
+    networks: [front, back]
+    cap_drop: &v2 [CAP_ALL]
+    cap_add: [CAP_Net_bind_SERviCe]
+    read_only: true
+    container_name: web-ctr
+  api:  # trailing note
+    image: "alpine:3.20"
+    user: "1000:1000"
+    # note 69
+    networks:
+      back:
+        aliases: [api]
+      # note 38
+      ext:
+    expose: ["8000"]
+    labels:
+      org.example.note: stability-check
+  db:
+    image: "alpine:3.20"
+    user: "999:999"
+    networks: [back]
+    volumes: ["db:/var/lib/data", "/srv/backup:/backup:ro", "./conf:/conf"]
+    cap_drop: *v2
+    restart: always  # trailing note
+  edge:  # trailing note
+    <<: *base1
+    image: "alpine:3.20"
+    networks: [lan]
+    logging:
+      driver: json-file
+      options:  # trailing note
+        max-size: "10m"  # trailing note
+networks:
+  front: {}
+  back:
+    internal: true
+  lan:
+    driver: macvlan
+    driver_opts:
+      parent: eth0
+  ext:
+    external: true
+    name: shared-net
+volumes:
+  db: {}

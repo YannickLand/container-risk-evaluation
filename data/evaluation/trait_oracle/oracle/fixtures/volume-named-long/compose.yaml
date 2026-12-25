@@ -1,0 +1,12 @@
+services:
+  app:
+    image: alpine:3.20
+    volumes:
+      - type: volume
+        source: data
+        target: /mnt/fixture
+        volume:
+          nocopy: true
+          subpath: child
+volumes:
+  data: {}

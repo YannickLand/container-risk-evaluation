@@ -1,0 +1,6 @@
+x-settings: &settings
+  volumes: ["/etc:/mnt/fixture"]
+services:
+  app:
+    image: alpine:3.20
+    <<: *settings

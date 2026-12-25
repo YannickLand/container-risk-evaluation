@@ -1,0 +1,33 @@
+x-base1: &base1
+  pid: 'host'
+  volumes:
+  - type: 'bind'
+    source: '/'
+    target: '/host'
+  - type: 'bind'
+    source: '/etc'
+    target: '/host_etc'
+    read_only: true
+  - type: 'bind'
+    source: '/var/run/docker.sock'
+    target: '/var/run/docker.sock'
+version: '3.9'
+services:
+  tool:
+    <<: *base1
+    cap_add:
+    - 'NET_BIND_SERVICE'
+    - 'SYS_PTRACE'
+    - 'NET_ADMIN'
+    - 'SYS_ADMIN'
+    - 'SYS_MODULE'
+    devices:
+    - '/dev/sda:/dev/xvda'
+    uts: 'host'
+    network_mode: 'host'
+    cgroup: 'host'
+    sysctls:
+      net.core.somaxconn: '1024'
+    privileged: true
+    image: 'alpine:3.20'
+    ipc: 'host'

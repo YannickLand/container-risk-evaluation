@@ -1,0 +1,617 @@
+{
+ "agreement": {
+  "action_set": 4065,
+  "ratings_of_reported_impacts": 4065,
+  "runs": 4065,
+  "runs_with_unreported_impacts": 0,
+  "scenario": 4065,
+  "states": 4065,
+  "treatments_of_reported_impacts": 4065
+ },
+ "approx": {
+  "anchor-base|bases": 2,
+  "anchor-base|differing_states": 14,
+  "anchor-base|likelihood_diff": 8,
+  "anchor-base|likelihood_n": 30,
+  "anchor-base|risk_diff": 5,
+  "anchor-base|risk_n": 32,
+  "lattice-base|bases": 300,
+  "lattice-base|differing_states": 6058,
+  "lattice-base|likelihood_diff": 2551,
+  "lattice-base|likelihood_n": 4500,
+  "lattice-base|risk_diff": 1842,
+  "lattice-base|risk_n": 4800,
+  "noisy-base|bases": 440,
+  "noisy-base|differing_states": 2429,
+  "noisy-base|likelihood_diff": 1242,
+  "noisy-base|likelihood_n": 6600,
+  "noisy-base|risk_diff": 757,
+  "noisy-base|risk_n": 7040
+ },
+ "failed": 0,
+ "likelihood_distribution": {
+  "ContainerCgroupDoS": {
+   "0": 8,
+   "1": 1,
+   "2": 5,
+   "3": 5,
+   "4": 3
+  },
+  "ContainerCgroupResourceHijacking": {
+   "0": 8,
+   "1": 1,
+   "2": 5,
+   "3": 5,
+   "4": 3
+  },
+  "ContainerDataFromLocalSystem": {
+   "0": 7,
+   "1": 2,
+   "2": 6,
+   "3": 3,
+   "4": 4
+  },
+  "ContainerExploitPublicFacingApp": {
+   "0": 8,
+   "1": 3,
+   "2": 6,
+   "4": 5
+  },
+  "ContainerPtraceInjection": {
+   "0": 6,
+   "1": 3,
+   "2": 5,
+   "3": 3,
+   "4": 5
+  },
+  "ContainerPtraceProcessDiscovery": {
+   "0": 7,
+   "1": 10,
+   "2": 5
+  }
+ },
+ "pairs": [
+  [
+   "anchor",
+   "Dissatisfied->Satisfied",
+   false,
+   "ratings unchanged",
+   4
+  ],
+  [
+   "anchor",
+   "Dissatisfied->Unknown",
+   false,
+   "ratings unchanged",
+   4
+  ],
+  [
+   "anchor",
+   "Satisfied->Dissatisfied",
+   false,
+   "ratings unchanged",
+   2
+  ],
+  [
+   "anchor",
+   "Satisfied->Dissatisfied",
+   true,
+   "held, ratings increased",
+   11
+  ],
+  [
+   "anchor",
+   "Satisfied->Unknown",
+   false,
+   "ratings unchanged",
+   2
+  ],
+  [
+   "anchor",
+   "Satisfied->Unknown",
+   true,
+   "held, ratings increased",
+   11
+  ],
+  [
+   "anchor",
+   "Unknown->Dissatisfied",
+   false,
+   "ratings unchanged",
+   72
+  ],
+  [
+   "anchor",
+   "Unknown->Dissatisfied",
+   true,
+   "held, ratings increased",
+   1
+  ],
+  [
+   "anchor",
+   "Unknown->Satisfied",
+   false,
+   "ratings unchanged",
+   71
+  ],
+  [
+   "anchor",
+   "Unknown->Satisfied",
+   true,
+   "ratings unchanged",
+   2
+  ],
+  [
+   "lattice",
+   "Dissatisfied->Satisfied",
+   false,
+   "ratings unchanged",
+   282
+  ],
+  [
+   "lattice",
+   "Dissatisfied->Satisfied",
+   true,
+   "held, ratings decreased",
+   21
+  ],
+  [
+   "lattice",
+   "Dissatisfied->Satisfied",
+   true,
+   "ratings unchanged",
+   6
+  ],
+  [
+   "lattice",
+   "Dissatisfied->Satisfied",
+   true,
+   "violated",
+   14
+  ],
+  [
+   "lattice",
+   "Dissatisfied->Unknown",
+   false,
+   "ratings unchanged",
+   303
+  ],
+  [
+   "lattice",
+   "Dissatisfied->Unknown",
+   true,
+   "held, ratings decreased",
+   9
+  ],
+  [
+   "lattice",
+   "Dissatisfied->Unknown",
+   true,
+   "violated",
+   13
+  ],
+  [
+   "lattice",
+   "Satisfied->Dissatisfied",
+   false,
+   "ratings unchanged",
+   245
+  ],
+  [
+   "lattice",
+   "Satisfied->Dissatisfied",
+   true,
+   "held, ratings increased",
+   22
+  ],
+  [
+   "lattice",
+   "Satisfied->Dissatisfied",
+   true,
+   "ratings unchanged",
+   14
+  ],
+  [
+   "lattice",
+   "Satisfied->Dissatisfied",
+   true,
+   "violated",
+   9
+  ],
+  [
+   "lattice",
+   "Satisfied->Unknown",
+   false,
+   "ratings unchanged",
+   255
+  ],
+  [
+   "lattice",
+   "Satisfied->Unknown",
+   true,
+   "held, ratings increased",
+   21
+  ],
+  [
+   "lattice",
+   "Satisfied->Unknown",
+   true,
+   "ratings unchanged",
+   6
+  ],
+  [
+   "lattice",
+   "Satisfied->Unknown",
+   true,
+   "violated",
+   4
+  ],
+  [
+   "lattice",
+   "Unknown->Dissatisfied",
+   false,
+   "ratings unchanged",
+   249
+  ],
+  [
+   "lattice",
+   "Unknown->Dissatisfied",
+   true,
+   "held, ratings increased",
+   9
+  ],
+  [
+   "lattice",
+   "Unknown->Dissatisfied",
+   true,
+   "violated",
+   2
+  ],
+  [
+   "lattice",
+   "Unknown->Satisfied",
+   false,
+   "ratings unchanged",
+   300
+  ],
+  [
+   "lattice",
+   "Unknown->Satisfied",
+   true,
+   "held, ratings decreased",
+   6
+  ],
+  [
+   "lattice",
+   "Unknown->Satisfied",
+   true,
+   "ratings unchanged",
+   4
+  ],
+  [
+   "lattice",
+   "Unknown->Satisfied",
+   true,
+   "violated",
+   6
+  ],
+  [
+   "noisy",
+   "Dissatisfied->Satisfied",
+   false,
+   "ratings unchanged",
+   198
+  ],
+  [
+   "noisy",
+   "Dissatisfied->Satisfied",
+   true,
+   "ratings unchanged",
+   2
+  ],
+  [
+   "noisy",
+   "Dissatisfied->Unknown",
+   false,
+   "ratings unchanged",
+   172
+  ],
+  [
+   "noisy",
+   "Dissatisfied->Unknown",
+   true,
+   "held, ratings decreased",
+   2
+  ],
+  [
+   "noisy",
+   "Satisfied->Dissatisfied",
+   false,
+   "ratings unchanged",
+   189
+  ],
+  [
+   "noisy",
+   "Satisfied->Dissatisfied",
+   true,
+   "held, ratings increased",
+   4
+  ],
+  [
+   "noisy",
+   "Satisfied->Dissatisfied",
+   true,
+   "ratings unchanged",
+   5
+  ],
+  [
+   "noisy",
+   "Satisfied->Unknown",
+   false,
+   "ratings unchanged",
+   236
+  ],
+  [
+   "noisy",
+   "Satisfied->Unknown",
+   true,
+   "held, ratings increased",
+   3
+  ],
+  [
+   "noisy",
+   "Unknown->Dissatisfied",
+   false,
+   "ratings unchanged",
+   258
+  ],
+  [
+   "noisy",
+   "Unknown->Satisfied",
+   false,
+   "ratings unchanged",
+   250
+  ],
+  [
+   "noisy",
+   "Unknown->Satisfied",
+   true,
+   "ratings unchanged",
+   1
+  ]
+ ],
+ "predicted_agreement": {
+  "pairs": 3300,
+  "scenario": 3300
+ },
+ "recovery": {
+  "1": {
+   "draws": 44,
+   "scenario": 44,
+   "signature": 44
+  },
+  "10": {
+   "draws": 44,
+   "scenario": 43,
+   "signature": 43
+  },
+  "2": {
+   "draws": 44,
+   "scenario": 44,
+   "signature": 44
+  },
+  "3": {
+   "draws": 44,
+   "scenario": 44,
+   "signature": 44
+  },
+  "4": {
+   "draws": 44,
+   "scenario": 44,
+   "signature": 44
+  },
+  "5": {
+   "draws": 44,
+   "scenario": 44,
+   "signature": 44
+  },
+  "6": {
+   "draws": 44,
+   "scenario": 44,
+   "signature": 44
+  },
+  "7": {
+   "draws": 44,
+   "scenario": 44,
+   "signature": 44
+  },
+  "8": {
+   "draws": 44,
+   "scenario": 43,
+   "signature": 44
+  },
+  "9": {
+   "draws": 44,
+   "scenario": 42,
+   "signature": 44
+  }
+ },
+ "runs": 4065,
+ "runs_sha256": "d10f7129208914feaf2dcb54af7fff290df980887806fd818180ac78e1aad2f9",
+ "selected": {
+  "anchor-base|csro:BasicScenario": 1,
+  "anchor-base|csro:ImageSecurityFocusedScenario": 1,
+  "lattice-base|csro:AirGappedScenario": 22,
+  "lattice-base|csro:BalancedContainerSecurityScenario": 6,
+  "lattice-base|csro:BasicScenario": 60,
+  "lattice-base|csro:CICDSecurityScenario": 19,
+  "lattice-base|csro:DevelopmentScenario": 4,
+  "lattice-base|csro:EdgeComputingScenario": 22,
+  "lattice-base|csro:HardenedScenario": 35,
+  "lattice-base|csro:HighRiskScenario": 2,
+  "lattice-base|csro:HybridCloudScenario": 9,
+  "lattice-base|csro:ImageSecurityFocusedScenario": 30,
+  "lattice-base|csro:MicroservicesScenario": 26,
+  "lattice-base|csro:MixedScenario": 25,
+  "lattice-base|csro:NISTCompliantScenario": 1,
+  "lattice-base|csro:NetworkHardenedScenario": 8,
+  "lattice-base|csro:OWASPCheatSheetCompliantScenario": 1,
+  "lattice-base|csro:OWASPTop10CompliantScenario": 2,
+  "lattice-base|csro:OutdatedContainersScenario": 8,
+  "lattice-base|csro:ProductionScenario": 3,
+  "lattice-base|csro:RapidPrototypeScenario": 14,
+  "lattice-base|csro:RuntimeHardenedScenario": 3,
+  "noisy-base|csro:AirGappedScenario": 20,
+  "noisy-base|csro:BalancedContainerSecurityScenario": 21,
+  "noisy-base|csro:BasicContainerSecurityScenario": 20,
+  "noisy-base|csro:BasicScenario": 20,
+  "noisy-base|csro:CICDSecurityScenario": 19,
+  "noisy-base|csro:CISCompliantScenario": 20,
+  "noisy-base|csro:DevelopmentScenario": 20,
+  "noisy-base|csro:EdgeComputingScenario": 20,
+  "noisy-base|csro:HardenedScenario": 20,
+  "noisy-base|csro:HighRiskScenario": 20,
+  "noisy-base|csro:HybridCloudScenario": 20,
+  "noisy-base|csro:ImageSecurityFocusedScenario": 21,
+  "noisy-base|csro:MicroservicesScenario": 20,
+  "noisy-base|csro:MixedScenario": 20,
+  "noisy-base|csro:NISTCompliantScenario": 21,
+  "noisy-base|csro:NetworkHardenedScenario": 20,
+  "noisy-base|csro:OWASPCheatSheetCompliantScenario": 20,
+  "noisy-base|csro:OWASPTop10CompliantScenario": 20,
+  "noisy-base|csro:OutdatedContainersScenario": 20,
+  "noisy-base|csro:ProductionScenario": 18,
+  "noisy-base|csro:RapidPrototypeScenario": 20,
+  "noisy-base|csro:RuntimeHardenedScenario": 20
+ },
+ "sweep": {
+  "action_set_equals_all_unknown": 22,
+  "identical_profile": 22,
+  "identical_signature": 22,
+  "runs": 22,
+  "self": 22
+ },
+ "unreported_impacts": 0,
+ "violations": [
+  {
+   "child_scenario": "csro:MicroservicesScenario",
+   "id": "lattice:DSSDUUSDD:MON-4:S",
+   "parent_scenario": "csro:BasicScenario",
+   "transition": "Unknown->Satisfied"
+  },
+  {
+   "child_scenario": "csro:BasicScenario",
+   "id": "lattice:DUSSSSUDU:RTS-7:U",
+   "parent_scenario": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "child_scenario": "csro:AirGappedScenario",
+   "id": "lattice:SDSSDSUSS:NET-2:S",
+   "parent_scenario": "csro:NISTCompliantScenario",
+   "transition": "Unknown->Satisfied"
+  },
+  {
+   "child_scenario": "csro:MicroservicesScenario",
+   "id": "lattice:SSSUUSDDS:NET-4:S",
+   "parent_scenario": "csro:CICDSecurityScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "child_scenario": "csro:OWASPTop10CompliantScenario",
+   "id": "lattice:DUDUSDSSS:IMG-1:D",
+   "parent_scenario": "csro:HardenedScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "child_scenario": "csro:HardenedScenario",
+   "id": "lattice:USUSUDSSD:MON-7:S",
+   "parent_scenario": "csro:EdgeComputingScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "child_scenario": "csro:AirGappedScenario",
+   "id": "lattice:SSDDDSSUU:MON-6:D",
+   "parent_scenario": "csro:MicroservicesScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "child_scenario": "csro:AirGappedScenario",
+   "id": "lattice:SSDDDSSUU:MON-2:U",
+   "parent_scenario": "csro:MicroservicesScenario",
+   "transition": "Satisfied->Unknown"
+  },
+  {
+   "child_scenario": "csro:RuntimeHardenedScenario",
+   "id": "lattice:SDUDSSUUU:RTS-7:S",
+   "parent_scenario": "csro:NetworkHardenedScenario",
+   "transition": "Unknown->Satisfied"
+  },
+  {
+   "child_scenario": "csro:ImageSecurityFocusedScenario",
+   "id": "lattice:SSDUUDSDS:AUTH-1:U",
+   "parent_scenario": "csro:HybridCloudScenario",
+   "transition": "Satisfied->Unknown"
+  },
+  {
+   "child_scenario": "csro:BasicScenario",
+   "id": "lattice:SSDSDUSDS:NET-2:D",
+   "parent_scenario": "csro:AirGappedScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "child_scenario": "csro:MicroservicesScenario",
+   "id": "lattice:DDUSDSSDD:IMG-3:U",
+   "parent_scenario": "csro:AirGappedScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "child_scenario": "csro:MicroservicesScenario",
+   "id": "lattice:DDUSDSSDD:CIC-3:S",
+   "parent_scenario": "csro:AirGappedScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "child_scenario": "csro:EdgeComputingScenario",
+   "id": "lattice:SUUSUDSUU:RTS-5:S",
+   "parent_scenario": "csro:HybridCloudScenario",
+   "transition": "Unknown->Satisfied"
+  },
+  {
+   "child_scenario": "csro:MixedScenario",
+   "id": "lattice:DDUUUSUDS:RTS-3:S",
+   "parent_scenario": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "child_scenario": "csro:BasicScenario",
+   "id": "lattice:DDUUUSUDS:RTS-4:U",
+   "parent_scenario": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "child_scenario": "csro:BasicScenario",
+   "id": "lattice:DDUUUSUDS:RTS-3:U",
+   "parent_scenario": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "child_scenario": "csro:BasicScenario",
+   "id": "lattice:DDUUUSUDS:RTS-6:U",
+   "parent_scenario": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "child_scenario": "csro:AirGappedScenario",
+   "id": "lattice:DDSUDUDUS:NET-3:S",
+   "parent_scenario": "csro:BasicScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "child_scenario": "csro:MixedScenario",
+   "id": "lattice:UUUSDDDSS:MON-6:S",
+   "parent_scenario": "csro:EdgeComputingScenario",
+   "transition": "Dissatisfied->Satisfied"
+  }
+ ]
+}

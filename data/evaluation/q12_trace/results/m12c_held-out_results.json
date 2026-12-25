@@ -1,0 +1,58 @@
+{
+ "sets": {
+  "Held-out corpus, all files that were analysed (no overrides)": {
+   "runs": 83,
+   "services": 437,
+   "states": 437,
+   "scenario": 437,
+   "action set": 437,
+   "impacts complete": 437,
+   "ratings of reported impacts": 437,
+   "treatments of reported impacts": 437,
+   "all elements": 437,
+   "impacts missing in the tool": 0,
+   "impacts extra in the tool": 0,
+   "services with a missing impact": 0,
+   "services with a Kernel Module Loading action": 0,
+   "services where the scenario was decided by a tie-break": 0,
+   "services with a disagreement other than missing impacts": 0
+  },
+  "Held-out corpus sweep (22 scenario profiles and all-Unknown, complete overrides)": {
+   "runs": 1771,
+   "services": 9637,
+   "states": 9637,
+   "scenario": 9637,
+   "action set": 9637,
+   "impacts complete": 9637,
+   "ratings of reported impacts": 9637,
+   "treatments of reported impacts": 9637,
+   "all elements": 9637,
+   "impacts missing in the tool": 0,
+   "impacts extra in the tool": 0,
+   "services with a missing impact": 0,
+   "services with a Kernel Module Loading action": 0,
+   "services where the scenario was decided by a tie-break": 0,
+   "services with a disagreement other than missing impacts": 0
+  }
+ },
+ "total": {
+  "runs": 1854,
+  "services": 10074,
+  "states": 10074,
+  "scenario": 10074,
+  "action set": 10074,
+  "impacts complete": 10074,
+  "ratings of reported impacts": 10074,
+  "treatments of reported impacts": 10074,
+  "all elements": 10074,
+  "impacts missing in the tool": 0,
+  "impacts extra in the tool": 0,
+  "services with a missing impact": 0,
+  "services with a Kernel Module Loading action": 0,
+  "services where the scenario was decided by a tie-break": 0,
+  "services with a disagreement other than missing impacts": 0
+ },
+ "missing_by_technique": {},
+ "services_missing_by_technique": {},
+ "examples": {}
+}

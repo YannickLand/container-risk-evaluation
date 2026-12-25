@@ -1,0 +1,13 @@
+services:
+  app:
+    image: alpine:3.20
+    secrets:
+      - source: data
+        target: fixture-resource
+        uid: "103"
+        gid: "103"
+        mode: 0440
+secrets:
+  data:
+    external: true
+    name: fixture-secret

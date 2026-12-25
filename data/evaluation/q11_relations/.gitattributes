@@ -1,0 +1,6 @@
+fixtures/** -text whitespace=cr-at-eol,-trailing-space
+sources/** -text whitespace=cr-at-eol,-trailing-space
+m11d/inputs/** -text whitespace=cr-at-eol,-trailing-space
+manifest.json -text
+reference_gate.json -text
+results/** -text

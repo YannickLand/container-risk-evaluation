@@ -1,0 +1,50 @@
+x-base1: &base1
+  networks:
+    back:
+      aliases: ["api"]
+    ext:
+  user: "1000:1000"
+# note 17
+services:
+  web:
+    image: "nginx:1.27-alpine"
+    ports: [{target: 80, published: "80"}, {target: 443, published: "8443", host_ip: "127.0.0.1", protocol: "tcp"}]  # trailing note
+    networks:
+      front:
+      back:
+    cap_drop: &v2 ["ALL"]
+    # note 11
+    cap_add: ["NET_BIND_SERVICE"]  # trailing note
+    read_only: true
+  api:
+    <<: *base1
+    image: "alpine:3.20"
+    expose: ["8000"]
+  db:
+    image: "alpine:3.20"
+    user: "999:999"
+    networks:  # trailing note
+      back:
+    volumes: ["db:/var/lib/data", "/srv/backup:/backup:ro", "./conf:/conf"]
+    cap_drop: *v2
+  edge:
+    image: "alpine:3.20"
+    networks:
+      lan:
+    cap_add: ["NET_ADMIN", "NET_RAW"]
+    cap_drop: *v2
+networks:
+  front: {}  # trailing note
+  back:
+    internal: true
+  lan:
+    # note 5
+    driver: "macvlan"
+    # note 41
+    driver_opts:
+      parent: "eth0"
+  ext:
+    external: true
+    name: "shared-net"
+volumes:
+  db: {}

@@ -1,0 +1,8 @@
+services:
+  app:
+    image: alpine:3.20
+    configs: [data]
+configs:
+  data:
+    external: true
+    name: fixture-config

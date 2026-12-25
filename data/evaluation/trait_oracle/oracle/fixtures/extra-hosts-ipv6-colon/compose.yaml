@@ -1,0 +1,4 @@
+services:
+  app:
+    image: alpine:3.20
+    extra_hosts: ["example.test:::1"]

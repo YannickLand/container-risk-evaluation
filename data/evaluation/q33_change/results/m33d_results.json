@@ -1,0 +1,300 @@
+{
+ "parameters": {
+  "baseline_scenario": "csro:ImageSecurityFocusedScenario",
+  "impact": {
+   "impact": "csro:ResourceExhaustionDoS_ImageSecurityFocusedScenario",
+   "from": "csro:Critical",
+   "to": "csro:Disastrous"
+  },
+  "weight": {
+   "weight": "csro:ContainerPtraceProcessDiscovery_Exploitability_AUTH-1_Weight",
+   "value": "9.0",
+   "assumption": "csro:AUTH_1",
+   "technique": "csro:ContainerPtraceProcessDiscovery",
+   "old": "0.0"
+  },
+  "scenario": {
+   "scenario": "csro:MixedScenario",
+   "assumption": "IMG-1",
+   "state": "Satisfied",
+   "node": "csro:MixedScenario_IMG_1",
+   "ratings_change": false
+  }
+ },
+ "rows": [
+  {
+   "edit": "E1-impact-rating",
+   "kind": "an impact rating",
+   "components": "ontology source; ratings export query (the risk level is precomputed from likelihood and impact rating); tool code none; image or data directory",
+   "tool_exit": 0,
+   "tool_change": {
+    "records": [
+     [
+      "ContainerCgroupDoS",
+      "ResourceExhaustionDoS"
+     ]
+    ],
+    "parts": {
+     "impact rating": 1
+    },
+    "scenario_changed": false,
+    "states_changed": []
+   },
+   "calculator_change": {
+    "records": [
+     [
+      "ContainerCgroupDoS",
+      "ResourceExhaustionDoS"
+     ]
+    ],
+    "parts": {
+     "impact rating": 1,
+     "risk level": 1
+    },
+    "scenario_changed": false,
+    "states_changed": []
+   },
+   "tool_changed_records": 1,
+   "calculator_changed_records": 1,
+   "same_changed_set": true,
+   "tool_equals_calculator_after": false,
+   "scenario_equal": true,
+   "states_equal": true,
+   "records_total": 6
+  },
+  {
+   "edit": "E2-weight",
+   "kind": "an assumption weight",
+   "components": "ontology source; rule export; ratings export query (exploitability, exposure, likelihood, risk are precomputed); tool code none; image or data directory",
+   "tool_exit": 0,
+   "tool_change": {
+    "records": [
+     [
+      "ContainerPtraceProcessDiscovery",
+      "HostProcessInformationDisclosure"
+     ]
+    ],
+    "parts": {
+     "treatments": 1
+    },
+    "scenario_changed": false,
+    "states_changed": []
+   },
+   "calculator_change": {
+    "records": [
+     [
+      "ContainerPtraceProcessDiscovery",
+      "HostProcessInformationDisclosure"
+     ]
+    ],
+    "parts": {
+     "exploitability": 1,
+     "likelihood": 1,
+     "treatments": 1
+    },
+    "scenario_changed": false,
+    "states_changed": []
+   },
+   "tool_changed_records": 1,
+   "calculator_changed_records": 1,
+   "same_changed_set": true,
+   "tool_equals_calculator_after": false,
+   "scenario_equal": true,
+   "states_equal": true,
+   "records_total": 6
+  },
+  {
+   "edit": "E3-scenario-profile",
+   "kind": "a scenario assignment (one assumption state of a scenario profile)",
+   "components": "ontology source (scenario assignment); ratings export query (ratings of the scenario depend on its profile); tool code none; image or data directory",
+   "tool_exit": 0,
+   "tool_change": {
+    "records": [
+     [
+      "ContainerCgroupDoS",
+      "ResourceExhaustionDoS"
+     ],
+     [
+      "ContainerCgroupResourceHijacking",
+      "ComputeResourceTheft"
+     ],
+     [
+      "ContainerDataFromLocalSystem",
+      "HostSystemFilesExposed"
+     ],
+     [
+      "ContainerExploitPublicFacingApp",
+      "CompromisedContainerProcess"
+     ],
+     [
+      "ContainerPtraceInjection",
+      "HostProcessManipulation"
+     ]
+    ],
+    "parts": {
+     "exploitability": 5,
+     "likelihood": 5,
+     "risk level": 3,
+     "exposure": 2
+    },
+    "scenario_changed": true,
+    "states_changed": []
+   },
+   "calculator_change": {
+    "records": [
+     [
+      "ContainerCgroupDoS",
+      "ResourceExhaustionDoS"
+     ],
+     [
+      "ContainerCgroupResourceHijacking",
+      "ComputeResourceTheft"
+     ],
+     [
+      "ContainerDataFromLocalSystem",
+      "HostSystemFilesExposed"
+     ],
+     [
+      "ContainerExploitPublicFacingApp",
+      "CompromisedContainerProcess"
+     ],
+     [
+      "ContainerPtraceInjection",
+      "HostProcessManipulation"
+     ]
+    ],
+    "parts": {
+     "exploitability": 5,
+     "likelihood": 5,
+     "risk level": 3,
+     "exposure": 2
+    },
+    "scenario_changed": true,
+    "states_changed": []
+   },
+   "tool_changed_records": 5,
+   "calculator_changed_records": 5,
+   "same_changed_set": true,
+   "tool_equals_calculator_after": true,
+   "scenario_equal": true,
+   "states_equal": true,
+   "records_total": 6
+  },
+  {
+   "edit": "E4-new-technique",
+   "kind": "a new technique (clone of an existing one with its own trait requirement)",
+   "components": "ontology source (technique, actions, impacts, weights); both export queries; tool code none; image or data directory",
+   "tool_exit": 0,
+   "tool_change": {
+    "records": [
+     [
+      "ContainerPtraceProcessDiscoveryClone",
+      "HostProcessInformationDisclosure_ImageSecurityFocusedScenarioClone"
+     ]
+    ],
+    "parts": {
+     "action added or removed": 1
+    },
+    "scenario_changed": false,
+    "states_changed": []
+   },
+   "calculator_change": {
+    "records": [
+     [
+      "ContainerPtraceProcessDiscoveryClone",
+      "HostProcessInformationDisclosure_ImageSecurityFocusedScenarioClone"
+     ]
+    ],
+    "parts": {
+     "action added or removed": 1
+    },
+    "scenario_changed": false,
+    "states_changed": []
+   },
+   "tool_changed_records": 1,
+   "calculator_changed_records": 1,
+   "same_changed_set": true,
+   "tool_equals_calculator_after": true,
+   "scenario_equal": true,
+   "states_equal": true,
+   "records_total": 7
+  },
+  {
+   "edit": "E5a-verifier-existing-trait",
+   "kind": "a new detector from an existing trait (verifier link only)",
+   "components": "ontology source (verifier link); risk export; tool code none (the trait is already extracted); image or data directory",
+   "tool_exit": 0,
+   "tool_change": {
+    "records": [
+     [
+      "ContainerDataFromLocalSystem",
+      "HostSystemFilesExposed"
+     ]
+    ],
+    "parts": {
+     "treatments": 1
+    },
+    "scenario_changed": false,
+    "states_changed": [
+     "RTS-7"
+    ]
+   },
+   "calculator_change": {
+    "records": [
+     [
+      "ContainerDataFromLocalSystem",
+      "HostSystemFilesExposed"
+     ]
+    ],
+    "parts": {
+     "treatments": 1
+    },
+    "scenario_changed": false,
+    "states_changed": [
+     "RTS-7"
+    ]
+   },
+   "tool_changed_records": 1,
+   "calculator_changed_records": 1,
+   "same_changed_set": true,
+   "tool_equals_calculator_after": true,
+   "scenario_equal": true,
+   "states_equal": true,
+   "records_total": 6
+  },
+  {
+   "edit": "E5b-verifier-new-trait",
+   "kind": "a new detector from a new trait (verifier link and trait node)",
+   "components": "ontology source (verifier link and trait); risk export; tool code (trait extractor must emit the trait); image or data directory",
+   "tool_exit": 0,
+   "tool_change": {
+    "records": [],
+    "parts": {},
+    "scenario_changed": false,
+    "states_changed": []
+   },
+   "calculator_change": {
+    "records": [
+     [
+      "ContainerDataFromLocalSystem",
+      "HostSystemFilesExposed"
+     ]
+    ],
+    "parts": {
+     "treatments": 1
+    },
+    "scenario_changed": false,
+    "states_changed": [
+     "RTS-6"
+    ]
+   },
+   "tool_changed_records": 0,
+   "calculator_changed_records": 1,
+   "same_changed_set": false,
+   "tool_equals_calculator_after": false,
+   "scenario_equal": true,
+   "states_equal": false,
+   "records_total": 6
+  }
+ ]
+}

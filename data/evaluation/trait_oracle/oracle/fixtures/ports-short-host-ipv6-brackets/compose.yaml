@@ -1,0 +1,4 @@
+services:
+  app:
+    image: alpine:3.20
+    ports: ["[::1]:81:8080"]

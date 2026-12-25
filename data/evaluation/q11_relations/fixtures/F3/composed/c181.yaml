@@ -1,0 +1,24 @@
+services:
+  tool:
+    ipc: 'host'
+    volumes:
+      - '/:/host'
+      - '/var/run/docker.sock:/var/run/docker.sock'
+      - '/etc:/host_etc:ro'
+    pid: 'host'
+    cgroup: 'host'
+    sysctls:
+      net.core.somaxconn: '1024'
+    image: 'alpine:3.20'
+    privileged: true
+    uts: 'host'
+    cap_add:
+      - 'CAP_SYS_PTRACE'
+      - 'SYS_ADMIN'
+      - 'CAP_NET_ADMIN'
+      - 'CAP_net_bind_service'
+      - 'SYS_MODULE'
+    network_mode: 'host'
+    container_name: 'tool-ctr'
+    devices:
+      - '/dev/sda:/dev/xvda'

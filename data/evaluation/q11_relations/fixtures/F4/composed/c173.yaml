@@ -1,0 +1,46 @@
+x-base1: &base1
+  ports: ["127.0.0.1:8443:443/tcp", "80:80"]
+  cap_add: [neT_BInD_SErvIce]
+networks:
+  front: {}
+  back:
+    internal: true
+  lan:
+    driver: macvlan
+    driver_opts:
+      parent: eth0
+  ext:
+    external: true
+    name: shared-net
+volumes:
+  db: {}
+services:
+  edge:
+    networks:
+      lan:
+    cap_drop: [CAP_ALL]
+    image: "alpine:3.20"
+    cap_add: [net_RAW, NET_ADMIN]
+  api:
+    image: "alpine:3.20"
+    expose: ["8000"]
+    user: "1000:1000"
+    networks:
+      back:
+        aliases: [api]
+      ext:
+  web:
+    <<: *base1
+    networks:
+      front:
+      back:
+    read_only: true
+    image: "nginx:1.27-alpine"
+    cap_drop: [ALl]
+  db:
+    cap_drop: [CAP_all]
+    image: "alpine:3.20"
+    volumes: ["./conf:/conf", "db:/var/lib/data", "/srv/backup:/backup:ro"]
+    networks:
+      back:
+    user: "999:999"

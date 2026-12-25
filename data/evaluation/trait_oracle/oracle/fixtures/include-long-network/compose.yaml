@@ -1,0 +1,7 @@
+include:
+  - path: ./module.yaml
+    project_directory: ./module
+    env_file: ./module.env
+services:
+  baseline:
+    image: alpine:3.20

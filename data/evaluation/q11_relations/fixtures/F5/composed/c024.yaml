@@ -1,0 +1,61 @@
+# note 18
+volumes:
+  cache: {}
+services:
+  worker:
+    read_only: true  # trailing note
+    networks:
+      back:
+        aliases:
+        - worker
+    volumes:
+    - type: volume
+      source: cache
+      target: /cache  # trailing note
+    image: "alpine:3.20"
+    # note 87
+    restart: unless-stopped
+  app:  # trailing note
+    cap_add:
+    - SYS_PTRACE
+    image: "alpine:3.20"  # trailing note
+    volumes:
+    - type: bind
+      source: ./conf
+      target: /conf
+      read_only: true
+    - type: tmpfs  # trailing note
+      # note 76
+      target: /run
+    - type: bind  # trailing note
+      source: /srv/data
+      target: /data
+      read_only: true
+    - type: bind
+      source: /var/log/app
+      # note 75
+      target: /logs
+    # note 4
+    - type: volume
+      source: cache
+      target: /cache  # trailing note
+    # note 84
+    user: "1000:1000"  # trailing note
+    networks:
+      front:
+      back:
+    cap_drop:  # trailing note
+    # note 53
+    - ALL
+    ports:  # trailing note
+    - "127.0.0.1:5353:53/udp"
+    - "8080:80"
+    logging:
+      driver: json-file  # trailing note
+      options:
+        max-size: "10m"
+networks:
+  front: {}
+  back:
+    # note 39
+    internal: true

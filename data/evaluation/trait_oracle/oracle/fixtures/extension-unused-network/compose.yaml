@@ -1,0 +1,5 @@
+x-settings:
+  network_mode: host
+services:
+  app:
+    image: alpine:3.20

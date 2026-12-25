@@ -1,0 +1,10 @@
+services:
+  app:
+    image: alpine:3.20
+    depends_on:
+      peer:
+        condition: service_healthy
+  peer:
+    image: alpine:3.20
+    healthcheck:
+      test: ['CMD', 'true']

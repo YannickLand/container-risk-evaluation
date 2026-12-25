@@ -1,0 +1,584 @@
+{
+ "pilot_repository_share_with_derived_state": {
+  "Engineering-Research-and-Development/iotagent-opcua": 0.0,
+  "GersonMoeller/opcua-mqtt-gateway": 0.0,
+  "Gr33ndev/OpenAmpere": 1.0,
+  "HanJaemin-kr/node-red-contrib-vibration": 0.0,
+  "LGDiMaggio/predictive-maintenance-mcp": 0.0,
+  "Man-Rust/Thinkforge-Digital-Twin": 0.0,
+  "Navid-Moradimehr/Ravan": 0.0,
+  "Ntandolis431/iiot-testbed": 0.14285714285714285,
+  "OpenPowerShift/Sysconex": 1.0,
+  "Sparkz400/network-scope": 1.0,
+  "Veldkornet/ha-hyxi-cloud": 0.0,
+  "Zoel-Manchon/pyscan": 1.0,
+  "Zylcyl/mes-max": 0.0,
+  "amibhai/DARPAN": 0.25,
+  "com-pas/compas-sitipe-service": 0.0,
+  "ezhuk/bacnet-mcp": 0.0,
+  "feitasIoT/CRose": 0.08695652173913043,
+  "guilhem0908/usine40-cell-pipeline": 0.0,
+  "iot-solutions-ru/ispf": 0.1111111111111111,
+  "iplus-framework/iPlus": 0.0,
+  "lgustavopalmieri/microbroker-mqtt-edge": 0.0,
+  "lunasoft-llc/lunalink-examples": 0.0,
+  "martidu4/honey-ai": 0.6,
+  "mehmetemredereli9-glitch/FabrikaVerimlilik": 0.0,
+  "mskvarc/andromeda": 0.0,
+  "netbeheernederland/iec61850-websocket": 0.0625,
+  "nithya-prakash/FleetOps": 0.0,
+  "otfabric/iec61850-interop": 1.0,
+  "patdhlk/taktora": 0.0,
+  "quentinnippert/bacnet-simulator": 1.0,
+  "radikonreturn/manufacture-balance": 0.0,
+  "reductstore/reductstore": 0.0,
+  "referefref/Python-Honeypot-nx": 0.0,
+  "sagoo-cloud/sagooiot": 0.0,
+  "shrutej27/industrial-iot-data-pipeline": 0.0,
+  "silverlabs-dev/Silver-OPCUA-Toolkit": 0.0,
+  "smithaldon1/deltav-mcp": 1.0,
+  "suoten/EdgeLiteGateway-Go": 0.2857142857142857,
+  "suoten/IoT-ZTNA": 0.0,
+  "volkanalkilic/Proxus_MQTT_Bench": 0.0
+ },
+ "summaries": [
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 1257,
+     "unknown": 1257
+    },
+    "CIC": {
+     "states": 2514,
+     "unknown": 2514
+    },
+    "CRM": {
+     "states": 1676,
+     "unknown": 1676
+    },
+    "HIS": {
+     "states": 1257,
+     "unknown": 1257
+    },
+    "IMG": {
+     "states": 2514,
+     "unknown": 2514
+    },
+    "MON": {
+     "states": 3352,
+     "unknown": 3352
+    },
+    "NET": {
+     "states": 1676,
+     "unknown": 1257
+    },
+    "RTS": {
+     "states": 2933,
+     "unknown": 2909
+    },
+    "SCM": {
+     "states": 1676,
+     "unknown": 1676
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 403,
+     "Satisfied": 16
+    },
+    "RTS-1": {
+     "Satisfied": 3
+    },
+    "RTS-2": {
+     "Satisfied": 3
+    },
+    "RTS-3": {
+     "Dissatisfied": 4,
+     "Satisfied": 14
+    }
+   },
+   "services": 419,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 419,
+   "services_with_derived_state_beyond_default_network": 28,
+   "set": "Public corpus, held-out, headline sample",
+   "states": {
+    "Dissatisfied": 407,
+    "Satisfied": 36,
+    "Unknown": 18412
+   },
+   "unknown_per_service": {
+    "max": 44,
+    "median": 44,
+    "min": 42
+   },
+   "unknown_share": 0.9765049058605144
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 1311,
+     "unknown": 1311
+    },
+    "CIC": {
+     "states": 2622,
+     "unknown": 2622
+    },
+    "CRM": {
+     "states": 1748,
+     "unknown": 1748
+    },
+    "HIS": {
+     "states": 1311,
+     "unknown": 1311
+    },
+    "IMG": {
+     "states": 2622,
+     "unknown": 2622
+    },
+    "MON": {
+     "states": 3496,
+     "unknown": 3496
+    },
+    "NET": {
+     "states": 1748,
+     "unknown": 1311
+    },
+    "RTS": {
+     "states": 3059,
+     "unknown": 3031
+    },
+    "SCM": {
+     "states": 1748,
+     "unknown": 1748
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 415,
+     "Satisfied": 22
+    },
+    "RTS-1": {
+     "Satisfied": 7
+    },
+    "RTS-2": {
+     "Satisfied": 3
+    },
+    "RTS-3": {
+     "Dissatisfied": 4,
+     "Satisfied": 14
+    }
+   },
+   "services": 437,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 437,
+   "services_with_derived_state_beyond_default_network": 34,
+   "set": "Public corpus, held-out, all files",
+   "states": {
+    "Dissatisfied": 419,
+    "Satisfied": 46,
+    "Unknown": 19200
+   },
+   "unknown_per_service": {
+    "max": 44,
+    "median": 44,
+    "min": 42
+   },
+   "unknown_share": 0.9763539282990084
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 15,
+     "unknown": 15
+    },
+    "CIC": {
+     "states": 30,
+     "unknown": 30
+    },
+    "CRM": {
+     "states": 20,
+     "unknown": 20
+    },
+    "HIS": {
+     "states": 15,
+     "unknown": 15
+    },
+    "IMG": {
+     "states": 30,
+     "unknown": 30
+    },
+    "MON": {
+     "states": 40,
+     "unknown": 40
+    },
+    "NET": {
+     "states": 20,
+     "unknown": 15
+    },
+    "RTS": {
+     "states": 35,
+     "unknown": 25
+    },
+    "SCM": {
+     "states": 20,
+     "unknown": 20
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 3,
+     "Satisfied": 2
+    },
+    "RTS-1": {
+     "Satisfied": 3
+    },
+    "RTS-2": {
+     "Satisfied": 2
+    },
+    "RTS-3": {
+     "Dissatisfied": 1,
+     "Satisfied": 4
+    }
+   },
+   "services": 5,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 5,
+   "services_with_derived_state_beyond_default_network": 5,
+   "set": "Q1.1 base fixtures F1--F5",
+   "states": {
+    "Dissatisfied": 4,
+    "Satisfied": 11,
+    "Unknown": 210
+   },
+   "unknown_per_service": {
+    "max": 43,
+    "median": 42,
+    "min": 41
+   },
+   "unknown_share": 0.9333333333333333
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 1833,
+     "unknown": 1833
+    },
+    "CIC": {
+     "states": 3666,
+     "unknown": 3666
+    },
+    "CRM": {
+     "states": 2444,
+     "unknown": 2444
+    },
+    "HIS": {
+     "states": 1833,
+     "unknown": 1833
+    },
+    "IMG": {
+     "states": 3666,
+     "unknown": 3666
+    },
+    "MON": {
+     "states": 4888,
+     "unknown": 4888
+    },
+    "NET": {
+     "states": 2444,
+     "unknown": 1833
+    },
+    "RTS": {
+     "states": 4277,
+     "unknown": 4248
+    },
+    "SCM": {
+     "states": 2444,
+     "unknown": 2444
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 560,
+     "Satisfied": 51
+    },
+    "RTS-1": {
+     "Satisfied": 7
+    },
+    "RTS-2": {
+     "Satisfied": 2
+    },
+    "RTS-3": {
+     "Dissatisfied": 10,
+     "Satisfied": 10
+    }
+   },
+   "services": 611,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 611,
+   "services_with_derived_state_beyond_default_network": 77,
+   "set": "Trait-oracle fixtures (555 files)",
+   "states": {
+    "Dissatisfied": 570,
+    "Satisfied": 70,
+    "Unknown": 26855
+   },
+   "unknown_per_service": {
+    "max": 44,
+    "median": 44,
+    "min": 41
+   },
+   "unknown_share": 0.9767230405528278
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 3,
+     "unknown": 3
+    },
+    "CIC": {
+     "states": 6,
+     "unknown": 6
+    },
+    "CRM": {
+     "states": 4,
+     "unknown": 4
+    },
+    "HIS": {
+     "states": 3,
+     "unknown": 3
+    },
+    "IMG": {
+     "states": 6,
+     "unknown": 6
+    },
+    "MON": {
+     "states": 8,
+     "unknown": 8
+    },
+    "NET": {
+     "states": 4,
+     "unknown": 3
+    },
+    "RTS": {
+     "states": 7,
+     "unknown": 5
+    },
+    "SCM": {
+     "states": 4,
+     "unknown": 4
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 1
+    },
+    "RTS-1": {
+     "Satisfied": 1
+    },
+    "RTS-3": {
+     "Satisfied": 1
+    }
+   },
+   "services": 1,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 1,
+   "services_with_derived_state_beyond_default_network": 1,
+   "set": "Chapter 5 example, Compose only, no overrides",
+   "states": {
+    "Dissatisfied": 1,
+    "Satisfied": 2,
+    "Unknown": 42
+   },
+   "unknown_per_service": {
+    "max": 42,
+    "median": 42,
+    "min": 42
+   },
+   "unknown_share": 0.9333333333333333
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 3,
+     "unknown": 3
+    },
+    "CIC": {
+     "states": 6,
+     "unknown": 6
+    },
+    "CRM": {
+     "states": 4,
+     "unknown": 4
+    },
+    "HIS": {
+     "states": 3,
+     "unknown": 3
+    },
+    "IMG": {
+     "states": 6,
+     "unknown": 6
+    },
+    "MON": {
+     "states": 8,
+     "unknown": 8
+    },
+    "NET": {
+     "states": 4,
+     "unknown": 3
+    },
+    "RTS": {
+     "states": 7,
+     "unknown": 5
+    },
+    "SCM": {
+     "states": 4,
+     "unknown": 4
+    }
+   },
+   "derived_assumptions": {
+    "NET-1": {
+     "Dissatisfied": 1
+    },
+    "RTS-1": {
+     "Satisfied": 1
+    },
+    "RTS-3": {
+     "Satisfied": 1
+    }
+   },
+   "services": 1,
+   "services_below_41_unknown": 0,
+   "services_with_derived_state": 1,
+   "services_with_derived_state_beyond_default_network": 1,
+   "set": "Chapter 5 example, Compose and Dockerfile, no overrides",
+   "states": {
+    "Dissatisfied": 1,
+    "Satisfied": 2,
+    "Unknown": 42
+   },
+   "unknown_per_service": {
+    "max": 42,
+    "median": 42,
+    "min": 42
+   },
+   "unknown_share": 0.9333333333333333
+  },
+  {
+   "assumptions": 45,
+   "by_category": {
+    "AUTH": {
+     "states": 3,
+     "unknown": 3
+    },
+    "CIC": {
+     "states": 6,
+     "unknown": 0
+    },
+    "CRM": {
+     "states": 4,
+     "unknown": 4
+    },
+    "HIS": {
+     "states": 3,
+     "unknown": 3
+    },
+    "IMG": {
+     "states": 6,
+     "unknown": 0
+    },
+    "MON": {
+     "states": 8,
+     "unknown": 8
+    },
+    "NET": {
+     "states": 4,
+     "unknown": 2
+    },
+    "RTS": {
+     "states": 7,
+     "unknown": 4
+    },
+    "SCM": {
+     "states": 4,
+     "unknown": 4
+    }
+   },
+   "derived_assumptions": {
+    "CIC-1": {
+     "Satisfied": 1
+    },
+    "CIC-2": {
+     "Satisfied": 1
+    },
+    "CIC-3": {
+     "Satisfied": 1
+    },
+    "CIC-4": {
+     "Satisfied": 1
+    },
+    "CIC-5": {
+     "Dissatisfied": 1
+    },
+    "CIC-6": {
+     "Satisfied": 1
+    },
+    "IMG-1": {
+     "Satisfied": 1
+    },
+    "IMG-2": {
+     "Satisfied": 1
+    },
+    "IMG-3": {
+     "Satisfied": 1
+    },
+    "IMG-4": {
+     "Satisfied": 1
+    },
+    "IMG-5": {
+     "Satisfied": 1
+    },
+    "IMG-6": {
+     "Satisfied": 1
+    },
+    "NET-1": {
+     "Dissatisfied": 1
+    },
+    "NET-2": {
+     "Dissatisfied": 1
+    },
+    "RTS-1": {
+     "Satisfied": 1
+    },
+    "RTS-3": {
+     "Satisfied": 1
+    },
+    "RTS-4": {
+     "Dissatisfied": 1
+    }
+   },
+   "services": 1,
+   "services_below_41_unknown": 1,
+   "services_with_derived_state": 1,
+   "services_with_derived_state_beyond_default_network": 1,
+   "set": "Chapter 5 example, with its overrides",
+   "states": {
+    "Dissatisfied": 4,
+    "Satisfied": 13,
+    "Unknown": 28
+   },
+   "unknown_per_service": {
+    "max": 28,
+    "median": 28,
+    "min": 28
+   },
+   "unknown_share": 0.6222222222222222
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+---
+version: "3.9"
+services:
+    tool:
+        image: "alpine:3.20"
+        volumes:
+            - "/etc:/host_etc:ro"
+            - "/var/run/docker.sock:/var/run/docker.sock"
+            - "/:/host"
+        privileged: true
+        uts: host
+        network_mode: host
+        cap_add:
+            - net_admin
+            - NEt_bIND_SeRVIce
+            - CAP_sys_module
+            - sys_admin
+            - SYS_PTRACE
+        devices:
+            - "/dev/sda:/dev/xvda"
+        sysctls:
+            net.core.somaxconn: "1024"
+        pid: host
+        cgroup: host
+        ipc: host
+        stop_grace_period: "20s"

@@ -1,0 +1,271 @@
+x-base1: &base1
+    hostname: 'scada'
+    environment:
+        - 'PYTHONUNBUFFERED=1'
+        - 'MASTER_PLC_IP=172.25.0.10'
+        - 'MASTER_PLC_PORT=502'
+        - 'LOG_LEVEL=INFO'
+    networks:
+        dmz-network:
+            ipv4_address: '172.27.0.20'
+        ot-network:
+            ipv4_address: '172.25.0.20'
+networks:
+    ot-network:
+        driver: 'bridge'
+        ipam:
+            config:
+                -   subnet: '172.25.0.0/16'
+    dmz-network:
+        driver: 'bridge'
+        ipam:
+            config:
+                -   subnet: '172.27.0.0/16'
+    it-network:
+        driver: 'bridge'
+        ipam:
+            config:
+                -   subnet: '172.26.0.0/16'
+volumes:
+    master-plc-data:
+    slave-plc-1-data:
+    slave-plc-2-data:
+    slave-plc-3-data:
+    scada-data:
+    elasticsearch-data:
+    zeek-logs:
+    collector-logs:
+services:
+    slave-plc-1:
+        volumes:
+            - './slave-plc:/app'
+            - './slave-plc/config:/app/config'
+            - 'slave-plc-1-data:/data'
+        networks:
+            ot-network:
+                ipv4_address: '172.25.1.10'
+        healthcheck:
+            test:
+                - 'CMD'
+                - 'true'
+            interval: '30s'
+        ports:
+            - '5021:502'
+        environment:
+            - 'PYTHONUNBUFFERED=1'
+            - 'PLC_ROLE=slave'
+            - 'SLAVE_ID=1'
+            - 'SEGMENT_NAME=North'
+            - 'LISTEN_PORT=502'
+            - 'MASTER_IP=172.25.0.10'
+            - 'MASTER_PORT=502'
+            - 'LOG_LEVEL=INFO'
+        restart: 'unless-stopped'
+        depends_on: &v2
+            - 'master-plc'
+        build:
+            context: './slave-plc'
+            dockerfile: 'Dockerfile'
+        container_name: 'railroad-slave-plc-1'
+        hostname: 'slave-plc-1'
+    collector:
+        volumes:
+            - 'collector-logs:/logs'
+            - './monitoring:/app'
+        container_name: 'railroad-collector'
+        hostname: 'collector'
+        environment:
+            - 'PYTHONUNBUFFERED=1'
+            - 'SYSLOG_PORT=514'
+            - 'LISTEN_IP=0.0.0.0'
+        ports:
+            - '5000:5000/tcp'
+            - '514:514/udp'
+        networks:
+            ot-network:
+                ipv4_address: '172.25.0.40'
+        build:
+            context: './monitoring'
+            dockerfile: 'Dockerfile.collector'
+    slave-plc-2:
+        hostname: 'slave-plc-2'
+        networks:
+            ot-network:
+                ipv4_address: '172.25.2.10'
+        labels:
+            org.example.note: 'stability-check'
+        ports:
+            - '5022:502'
+        container_name: 'railroad-slave-plc-2'
+        environment:
+            - 'PYTHONUNBUFFERED=1'
+            - 'PLC_ROLE=slave'
+            - 'SLAVE_ID=2'
+            - 'SEGMENT_NAME=Central'
+            - 'LISTEN_PORT=502'
+            - 'MASTER_IP=172.25.0.10'
+            - 'MASTER_PORT=502'
+            - 'LOG_LEVEL=INFO'
+        restart: 'unless-stopped'
+        volumes:
+            - 'slave-plc-2-data:/data'
+            - './slave-plc:/app'
+            - './slave-plc/config:/app/config'
+        depends_on: *v2
+        build:
+            context: './slave-plc'
+            dockerfile: 'Dockerfile'
+    master-plc:
+        restart: 'unless-stopped'
+        hostname: 'master-plc'
+        healthcheck:
+            test:
+                - 'CMD'
+                - 'curl'
+                - '-f'
+                - 'http://localhost:8080/health'
+            interval: '30s'
+            timeout: '10s'
+            retries: 3
+        ports:
+            - '5020:502'
+        build:
+            context: './master-plc'
+            dockerfile: 'Dockerfile'
+        container_name: 'railroad-master-plc'
+        volumes:
+            - 'master-plc-data:/data'
+            - './master-plc:/app'
+        networks:
+            ot-network:
+                ipv4_address: '172.25.0.10'
+        environment:
+            - 'PYTHONUNBUFFERED=1'
+            - 'PLC_ROLE=master'
+            - 'LISTEN_IP=0.0.0.0'
+            - 'LISTEN_PORT=502'
+            - 'LOG_LEVEL=INFO'
+    logstash:
+        image: 'docker.elastic.co/logstash/logstash:8.0.0'
+        depends_on: &v3
+            - 'elasticsearch'
+        networks:
+            ot-network:
+                ipv4_address: '172.25.0.52'
+        hostname: 'logstash'
+        ports:
+            - '5000:5000/tcp'
+            - '5001:5001/udp'
+            - '9600:9600'
+        container_name: 'railroad-logstash'
+        environment:
+            - 'ELASTICSEARCH_HOSTS=elasticsearch:9200'
+        volumes:
+            - './monitoring/logstash.conf:/usr/share/logstash/pipeline/logstash.conf'
+        restart: 'unless-stopped'
+    elasticsearch:
+        hostname: 'elasticsearch'
+        volumes:
+            - 'elasticsearch-data:/usr/share/elasticsearch/data'
+            - './monitoring/elasticsearch.yml:/usr/share/elasticsearch/config/elasticsearch.yml'
+        healthcheck:
+            test: 'curl -s http://localhost:9200 >/dev/null || exit 1'
+            interval: '30s'
+            timeout: '10s'
+            retries: 5
+        restart: 'unless-stopped'
+        image: 'docker.elastic.co/elasticsearch/elasticsearch:8.0.0'
+        environment:
+            - 'discovery.type=single-node'
+            - 'xpack.security.enabled=false'
+            - 'ES_JAVA_OPTS=-Xms512m -Xmx512m'
+        ports:
+            - '9200:9200'
+            - '9300:9300'
+        container_name: 'railroad-elasticsearch'
+        networks:
+            ot-network:
+                ipv4_address: '172.25.0.50'
+    kibana:
+        container_name: 'railroad-kibana'
+        restart: 'unless-stopped'
+        depends_on: *v3
+        environment:
+            - 'ELASTICSEARCH_HOSTS=http://elasticsearch:9200'
+            - 'ELASTICSEARCH_USERNAME=elastic'
+            - 'ELASTICSEARCH_PASSWORD=changeme'
+        networks:
+            ot-network:
+                ipv4_address: '172.25.0.51'
+        ports:
+            - '5601:5601'
+        image: 'docker.elastic.co/kibana/kibana:8.0.0'
+        hostname: 'kibana'
+    scada:
+        <<: *base1
+        ports:
+            - '8080:8080'
+        container_name: 'railroad-scada'
+        healthcheck:
+            test:
+                - 'CMD'
+                - 'curl'
+                - '-f'
+                - 'http://localhost:8080/health'
+            interval: '30s'
+            timeout: '10s'
+            retries: 3
+        volumes:
+            - 'scada-data:/data'
+            - './scada:/app'
+        depends_on: *v2
+        restart: 'unless-stopped'
+        build:
+            context: './scada'
+            dockerfile: 'Dockerfile'
+    slave-plc-3:
+        depends_on: *v2
+        volumes:
+            - './slave-plc/config:/app/config'
+            - 'slave-plc-3-data:/data'
+            - './slave-plc:/app'
+        build:
+            context: './slave-plc'
+            dockerfile: 'Dockerfile'
+        restart: 'unless-stopped'
+        environment:
+            - 'PYTHONUNBUFFERED=1'
+            - 'PLC_ROLE=slave'
+            - 'SLAVE_ID=3'
+            - 'SEGMENT_NAME=South'
+            - 'LISTEN_PORT=502'
+            - 'MASTER_IP=172.25.0.10'
+            - 'MASTER_PORT=502'
+            - 'LOG_LEVEL=INFO'
+        healthcheck:
+            test:
+                - 'CMD'
+                - 'true'
+            interval: '30s'
+        hostname: 'slave-plc-3'
+        container_name: 'railroad-slave-plc-3'
+        ports:
+            - '5023:502'
+        networks:
+            ot-network:
+                ipv4_address: '172.25.3.10'
+    zeek:
+        hostname: 'zeek'
+        container_name: 'railroad-zeek'
+        environment:
+            - 'ZEEK_INSTALL_DIR=/opt/zeek'
+        volumes:
+            - 'zeek-logs:/zeek/logs'
+            - './monitoring/zeek-rules.sig:/opt/zeek/etc/site.sig'
+        ports:
+            - '5901:5901'
+        restart: 'unless-stopped'
+        networks:
+            ot-network:
+                ipv4_address: '172.25.0.30'
+        image: 'zeek/zeek:latest'

@@ -1,0 +1,28 @@
+# note 91
+x-base1: &base1
+    cap_add:
+        - 'CAP_sys_ptrace'
+    ports:
+        -   target: 3000
+            # note 1
+            published: '3000'
+            protocol: 'tcp'
+    # note 25
+    cgroup: 'host'
+version: '3.8'
+services:
+    analyzer:
+        <<: *base1
+        image: 'analyzer:latest'  # trailing note
+        user: '1001:1001'
+        pid: 'host'
+        cap_drop:
+            - 'ALL'  # trailing note
+        # note 93
+        networks:
+            - 'reverse-proxy'
+        volumes:
+            - '/var:/host-var'
+networks:
+    reverse-proxy:
+        external: true

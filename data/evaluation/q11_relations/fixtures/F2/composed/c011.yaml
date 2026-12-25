@@ -1,0 +1,24 @@
+x-base1: &base1
+  networks:
+    backend:
+  read_only: true
+  container_name: 'app-ctr'
+version: '3.9'  # trailing note
+services:  # trailing note
+  # note 54
+  app:
+    # note 47
+    <<: *base1
+    image: 'alpine:3.20'
+    user: '10001:10001'  # trailing note
+    cap_drop: ['ALL']
+    # note 37
+    security_opt: ['no-new-privileges:true']
+    expose: ['8080']
+    tmpfs: ['/tmp']
+    volumes: ['data:/data']  # trailing note
+networks:
+  backend:
+    internal: true  # trailing note
+volumes:
+  data: {}

@@ -1,0 +1,52 @@
+x-base1: &base1
+  user: "1000:1000"
+  cap_add:
+  - SYS_PTRACE
+  ports:
+  - target: 80
+    published: "8080"
+    protocol: tcp
+    mode: ingress
+  - target: 53
+    published: "5353"
+    host_ip: "127.0.0.1"
+    protocol: udp
+version: "3.8"
+services:
+  app:
+    <<: *base1
+    image: "alpine:3.20"
+    volumes:
+    - "/srv/data:/data:ro"
+    - "/var/log/app:/logs"
+    - type: bind
+      source: ./conf
+      target: /conf
+      read_only: true
+    - type: volume
+      source: cache
+      target: /cache
+    - type: tmpfs
+      target: /run
+    networks:
+    - front
+    - back
+    cap_drop:
+    - ALL
+  worker:
+    image: "alpine:3.20"
+    networks:
+      back:
+        aliases:
+        - worker
+    volumes:
+    - type: volume
+      source: cache
+      target: /cache
+    read_only: true
+networks:
+  front: {}
+  back:
+    internal: true
+volumes:
+  cache: {}

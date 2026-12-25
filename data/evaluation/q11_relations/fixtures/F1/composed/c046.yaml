@@ -1,0 +1,24 @@
+services:
+  analyzer:
+    cap_drop:
+      - 'ALL'
+    pid: 'host'
+    user: '1001:1001'
+    ports:
+      - target: 3000
+        published: '3000'
+        protocol: 'tcp'
+    volumes:
+      - type: 'bind'
+        source: '/var'
+        target: '/host-var'
+    cgroup: 'host'
+    cap_add:
+      - 'SYS_PTRACE'
+    networks:
+      - 'reverse-proxy'
+    image: 'analyzer:latest'
+version: '3.8'
+networks:
+  reverse-proxy:
+    external: true

@@ -1,0 +1,23 @@
+x-base1: &base1
+  cgroup: host
+  pid: host
+services:
+  analyzer:
+    <<: *base1
+    image: "analyzer:latest"
+    user: "1001:1001"
+    ports:
+    - target: 3000
+      published: "3000"
+      protocol: tcp
+    cap_drop:
+    - CAP_all
+    cap_add:
+    - sys_pTrAcE
+    networks:
+    - reverse-proxy
+    volumes:
+    - "/var:/host-var"
+networks:
+  reverse-proxy:
+    external: true

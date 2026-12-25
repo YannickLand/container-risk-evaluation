@@ -1,0 +1,25 @@
+networks:
+    reverse-proxy:
+        external: true
+services:
+    analyzer:
+        cap_drop:
+        - "ALL"  # trailing note
+        networks:
+        - "reverse-proxy"  # trailing note
+        ports:  # trailing note
+        - "3000:3000"
+        # note 48
+        image: "analyzer:latest"
+        cgroup: "host"
+        # note 68
+        pid: "host"
+        cap_add:
+        - "CAP_sys_ptrace"
+        user: "1001:1001"
+        # note 5
+        volumes:
+        -   type: "bind"
+            # note 68
+            source: "/var"
+            target: "/host-var"

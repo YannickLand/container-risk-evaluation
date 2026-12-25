@@ -1,0 +1,8 @@
+services:
+  app:
+    image: alpine:3.20
+    network_mode: container:fixture-donor
+  peer:
+    image: alpine:3.20
+    container_name: fixture-donor
+    network_mode: none

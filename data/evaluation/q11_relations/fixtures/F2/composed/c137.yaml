@@ -1,0 +1,27 @@
+x-base1: &base1
+  cap_drop:
+  - ALL
+  volumes:
+  - "data:/data"
+  networks:
+  - backend
+volumes:
+  data: {}
+version: "3.8"
+networks:
+  backend:
+    internal: true
+services:
+  app:
+    <<: *base1
+    expose:
+    - "8080"
+    tmpfs:
+    - /tmp
+    image: "alpine:3.20"
+    security_opt:
+    - "no-new-privileges:true"
+    user: "10001:10001"
+    read_only: true
+    labels:
+      org.example.note: stability-check

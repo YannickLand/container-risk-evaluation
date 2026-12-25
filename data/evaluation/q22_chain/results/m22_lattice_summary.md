@@ -1,0 +1,3 @@
+# M2.2c List Size Over the Lattice (Calculator)
+
+F1 traits (cap_add_CAP_SYS_PTRACE, cap_drop_all, external_network, host_cgroup, host_pid, non-root_user, privileged_host_volume, unprivileged_port) with each of the 19683 category-level postures as deployment states and the scenario matched by the calculator. Treatments per action (deduplicated over the action's impacts): min 0, median 23.0, mean 22.4, max 37 over 118098 actions. Treatments per service (deduplicated over actions): min 0, median 30, mean 30.0, max 45. All-Unknown posture (prunes nothing): per-action sizes [26, 32, 34, 36, 37, 37].

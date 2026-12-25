@@ -1,0 +1,13 @@
+services:
+  app:
+    image: alpine:3.20
+    volumes:
+      - type: bind
+        source: /etc
+        target: /mnt/fixture
+        read_only: true
+        consistency: consistent
+        bind:
+          propagation: rprivate
+          create_host_path: false
+          selinux: z

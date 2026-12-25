@@ -1,0 +1,18 @@
+version: '3.9'
+services:
+    tool:
+        cgroup: 'host'
+        privileged: true
+        sysctls:
+            net.core.somaxconn: '1024'
+        pid: 'host'
+        # note 15
+        cap_add: ['CAP_sys_module', 'net_binD_seRViCe', 'neT_admIn', 'SYS_ADMIN', 'CAP_sys_ptrace']
+        ipc: 'host'
+        # note 11
+        uts: 'host'
+        image: 'alpine:3.20'
+        devices: ['/dev/sda:/dev/xvda']
+        network_mode: 'host'  # trailing note
+        volumes: ['/etc:/host_etc:ro', '/var/run/docker.sock:/var/run/docker.sock', '/:/host']
+        stop_grace_period: '20s'

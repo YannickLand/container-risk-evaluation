@@ -1,0 +1,12 @@
+services:
+  case9:
+    image: alpine:3.20
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_ADMIN
+    read_only: true
+    pid: host
+    network_mode: none
+    ports:
+      - "80:80"

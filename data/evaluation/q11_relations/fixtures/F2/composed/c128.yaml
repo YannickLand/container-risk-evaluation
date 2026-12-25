@@ -1,0 +1,23 @@
+services:
+  app:
+    user: "10001:10001"
+    read_only: true
+    volumes: ["data:/data"]
+    image: "alpine:3.20"
+    security_opt: ["no-new-privileges:true"]  # trailing note
+    expose: ["8080"]
+    cap_drop: [ALL]
+    tmpfs: [/tmp]
+    networks: [backend]
+    logging:
+      # note 98
+      driver: json-file
+      options:  # trailing note
+        max-size: "10m"
+networks:
+  backend:
+    internal: true
+version: "3"
+# note 65
+volumes:
+  data: {}

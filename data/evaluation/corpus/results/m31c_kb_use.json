@@ -1,0 +1,35 @@
+{
+ "emitted": [
+  "dockerfile_add_vs_copy",
+  "dockerfile_analyzed",
+  "dockerfile_apk_cache",
+  "dockerfile_apt_cleanup",
+  "dockerfile_invalid_base_image",
+  "dockerfile_invalid_port",
+  "dockerfile_json_cmd_format",
+  "dockerfile_latest_tag",
+  "dockerfile_maintainer_deprecated",
+  "dockerfile_no_findings",
+  "dockerfile_pipefail_missing",
+  "dockerfile_recommended_packages",
+  "dockerfile_root_user",
+  "dockerfile_sudo_usage",
+  "dockerfile_unpinned_packages",
+  "dockerfile_unquoted_variable",
+  "dockerfile_unsafe_word_splitting",
+  "dockerfile_untagged_image",
+  "dockerfile_upgrade_packages",
+  "dockerfile_wget_curl_both"
+ ],
+ "used": [
+  "dockerfile_no_findings"
+ ],
+ "referenced": [
+  "dockerfile_analyzed",
+  "dockerfile_no_findings"
+ ],
+ "kb_dockerfile_traits": [
+  "dockerfile_analyzed",
+  "dockerfile_no_findings"
+ ]
+}

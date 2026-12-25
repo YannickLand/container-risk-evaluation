@@ -1,0 +1,23 @@
+networks:
+  backend:
+    internal: true
+volumes:
+  data: {}
+services:
+  app:
+    container_name: app-ctr
+    image: "alpine:3.20"
+    networks:
+      backend:
+    expose:
+    - "8080"
+    user: "10001:10001"
+    read_only: true
+    volumes:
+    - "data:/data"
+    security_opt:
+    - "no-new-privileges:true"
+    cap_drop:
+    - CAP_all
+    tmpfs:
+    - /tmp

@@ -1,0 +1,27 @@
+# note 37
+services:
+    tool:
+        devices:  # trailing note
+            - "/dev/sda:/dev/xvda"
+        ipc: host
+        image: "alpine:3.20"
+        sysctls:  # trailing note
+            net.core.somaxconn: "1024"
+        privileged: true
+        cap_add:  # trailing note
+            - NET_ADMIN
+            # note 98
+            - CAP_NEt_BINd_SERvicE  # trailing note
+            - sys_ptrace
+            - CAP_sys_Module
+            - CAP_SYS_ADMIN
+        volumes:
+            - "/etc:/host_etc:ro"
+            - "/:/host"
+            - "/var/run/docker.sock:/var/run/docker.sock"
+        uts: host
+        cgroup: host
+        pid: host
+        network_mode: host
+        # note 43
+        container_name: tool-ctr

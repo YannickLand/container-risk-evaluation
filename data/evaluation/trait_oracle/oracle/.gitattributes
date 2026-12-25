@@ -1,0 +1,3 @@
+fixtures/** -text
+expected_traits.json -text
+reference_status.json -text

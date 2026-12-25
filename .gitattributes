@@ -1,0 +1,2 @@
+* -text whitespace=cr-at-eol
+data/evaluation/trait_oracle/reference_docs/** -text whitespace=cr-at-eol,-trailing-space

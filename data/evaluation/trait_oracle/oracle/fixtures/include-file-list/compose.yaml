@@ -1,0 +1,6 @@
+include:
+  - path: [base.yaml, override.yaml]
+    env_file: [first.env, second.env]
+services:
+  baseline:
+    image: alpine:3.20

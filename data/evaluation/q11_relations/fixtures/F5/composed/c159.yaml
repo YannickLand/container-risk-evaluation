@@ -1,0 +1,54 @@
+volumes:
+  cache: {}
+services:
+  worker:
+    networks:
+      back:
+        aliases:
+          - 'worker'
+    volumes:
+      - type: 'volume'
+        source: 'cache'
+        target: '/cache'
+    read_only: true
+    image: 'alpine:3.20'
+  app:
+    cap_drop:
+      - 'CAP_ALL'
+    volumes:
+      - type: 'bind'
+        source: '/srv/data'
+        target: '/data'
+        read_only: true
+      - type: 'bind'
+        source: '/var/log/app'
+        target: '/logs'
+      - type: 'volume'
+        source: 'cache'
+        target: '/cache'
+      - type: 'bind'
+        source: './conf'
+        target: '/conf'
+        read_only: true
+      - type: 'tmpfs'
+        target: '/run'
+    ports:
+      - target: 80
+        published: '8080'
+        protocol: 'tcp'
+        mode: 'ingress'
+      - target: 53
+        published: '5353'
+        host_ip: '127.0.0.1'
+        protocol: 'udp'
+    cap_add:
+      - 'sys_ptrace'
+    networks:
+      - 'front'
+      - 'back'
+    user: '1000:1000'
+    image: 'alpine:3.20'
+networks:
+  front: {}
+  back:
+    internal: true

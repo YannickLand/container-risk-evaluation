@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these artefacts, please cite them together with the thesis."
+title: "Container Risk Evaluation Artefacts"
+type: dataset
+authors:
+  - family-names: Landeck
+    given-names: Yannick
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-24"
+repository-code: "https://github.com/YannickLand/container-risk-evaluation"

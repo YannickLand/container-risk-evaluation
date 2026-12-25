@@ -1,0 +1,56 @@
+services:
+  app:
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+    image: "alpine:3.20"
+    user: "1000:1000"
+    cap_add:
+    - SyS_pTRACE
+    cap_drop:
+    - all
+    networks:
+      front:
+      back:
+    ports:
+    - "8080:80"
+    - "127.0.0.1:5353:53/udp"
+    volumes:
+    - type: bind
+      source: /var/log/app
+      target: /logs
+    - type: bind
+      source: ./conf
+      target: /conf
+      read_only: true
+    - type: bind
+      source: /srv/data
+      target: /data
+      read_only: true
+    - type: tmpfs
+      target: /run
+    - type: volume
+      source: cache
+      target: /cache
+  worker:
+    volumes:
+    - type: volume
+      source: cache
+      target: /cache
+    image: "alpine:3.20"
+    read_only: true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+    networks:
+      back:
+        aliases:
+        - worker
+networks:
+  front: {}
+  back:
+    internal: true
+volumes:
+  cache: {}

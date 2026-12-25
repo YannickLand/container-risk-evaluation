@@ -1,0 +1,30 @@
+x-base1: &base1
+  cap_add:
+  - sys_ptrace  # trailing note
+  - CAP_net_admin
+  - CAP_sys_admin
+  - SYS_MODULE
+  - CAP_neT_Bind_SERViCE  # trailing note
+  privileged: true  # trailing note
+  volumes:
+  - "/etc:/host_etc:ro"  # trailing note
+  - "/:/host"  # trailing note
+  - "/var/run/docker.sock:/var/run/docker.sock"
+services:
+  tool:
+    <<: *base1
+    pid: host
+    image: "alpine:3.20"
+    uts: host
+    cgroup: host
+    devices:
+    - "/dev/sda:/dev/xvda"
+    sysctls:
+      net.core.somaxconn: "1024"  # trailing note
+    ipc: host
+    healthcheck:
+      test:
+      - CMD
+      - "true"
+      interval: "30s"
+    network_mode: host

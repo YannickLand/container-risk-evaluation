@@ -1,0 +1,23 @@
+services:
+  tool:
+    volumes:
+    - "/var/run/docker.sock:/var/run/docker.sock"
+    - "/etc:/host_etc:ro"
+    - "/:/host"
+    cgroup: host
+    image: "alpine:3.20"
+    devices:
+    - "/dev/sda:/dev/xvda"
+    pid: host
+    sysctls:
+      net.core.somaxconn: "1024"
+    cap_add:
+    - SYS_MODULE
+    - NET_BIND_SERVICE
+    - NET_ADMIN
+    - SYS_PTRACE
+    - SYS_ADMIN
+    privileged: true
+    uts: host
+    network_mode: host
+    ipc: host

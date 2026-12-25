@@ -1,0 +1,20 @@
+services:
+  app:
+    tmpfs: [/tmp]
+    # note 85
+    user: "10001:10001"
+    security_opt: ["no-new-privileges:true"]
+    expose: ["8080"]
+    image: "alpine:3.20"
+    networks:  # trailing note
+      backend:
+    read_only: true
+    cap_drop: [ALL]
+    volumes: ["data:/data"]
+    labels:
+      org.example.note: stability-check
+networks:
+  backend:
+    internal: true
+volumes:
+  data: {}

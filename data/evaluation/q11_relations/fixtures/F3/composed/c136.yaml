@@ -1,0 +1,33 @@
+x-base1: &base1
+  cgroup: host
+  uts: host
+  network_mode: host
+services:
+  tool:
+    <<: *base1
+    image: "alpine:3.20"
+    privileged: true
+    pid: host
+    ipc: host
+    cap_add:
+    - sys_AdMIN
+    - CAP_Sys_ptRACE
+    - NET_ADMIN
+    - SYS_MODULE
+    - CAP_NEt_BIND_sERvicE
+    devices:
+    - "/dev/sda:/dev/xvda"
+    volumes:
+    - type: bind
+      source: /
+      target: /host
+    - type: bind
+      source: /var/run/docker.sock
+      target: /var/run/docker.sock
+    - type: bind
+      source: /etc
+      target: /host_etc
+      read_only: true
+    sysctls:
+      net.core.somaxconn: "1024"
+    container_name: tool-ctr

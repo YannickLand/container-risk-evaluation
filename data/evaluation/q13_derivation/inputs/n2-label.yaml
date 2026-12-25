@@ -1,0 +1,5 @@
+services:
+  app:
+    image: alpine:3.20
+    labels:
+      firewall: host-level

@@ -1,0 +1,6 @@
+services:
+  app:
+    image: alpine:3.20
+    depends_on: [peer]
+  peer:
+    image: alpine:3.20

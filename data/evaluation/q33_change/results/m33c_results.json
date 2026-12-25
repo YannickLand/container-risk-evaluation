@@ -1,0 +1,43 @@
+{
+ "Setting change (class C pairs of the trait oracle)": {
+  "pairs": 15,
+  "global": 2,
+  "components": {
+   "traits": 15,
+   "attack action set": 7,
+   "assumption states": 7,
+   "matched scenario": 2,
+   "ratings": 2,
+   "treatments": 2
+  },
+  "local_identical_ratings": 11,
+  "local_identical_records": 11,
+  "local_common": 11
+ },
+ "Assumption-state change (Q2.1 tool sample pairs)": {
+  "pairs": 3300,
+  "global": 208,
+  "components": {
+   "assumption states": 3300,
+   "treatments": 3300,
+   "matched scenario": 208,
+   "ratings": 208
+  },
+  "local_identical_ratings": 18552,
+  "local_identical_records": 4606,
+  "local_common": 18552
+ },
+ "Scenario-level input (22 scenario profiles against all-Unknown)": {
+  "pairs": 22,
+  "global": 21,
+  "components": {
+   "assumption states": 22,
+   "matched scenario": 21,
+   "ratings": 21,
+   "treatments": 22
+  },
+  "local_identical_ratings": 6,
+  "local_identical_records": 0,
+  "local_common": 6
+ }
+}

@@ -1,0 +1,7 @@
+services:
+  template: &template
+    image: alpine:3.20
+    pid: host
+  app:
+    image: alpine:3.20
+    <<: *template

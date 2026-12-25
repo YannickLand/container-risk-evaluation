@@ -1,0 +1,101 @@
+{
+ "both": [
+  "ConfigureHostFirewall",
+  "EnableReadOnlyFilesystem",
+  "MinimizeCapabilities",
+  "RunAsNonRootUser"
+ ],
+ "guideline": [
+  "ConfigureHostFirewall",
+  "EnableReadOnlyFilesystem",
+  "MinimizeCapabilities",
+  "RunAsNonRootUser",
+  "SegmentNetworks"
+ ],
+ "implemented": [
+  "ConfigureHostFirewall",
+  "EnableReadOnlyFilesystem",
+  "MinimizeCapabilities",
+  "RunAsNonRootUser",
+  "ScanContainerImages"
+ ],
+ "links": {
+  "csro:GuidelineCapabilities": {
+   "final_url": "https://docs.docker.com/engine/containers/run/",
+   "fragment_present": true,
+   "status": 200,
+   "title": "Running containers | Docker Docs",
+   "url": "https://docs.docker.com/engine/reference/run/#runtime-privilege-and-linux-capabilities"
+  },
+  "csro:GuidelineFilesystem": {
+   "final_url": "https://docs.docker.com/engine/containers/run/",
+   "fragment_present": false,
+   "status": 200,
+   "title": "Running containers | Docker Docs",
+   "url": "https://docs.docker.com/engine/reference/run/#read-only-containers"
+  },
+  "csro:GuidelineNetworking": {
+   "final_url": "https://docs.docker.com/engine/network/drivers/bridge/",
+   "status": 200,
+   "title": "Bridge network driver | Docker Docs",
+   "url": "https://docs.docker.com/network/bridge/"
+  },
+  "csro:GuidelineUserConfiguration": {
+   "final_url": "https://docs.docker.com/build/building/best-practices/",
+   "fragment_present": false,
+   "status": 200,
+   "title": "Building best practices | Docker Docs",
+   "url": "https://docs.docker.com/develop/dev-best-practices/#how-to-keep-your-images-small"
+  }
+ },
+ "rows": [
+  {
+   "addresses": "NET_2",
+   "guideline": "GuidelineNetworking",
+   "implemented_by": [
+    "host-level_firewall"
+   ],
+   "treatment": "ConfigureHostFirewall"
+  },
+  {
+   "addresses": "RTS_2",
+   "guideline": "GuidelineFilesystem",
+   "implemented_by": [
+    "read_only_filesystem"
+   ],
+   "treatment": "EnableReadOnlyFilesystem"
+  },
+  {
+   "addresses": "RTS_3",
+   "guideline": "GuidelineCapabilities",
+   "implemented_by": [
+    "cap_drop_all"
+   ],
+   "treatment": "MinimizeCapabilities"
+  },
+  {
+   "addresses": "RTS_1",
+   "guideline": "GuidelineUserConfiguration",
+   "implemented_by": [
+    "non-root_user"
+   ],
+   "treatment": "RunAsNonRootUser"
+  },
+  {
+   "addresses": "IMG_1",
+   "guideline": "",
+   "implemented_by": [
+    "dockerfile_no_findings",
+    "dockerfile_analyzed"
+   ],
+   "treatment": "ScanContainerImages"
+  },
+  {
+   "addresses": "NET_1",
+   "guideline": "GuidelineNetworking",
+   "implemented_by": [],
+   "treatment": "SegmentNetworks"
+  }
+ ],
+ "treatments": 45
+}

@@ -1,0 +1,5 @@
+---
+volumes: {cache: {}}  # trailing note
+# note 88
+networks: {front: {}, back: {internal: true}}
+services: {app: {image: "alpine:3.20", user: "1000:1000", networks: {front: null, back: null}, cap_drop: ["all"], cap_add: ["sYs_ptRAcE"], volumes: [{type: "bind", source: "/var/log/app", target: "/logs"}, {type: "volume", source: "cache", target: "/cache"}, {type: "tmpfs", target: "/run"}, {type: "bind", source: "./conf", target: "/conf", read_only: true}, {type: "bind", source: "/srv/data", target: "/data", read_only: true}], ports: ["127.0.0.1:5353:53/udp", "8080:80"]}, worker: {image: "alpine:3.20", volumes: [{type: "volume", source: "cache", target: "/cache"}], read_only: true, networks: {back: {aliases: ["worker"]}}}}

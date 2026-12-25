@@ -1,0 +1,18 @@
+version: "3.8"
+networks:
+  reverse-proxy:
+    external: true
+services:
+  analyzer:
+    cap_drop: ["ALL"]
+    ports: ["3000:3000"]
+    cgroup: "host"
+    pid: "host"
+    image: "analyzer:latest"
+    cap_add: ["SYS_PTRACE"]
+    user: "1001:1001"
+    healthcheck:
+      test: ["CMD", "true"]
+      interval: "30s"
+    networks: ["reverse-proxy"]
+    volumes: [{type: "bind", source: "/var", target: "/host-var"}]

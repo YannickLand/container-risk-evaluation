@@ -1,0 +1,29 @@
+[
+ {
+  "Attempt": 6,
+  "Conclusion": "success",
+  "JobSeconds": 32,
+  "QueueSeconds": 7,
+  "Build": 26,
+  "Gate": 1,
+  "Cache": "no cache"
+ },
+ {
+  "Attempt": 7,
+  "Conclusion": "success",
+  "JobSeconds": 35,
+  "QueueSeconds": 8,
+  "Build": 27,
+  "Gate": 2,
+  "Cache": "no cache"
+ },
+ {
+  "Attempt": 8,
+  "Conclusion": "success",
+  "JobSeconds": 31,
+  "QueueSeconds": 6,
+  "Build": 24,
+  "Gate": 1,
+  "Cache": "no cache"
+ }
+]

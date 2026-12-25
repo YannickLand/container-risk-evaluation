@@ -1,0 +1,7 @@
+services:
+  template:
+    image: alpine:3.20
+    network_mode: &setting host
+  app:
+    image: alpine:3.20
+    network_mode: *setting

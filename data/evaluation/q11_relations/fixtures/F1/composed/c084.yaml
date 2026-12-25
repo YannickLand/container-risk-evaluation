@@ -1,0 +1,25 @@
+version: "3.8"
+services:
+    analyzer:
+        image: "analyzer:latest"
+        user: "1001:1001"
+        ports:
+        -   target: 3000
+            published: "3000"
+        pid: host
+        cgroup: host
+        cap_drop:
+        - ALL
+        cap_add:
+        - SYS_PTRACE
+        networks:
+        - reverse-proxy
+        volumes:
+        - "/var:/host-var"
+        logging:
+            driver: json-file
+            options:
+                max-size: "10m"
+networks:
+    reverse-proxy:
+        external: true

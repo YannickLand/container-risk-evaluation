@@ -1,0 +1,17 @@
+x-base1: &base1
+  network_mode: host
+  pid: host
+  ipc: host
+version: "3.8"
+services:
+  tool:
+    <<: *base1
+    devices: ["/dev/sda:/dev/xvda"]
+    privileged: true
+    image: "alpine:3.20"
+    sysctls:
+      net.core.somaxconn: "1024"
+    volumes: ["/:/host", "/var/run/docker.sock:/var/run/docker.sock", "/etc:/host_etc:ro"]
+    uts: host
+    cgroup: host
+    cap_add: [SYS_ADMIN, SYS_MODULE, SYS_PTRACE, net_bind_service, NET_ADMIN]

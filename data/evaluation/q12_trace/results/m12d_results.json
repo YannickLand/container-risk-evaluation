@@ -1,0 +1,98 @@
+[
+ {
+  "artefact_state": "Satisfied",
+  "assumption": "RTS-1",
+  "case": "evidence Satisfied (non-root user), override Dissatisfied",
+  "factsheet_markers": [],
+  "identical_to_override_only": true,
+  "override": "Dissatisfied",
+  "override_wins": true,
+  "probe": "c-rts1",
+  "state_used": "Dissatisfied",
+  "traits_unchanged": true
+ },
+ {
+  "artefact_state": "Satisfied",
+  "assumption": "RTS-2",
+  "case": "evidence Satisfied (read-only), override Dissatisfied",
+  "factsheet_markers": [],
+  "identical_to_override_only": true,
+  "override": "Dissatisfied",
+  "override_wins": true,
+  "probe": "c-rts2",
+  "state_used": "Dissatisfied",
+  "traits_unchanged": true
+ },
+ {
+  "artefact_state": "Satisfied",
+  "assumption": "RTS-3",
+  "case": "evidence Satisfied (drop all), override Dissatisfied",
+  "factsheet_markers": [],
+  "identical_to_override_only": true,
+  "override": "Dissatisfied",
+  "override_wins": true,
+  "probe": "c-rts3-a",
+  "state_used": "Dissatisfied",
+  "traits_unchanged": true
+ },
+ {
+  "artefact_state": "Dissatisfied",
+  "assumption": "RTS-3",
+  "case": "evidence Dissatisfied (NET_ADMIN), override Satisfied",
+  "factsheet_markers": [],
+  "identical_to_override_only": true,
+  "override": "Satisfied",
+  "override_wins": true,
+  "probe": "c-rts3-b",
+  "state_used": "Satisfied",
+  "traits_unchanged": true
+ },
+ {
+  "artefact_state": "Satisfied",
+  "assumption": "NET-1",
+  "case": "evidence Satisfied (internal network), override Dissatisfied",
+  "factsheet_markers": [],
+  "identical_to_override_only": true,
+  "override": "Dissatisfied",
+  "override_wins": true,
+  "probe": "c-net1-a",
+  "state_used": "Dissatisfied",
+  "traits_unchanged": true
+ },
+ {
+  "artefact_state": "Dissatisfied",
+  "assumption": "NET-1",
+  "case": "evidence Dissatisfied (default network), override Satisfied",
+  "factsheet_markers": [],
+  "identical_to_override_only": true,
+  "override": "Satisfied",
+  "override_wins": true,
+  "probe": "c-net1-b",
+  "state_used": "Satisfied",
+  "traits_unchanged": true
+ },
+ {
+  "artefact_state": "Satisfied",
+  "assumption": "IMG-1",
+  "case": "evidence Satisfied (clean Hadolint run), override Dissatisfied",
+  "factsheet_markers": [],
+  "identical_to_override_only": true,
+  "override": "Dissatisfied",
+  "override_wins": true,
+  "probe": "c-img1-a",
+  "state_used": "Dissatisfied",
+  "traits_unchanged": true
+ },
+ {
+  "artefact_state": "Unknown",
+  "assumption": "IMG-1",
+  "case": "evidence Unknown (findings), override Satisfied",
+  "factsheet_markers": [],
+  "identical_to_override_only": true,
+  "override": "Satisfied",
+  "override_wins": true,
+  "probe": "c-img1-b",
+  "state_used": "Satisfied",
+  "traits_unchanged": true
+ }
+]

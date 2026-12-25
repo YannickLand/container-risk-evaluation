@@ -1,0 +1,9 @@
+services:
+  app:
+    image: alpine:3.20
+    volumes:
+      - type: cluster
+        source: data
+        target: /mnt/fixture
+volumes:
+  data: {}

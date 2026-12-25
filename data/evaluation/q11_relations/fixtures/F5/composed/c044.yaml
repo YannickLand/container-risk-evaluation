@@ -1,0 +1,64 @@
+x-base1: &base1
+  user: "1000:1000"
+  networks:
+    - front
+    - back
+version: "3.9"  # trailing note
+services:
+  app:
+    # note 5
+    <<: *base1
+    image: "alpine:3.20"
+    ports:
+      # note 19
+      - target: 80
+        published: "8080"
+        protocol: tcp
+        mode: ingress
+      - target: 53  # trailing note
+        published: "5353"
+        host_ip: "127.0.0.1"
+        protocol: udp
+    volumes:  # trailing note
+      - type: bind
+        source: /srv/data
+        # note 33
+        target: /data
+        read_only: true
+      # note 16
+      - type: bind
+        source: /var/log/app
+        target: /logs
+      - type: bind
+        source: ./conf
+        target: /conf
+        # note 71
+        read_only: true
+      - type: volume
+        source: cache
+        target: /cache
+      - type: tmpfs
+        target: /run
+    cap_add:
+      - CAP_sys_ptrace
+    # note 56
+    cap_drop:
+      - aLl
+  worker:
+    image: "alpine:3.20"  # trailing note
+    networks:
+      back:
+        aliases:
+          - worker
+    volumes:
+      - type: volume
+        source: cache  # trailing note
+        target: /cache
+    read_only: true
+networks:
+  front: {}  # trailing note
+  back:
+    internal: true
+volumes:
+  # note 69
+  cache: {}

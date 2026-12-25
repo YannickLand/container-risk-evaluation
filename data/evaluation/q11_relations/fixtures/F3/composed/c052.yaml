@@ -1,0 +1,28 @@
+version: "3"
+services:
+  tool:  # trailing note
+    image: "alpine:3.20"
+    privileged: true
+    pid: host
+    network_mode: host
+    cgroup: host
+    # note 18
+    ipc: host
+    uts: host  # trailing note
+    cap_add:
+    - CAP_sYS_ADMIN
+    - sys_ptrace
+    - CAP_NET_ADMIN
+    - CAP_sys_module  # trailing note
+    - nEt_bInD_SerVICE
+    # note 70
+    devices:
+    - "/dev/sda:/dev/xvda"
+    volumes:
+    - "/:/host"
+    - "/var/run/docker.sock:/var/run/docker.sock"
+    # note 88
+    - "/etc:/host_etc:ro"
+    sysctls:
+      # note 67
+      net.core.somaxconn: "1024"

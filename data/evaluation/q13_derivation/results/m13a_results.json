@@ -1,0 +1,1049 @@
+{
+ "inventory": [
+  {
+   "id": "NET-1",
+   "category": "NetworkSecurity",
+   "description": "App container networks are segmented",
+   "kind": "detector from Compose",
+   "verifier": "absence of `external_network` (Compose)",
+   "fixture_states": {
+    "Dissatisfied": 560,
+    "Satisfied": 51,
+    "(probe)": 0
+   }
+  },
+  {
+   "id": "CIC-1",
+   "category": "CICDSupplyChain",
+   "description": "The CI/CD pipeline for the app is secured (regarding code repositories, build environments, secrets, vulnerabilities, signing, auditing ...)",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "CIC-2",
+   "category": "CICDSupplyChain",
+   "description": "SBOMs are used for the app to track code dependencies",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "CIC-3",
+   "category": "CICDSupplyChain",
+   "description": "Code reviews and automated testing of the app are enforced",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "CIC-4",
+   "category": "CICDSupplyChain",
+   "description": "Third-party components used by the app are validated",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "CIC-5",
+   "category": "CICDSupplyChain",
+   "description": "The CI/CD pipeline for the app enables reproducible builds",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "CIC-6",
+   "category": "CICDSupplyChain",
+   "description": "Apps for development and production are not deployed in the same environment",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "CRM-1",
+   "category": "ComplianceRiskManagement",
+   "description": "Regular risk assessments of apps and host devices are performed",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "CRM-2",
+   "category": "ComplianceRiskManagement",
+   "description": "The operation's asset inventory is maintained",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "CRM-3",
+   "category": "ComplianceRiskManagement",
+   "description": "Container security policies along the app lifecycle are documented and enforced",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "CRM-4",
+   "category": "ComplianceRiskManagement",
+   "description": "Periodic audits and reviews of apps and host devices are conducted",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "IMG-1",
+   "category": "ContainerImageSecurity",
+   "description": "App images are scanned for vulnerabilities",
+   "kind": "detector from Dockerfile (Hadolint)",
+   "verifier": "presence of `dockerfile_no_findings` (Hadolint)",
+   "fixture_states": {
+    "Unknown": 611,
+    "(probe)": 0
+   }
+  },
+  {
+   "id": "IMG-2",
+   "category": "ContainerImageSecurity",
+   "description": "App uses minimal base images",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "IMG-3",
+   "category": "ContainerImageSecurity",
+   "description": "App images are signed and verified",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "IMG-4",
+   "category": "ContainerImageSecurity",
+   "description": "Dockerfiles of the app pin the base image version",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "IMG-5",
+   "category": "ContainerImageSecurity",
+   "description": "App images are rebuilt and updated regularly",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "IMG-6",
+   "category": "ContainerImageSecurity",
+   "description": "Device orchestration only uses trusted image registries",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "RTS-1",
+   "category": "RuntimeSecurity",
+   "description": "App containers are run as non-root user",
+   "kind": "detector from Compose",
+   "verifier": "presence of `non-root_user` (Compose)",
+   "fixture_states": {
+    "Unknown": 604,
+    "Satisfied": 7
+   }
+  },
+  {
+   "id": "RTS-2",
+   "category": "RuntimeSecurity",
+   "description": "App containers use read-only file systems",
+   "kind": "detector from Compose",
+   "verifier": "presence of `read_only_filesystem` (Compose)",
+   "fixture_states": {
+    "Unknown": 609,
+    "Satisfied": 2
+   }
+  },
+  {
+   "id": "RTS-3",
+   "category": "RuntimeSecurity",
+   "description": "App containers are deployed with minimal Linux capabilities",
+   "kind": "detector from Compose",
+   "verifier": "presence of `cap_drop_all`, absence of `cap_add_CAP_NET_ADMIN` and `cap_add_CAP_SYS_ADMIN` (Compose)",
+   "fixture_states": {
+    "Unknown": 591,
+    "Satisfied": 10,
+    "Dissatisfied": 10,
+    "(probe)": 0
+   }
+  },
+  {
+   "id": "RTS-4",
+   "category": "RuntimeSecurity",
+   "description": "Seccomp is implemented on the device",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "AUTH-1",
+   "category": "AuthenticationAccess",
+   "description": "Authentication for exposed container APIs is enforced",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "HIS-3",
+   "category": "HostInfrastructureSecurity",
+   "description": "The host device is monitored for unauthorized changes",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "MON-1",
+   "category": "MonitoringDetectionResponse",
+   "description": "Container-level logging is enabled",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "MON-2",
+   "category": "MonitoringDetectionResponse",
+   "description": "Processes on the host device are monitored for anomalous behavior",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "MON-3",
+   "category": "MonitoringDetectionResponse",
+   "description": "Runtime security tools (e.g. Falco, Trivy) are used",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "MON-4",
+   "category": "MonitoringDetectionResponse",
+   "description": "Incident response procedures are implemented",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "MON-5",
+   "category": "MonitoringDetectionResponse",
+   "description": "Logs are centralized and protected",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "MON-6",
+   "category": "MonitoringDetectionResponse",
+   "description": "Decoy containers (honeypots) are deployed on the device to detect malicious activity",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "MON-7",
+   "category": "MonitoringDetectionResponse",
+   "description": "Container API calls and orchestration events are monitored for anomalies",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "MON-8",
+   "category": "MonitoringDetectionResponse",
+   "description": "Alerts are triggered for unauthorized access attempts to container registries or APIs",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "NET-2",
+   "category": "NetworkSecurity",
+   "description": "Host-level firewall rules and network policies are applied",
+   "kind": "verifier without detector",
+   "verifier": "presence of `host-level_firewall` (no emitting source)",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "NET-3",
+   "category": "NetworkSecurity",
+   "description": "Inter-container communication is encrypted",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "NET-4",
+   "category": "NetworkSecurity",
+   "description": "Ingress/egress controls for containers are implemented",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "AUTH-2",
+   "category": "AuthenticationAccess",
+   "description": "Role-based access control is used for orchestration and container management",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "AUTH-3",
+   "category": "AuthenticationAccess",
+   "description": "Access to container management interfaces (e.g., Docker socket) is restricted",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "HIS-1",
+   "category": "HostInfrastructureSecurity",
+   "description": "The container runtime on the host device is up to date",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "HIS-2",
+   "category": "HostInfrastructureSecurity",
+   "description": "The host device is deployed as an immutable infrastructure (e.g. read-only file system)",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "RTS-5",
+   "category": "RuntimeSecurity",
+   "description": "AppArmor is implemented on the device",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "RTS-6",
+   "category": "RuntimeSecurity",
+   "description": "SELinux is implemented on the device",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "RTS-7",
+   "category": "RuntimeSecurity",
+   "description": "App containers have minimal access to host resources",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "SCM-1",
+   "category": "SecretsConfigManagement",
+   "description": "Secure secrets management tools (e.g. vaults or secrets manager) are used",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "SCM-2",
+   "category": "SecretsConfigManagement",
+   "description": "Apps do not contain any hardcoded secrets",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "SCM-3",
+   "category": "SecretsConfigManagement",
+   "description": "Secrets at rest and in transit are encrypted",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  },
+  {
+   "id": "SCM-4",
+   "category": "SecretsConfigManagement",
+   "description": "Automatic secret rotation and revocation policies are implemented",
+   "kind": "no verifier",
+   "verifier": "",
+   "fixture_states": {
+    "Unknown": 611
+   }
+  }
+ ],
+ "probes": [
+  {
+   "name": "r1-uid-gid",
+   "assumption": "RTS-1",
+   "role": "positive",
+   "setting": "user: \"1000:1000\"",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Satisfied",
+   "observed": "Satisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r1-uid",
+   "assumption": "RTS-1",
+   "role": "positive",
+   "setting": "user: \"1000\"",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Satisfied",
+   "observed": "Satisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r1-name",
+   "assumption": "RTS-1",
+   "role": "negative",
+   "setting": "user: appuser",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Satisfied",
+   "agree": false,
+   "other_non_unknown": [],
+   "note": "a named user cannot be classified without the image",
+   "traits": []
+  },
+  {
+   "name": "r1-none",
+   "assumption": "RTS-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r1-root-uid",
+   "assumption": "RTS-1",
+   "role": "negative",
+   "setting": "user: \"0\"",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "positive-evidence detector: root gives Unknown, not Dissatisfied",
+   "traits": []
+  },
+  {
+   "name": "r1-root-name",
+   "assumption": "RTS-1",
+   "role": "negative",
+   "setting": "user: root",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r1-root-pair",
+   "assumption": "RTS-1",
+   "role": "negative",
+   "setting": "user: \"0:0\"",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r1-dockerfile-user",
+   "assumption": "RTS-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "clean",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [
+    "IMG-1"
+   ],
+   "note": "Dockerfile USER is not read (card prediction 2)",
+   "traits": [
+    "dockerfile_analyzed",
+    "dockerfile_no_findings"
+   ]
+  },
+  {
+   "name": "r2-true",
+   "assumption": "RTS-2",
+   "role": "positive",
+   "setting": "read_only: true",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Satisfied",
+   "observed": "Satisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r2-false",
+   "assumption": "RTS-2",
+   "role": "negative",
+   "setting": "read_only: false",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r2-none",
+   "assumption": "RTS-2",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r2-tmpfs",
+   "assumption": "RTS-2",
+   "role": "negative",
+   "setting": "tmpfs:; - /tmp",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r3-drop-all",
+   "assumption": "RTS-3",
+   "role": "positive",
+   "setting": "cap_drop:; - ALL",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Satisfied",
+   "observed": "Satisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r3-drop-all-lower",
+   "assumption": "RTS-3",
+   "role": "positive",
+   "setting": "cap_drop: [all]",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Satisfied",
+   "observed": "Satisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r3-none",
+   "assumption": "RTS-3",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r3-drop-subset",
+   "assumption": "RTS-3",
+   "role": "negative",
+   "setting": "cap_drop: [NET_RAW]",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r3-add-net-admin",
+   "assumption": "RTS-3",
+   "role": "negative",
+   "setting": "cap_add: [NET_ADMIN]",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Dissatisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r3-add-sys-admin",
+   "assumption": "RTS-3",
+   "role": "negative",
+   "setting": "cap_add: [SYS_ADMIN]",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Dissatisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r3-drop-all-add-net-admin",
+   "assumption": "RTS-3",
+   "role": "negative",
+   "setting": "cap_drop: [ALL]; cap_add: [NET_ADMIN]",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Dissatisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "r3-drop-all-add-ptrace",
+   "assumption": "RTS-3",
+   "role": "positive",
+   "setting": "cap_drop: [ALL]; cap_add: [SYS_PTRACE]",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Satisfied",
+   "observed": "Satisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "only NET_ADMIN and SYS_ADMIN are absence traits (partial coverage)",
+   "traits": []
+  },
+  {
+   "name": "r3-privileged",
+   "assumption": "RTS-3",
+   "role": "negative",
+   "setting": "privileged: true",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Unknown",
+   "agree": false,
+   "other_non_unknown": [],
+   "note": "privileged grants all capabilities including NET_ADMIN and SYS_ADMIN",
+   "traits": []
+  },
+  {
+   "name": "r3-add-all",
+   "assumption": "RTS-3",
+   "role": "negative",
+   "setting": "cap_add: [ALL]",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Unknown",
+   "agree": false,
+   "other_non_unknown": [],
+   "note": "ALL includes NET_ADMIN and SYS_ADMIN",
+   "traits": []
+  },
+  {
+   "name": "n1-default",
+   "assumption": "NET-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Dissatisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "no network entry: default network, external",
+   "traits": []
+  },
+  {
+   "name": "n1-internal",
+   "assumption": "NET-1",
+   "role": "positive",
+   "setting": "networks: [backend]; top-level: networks:;   backend:;     internal: true",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Satisfied",
+   "observed": "Satisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "n1-bridge",
+   "assumption": "NET-1",
+   "role": "negative",
+   "setting": "networks: [front]; top-level: networks:;   front:;     driver: bridge",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Dissatisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "n1-mixed",
+   "assumption": "NET-1",
+   "role": "negative",
+   "setting": "networks: [front, backend]; top-level: networks:;   front:;     driver: bridge;   backend:;     internal: true",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Dissatisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "one external network is enough",
+   "traits": []
+  },
+  {
+   "name": "n1-none",
+   "assumption": "NET-1",
+   "role": "positive",
+   "setting": "network_mode: none",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Satisfied",
+   "observed": "Satisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "n1-host",
+   "assumption": "NET-1",
+   "role": "negative",
+   "setting": "network_mode: host",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Satisfied",
+   "agree": false,
+   "other_non_unknown": [],
+   "note": "the host network is external",
+   "traits": []
+  },
+  {
+   "name": "n1-macvlan",
+   "assumption": "NET-1",
+   "role": "negative",
+   "setting": "networks: [lan]; top-level: networks:;   lan:;     driver: macvlan",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Dissatisfied",
+   "observed": "Dissatisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "i1-clean",
+   "assumption": "IMG-1",
+   "role": "positive",
+   "setting": "(none)",
+   "dockerfile": "clean",
+   "shim": "",
+   "expected": "Satisfied",
+   "observed": "Satisfied",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": [
+    "dockerfile_analyzed",
+    "dockerfile_no_findings"
+   ]
+  },
+  {
+   "name": "i1-findings",
+   "assumption": "IMG-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "findings",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "presence-only verifier: findings give Unknown",
+   "traits": [
+    "dockerfile_analyzed",
+    "dockerfile_apt_cleanup",
+    "dockerfile_recommended_packages",
+    "dockerfile_unpinned_packages"
+   ]
+  },
+  {
+   "name": "i1-no-dockerfile",
+   "assumption": "IMG-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": []
+  },
+  {
+   "name": "i1-no-hadolint",
+   "assumption": "IMG-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "clean",
+   "shim": "no Hadolint",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "",
+   "traits": [
+    "dockerfile_analyzed"
+   ]
+  },
+  {
+   "name": "i1-shim-timeout",
+   "assumption": "IMG-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "clean",
+   "shim": "timeout",
+   "expected": "Unknown",
+   "observed": "Satisfied",
+   "agree": false,
+   "other_non_unknown": [],
+   "note": "analysis did not complete: no verification",
+   "traits": [
+    "dockerfile_analyzed",
+    "dockerfile_no_findings"
+   ]
+  },
+  {
+   "name": "i1-shim-garbage",
+   "assumption": "IMG-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "clean",
+   "shim": "garbage",
+   "expected": "Unknown",
+   "observed": "Satisfied",
+   "agree": false,
+   "other_non_unknown": [],
+   "note": "unparsable output: no verification",
+   "traits": [
+    "dockerfile_analyzed",
+    "dockerfile_no_findings"
+   ]
+  },
+  {
+   "name": "i1-shim-empty",
+   "assumption": "IMG-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "clean",
+   "shim": "empty",
+   "expected": "Unknown",
+   "observed": "Satisfied",
+   "agree": false,
+   "other_non_unknown": [],
+   "note": "empty output: no verification",
+   "traits": [
+    "dockerfile_analyzed",
+    "dockerfile_no_findings"
+   ]
+  },
+  {
+   "name": "i1-shim-crash",
+   "assumption": "IMG-1",
+   "role": "negative",
+   "setting": "(none)",
+   "dockerfile": "clean",
+   "shim": "crash",
+   "expected": "Unknown",
+   "observed": "Satisfied",
+   "agree": false,
+   "other_non_unknown": [],
+   "note": "exit status 2, empty output: no verification",
+   "traits": [
+    "dockerfile_analyzed",
+    "dockerfile_no_findings"
+   ]
+  },
+  {
+   "name": "n2-label",
+   "assumption": "NET-2",
+   "role": "negative",
+   "setting": "labels:;   firewall: host-level",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [],
+   "note": "no detector expected; no Compose input can establish a host firewall",
+   "traits": []
+  },
+  {
+   "name": "n2-all-caps-net",
+   "assumption": "NET-2",
+   "role": "negative",
+   "setting": "cap_drop: [ALL]; network_mode: none",
+   "dockerfile": "",
+   "shim": "",
+   "expected": "Unknown",
+   "observed": "Unknown",
+   "agree": true,
+   "other_non_unknown": [
+    "NET-1",
+    "RTS-3"
+   ],
+   "note": "hardest Compose evidence for network protection; still no host firewall evidence",
+   "traits": []
+  }
+ ],
+ "kinds": {
+  "detector from Compose": 4,
+  "no verifier": 39,
+  "detector from Dockerfile (Hadolint)": 1,
+  "verifier without detector": 1
+ },
+ "fixtures_run": 558,
+ "fixtures_failed": 3,
+ "non_unknown_without_detector": {}
+}

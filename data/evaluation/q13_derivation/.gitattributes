@@ -1,0 +1,4 @@
+*.sh text eol=lf
+shims/**/hadolint text eol=lf
+inputs/** text eol=lf
+results/** -text whitespace=cr-at-eol

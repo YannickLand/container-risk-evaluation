@@ -1,0 +1,25 @@
+x-base1: &base1
+  user: "10001:10001"
+  expose:
+  - "8080"
+  networks:
+  - backend
+services:
+  app:
+    <<: *base1
+    image: "alpine:3.20"
+    read_only: true
+    cap_drop:
+    - ALL
+    security_opt:
+    - "no-new-privileges:true"
+    tmpfs:
+    - /tmp
+    volumes:
+    - "data:/data"
+    restart: always
+networks:
+  backend:
+    internal: true
+volumes:
+  data: {}

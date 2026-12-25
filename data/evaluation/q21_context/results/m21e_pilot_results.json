@@ -1,0 +1,62 @@
+{
+ "distinct_hist": {
+  "3": 608,
+  "4": 14
+ },
+ "failed": 0,
+ "per_technique": {
+  "ContainerDataFromLocalSystem": {
+   "actions": 170,
+   "differs_sum": 85.0,
+   "distinct_sum": 510,
+   "varying": 170
+  },
+  "ContainerExploitPublicFacingApp": {
+   "actions": 432,
+   "differs_sum": 255.27272727272822,
+   "distinct_sum": 1296,
+   "varying": 432
+  },
+  "ContainerFirewallDisable": {
+   "actions": 1,
+   "differs_sum": 0.6363636363636364,
+   "distinct_sum": 4,
+   "varying": 1
+  },
+  "ContainerNetworkBridgeEvasion": {
+   "actions": 1,
+   "differs_sum": 0.6363636363636364,
+   "distinct_sum": 4,
+   "varying": 1
+  },
+  "ContainerPrivilegedPortNetworkDoS": {
+   "actions": 6,
+   "differs_sum": 2.181818181818182,
+   "distinct_sum": 18,
+   "varying": 6
+  },
+  "ContainerPrivilegedPortServiceImpersonation": {
+   "actions": 6,
+   "differs_sum": 3.0,
+   "distinct_sum": 24,
+   "varying": 6
+  },
+  "ContainerPrivilegedPortTrafficCapture": {
+   "actions": 6,
+   "differs_sum": 3.0,
+   "distinct_sum": 24,
+   "varying": 6
+  }
+ },
+ "self_selection": {
+  "runs": 9548,
+  "self": 9548
+ },
+ "total": {
+  "actions": 622,
+  "complete": 0,
+  "differs_sum": 349.72727272726996,
+  "distinct_sum": 1880,
+  "varying": 622
+ }
+}

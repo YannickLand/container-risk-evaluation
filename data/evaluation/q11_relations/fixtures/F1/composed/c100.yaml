@@ -1,0 +1,24 @@
+# note 46
+x-base1: &base1
+    user: "1001:1001"
+    volumes:
+        - "/var:/host-var"
+    cap_drop:
+        - all
+version: "3.8"
+services:
+    analyzer:
+        # note 60
+        <<: *base1
+        image: "analyzer:latest"  # trailing note
+        ports:
+            - "3000:3000"
+        pid: host
+        cgroup: host
+        cap_add:
+            - sys_ptrace
+        networks:
+            - reverse-proxy
+networks:
+    reverse-proxy:
+        external: true

@@ -1,0 +1,31 @@
+{
+  "csro_commit": "e66340be465037414eb817602e2dbcf37529e5d8",
+  "snapshot_source_commit": "c4936bde39b99736e05b1bdef8a8b6e64be72b19",
+  "csro_file_sha256": "d7b1d5a307571895129efbf998648ea65d973b808a8032c6766be5b1b9f6ae78",
+  "snapshot_sources_sha256": {
+    "risk_export.jsonld (original, before stripping)": "61ca1046a65c40e17d063ae1fb4eb21b60d1629ffa6d7bcead1af029bb2ef84a",
+    "rule_export.jsonld": "268ec16cc0f53a15ee0d73649b051f111298c67191666e802a22801321a26798"
+  },
+  "stripped_properties_removed": {
+    "AttackAction": 990,
+    "Risk": 352
+  },
+  "build_notes": [
+    "listing omitted: data/csro_calculate_risk_ratings.sparql",
+    "listing inlined: data/phase_iii_example/assumptions.conf",
+    "listing inlined: data/phase_iii_example/docker-compose.yml",
+    "listing inlined: data/phase_iii_example/analyzer.dockerfile",
+    "paragraph cut in sec:method_application_limitations: \\paragraph{Findings From the Final Review Meetings.}"
+  ],
+  "package_files_sha256": {
+    "package/interface.md": "d48c5e73ea3696cf097ef95a5a74fa0bf2a049959f3aad774c151e9b23469828",
+    "package/ontology/csro.ttl": "d7b1d5a307571895129efbf998648ea65d973b808a8032c6766be5b1b9f6ae78",
+    "package/snapshot/risk_export.jsonld": "4b8e2dc93683d00c766557de0e2fce72e709ecc3d1f5a2884112dbadbe48aebf",
+    "package/snapshot/rule_export.jsonld": "268ec16cc0f53a15ee0d73649b051f111298c67191666e802a22801321a26798",
+    "package/snapshot_schema.md": "3951851ff8872438b25f8ad67f6769e070ed20e7a688e4ee91cf0d8928ae4bca",
+    "package/specification/appendix_extract.tex": "a0f4fdddcf36e04000500213a06600749836d50a988e68ad0422ab3f7225a255",
+    "package/specification/chapter5_extract.tex": "307d79c3a5bc68dbf7fad59763cfe4fbabd7092faddeee214b1d51a811206e28",
+    "README.md": "3283fda580fe4869fe41ce525bcc4b283ffb68c6d27af3a118b7588b9f46828c"
+  },
+  "builder": "tools/build_calculator_spec_package.py"
+}

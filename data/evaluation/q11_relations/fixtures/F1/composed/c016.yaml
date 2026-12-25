@@ -1,0 +1,25 @@
+services:
+  analyzer:
+    image: "analyzer:latest"
+    user: "1001:1001"
+    ports:
+    - "3000:3000"
+    pid: host  # trailing note
+    cgroup: host
+    cap_drop:
+    - CAP_aLl
+    cap_add:
+    - CAP_SYs_Ptrace
+    networks:
+    # note 89
+    - reverse-proxy
+    volumes:
+    - "/var:/host-var"
+    healthcheck:
+      test:
+      - CMD
+      - "true"
+      interval: "30s"
+networks:
+  reverse-proxy:
+    external: true

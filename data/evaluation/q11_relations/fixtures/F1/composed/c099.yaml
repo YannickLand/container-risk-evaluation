@@ -1,0 +1,28 @@
+x-base1: &base1
+  pid: "host"
+  networks:
+  - "reverse-proxy"  # trailing note
+  user: "1001:1001"  # trailing note
+networks:
+  reverse-proxy:
+    external: true
+# note 33
+version: "3.8"
+services:  # trailing note
+  analyzer:
+    <<: *base1  # trailing note
+    volumes:
+    - "/var:/host-var"
+    labels:
+      # note 49
+      org.example.note: "stability-check"
+    # note 17
+    ports:
+    - target: 3000
+      published: "3000"
+    image: "analyzer:latest"
+    cgroup: "host"
+    cap_add:  # trailing note
+    - "SYS_PTRACE"
+    cap_drop:
+    - "ALL"

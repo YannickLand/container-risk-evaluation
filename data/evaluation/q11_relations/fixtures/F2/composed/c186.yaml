@@ -1,0 +1,23 @@
+version: "3.9"
+services:
+  app:
+    volumes:
+    - "data:/data"
+    networks:
+      backend:
+    user: "10001:10001"
+    cap_drop:
+    - aLl
+    security_opt:
+    - "no-new-privileges:true"
+    tmpfs:
+    - /tmp
+    image: "alpine:3.20"
+    expose:
+    - "8080"
+    read_only: true
+networks:
+  backend:
+    internal: true
+volumes:
+  data: {}

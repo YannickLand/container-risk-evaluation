@@ -1,0 +1,3249 @@
+{
+ "approximation": {
+  "likelihood_diff": 169593,
+  "likelihood_n": 295245,
+  "postures_with_likelihood_diff": 19418,
+  "postures_with_risk_diff": 18922,
+  "risk_diff": 121104,
+  "risk_n": 314928
+ },
+ "by_assumption": [
+  [
+   "AUTH-1",
+   "held, ratings decreased",
+   953
+  ],
+  [
+   "AUTH-1",
+   "held, ratings increased",
+   763
+  ],
+  [
+   "AUTH-1",
+   "ratings unchanged",
+   35904
+  ],
+  [
+   "AUTH-1",
+   "violated",
+   1746
+  ],
+  [
+   "AUTH-2",
+   "held, ratings decreased",
+   915
+  ],
+  [
+   "AUTH-2",
+   "held, ratings increased",
+   747
+  ],
+  [
+   "AUTH-2",
+   "ratings unchanged",
+   36006
+  ],
+  [
+   "AUTH-2",
+   "violated",
+   1698
+  ],
+  [
+   "AUTH-3",
+   "held, ratings decreased",
+   815
+  ],
+  [
+   "AUTH-3",
+   "held, ratings increased",
+   501
+  ],
+  [
+   "AUTH-3",
+   "ratings unchanged",
+   36227
+  ],
+  [
+   "AUTH-3",
+   "violated",
+   1823
+  ],
+  [
+   "CIC-1",
+   "held, ratings decreased",
+   1061
+  ],
+  [
+   "CIC-1",
+   "held, ratings increased",
+   1021
+  ],
+  [
+   "CIC-1",
+   "ratings unchanged",
+   35698
+  ],
+  [
+   "CIC-1",
+   "violated",
+   1586
+  ],
+  [
+   "CIC-2",
+   "held, ratings decreased",
+   748
+  ],
+  [
+   "CIC-2",
+   "held, ratings increased",
+   936
+  ],
+  [
+   "CIC-2",
+   "ratings unchanged",
+   36229
+  ],
+  [
+   "CIC-2",
+   "violated",
+   1453
+  ],
+  [
+   "CIC-3",
+   "held, ratings decreased",
+   748
+  ],
+  [
+   "CIC-3",
+   "held, ratings increased",
+   936
+  ],
+  [
+   "CIC-3",
+   "ratings unchanged",
+   36229
+  ],
+  [
+   "CIC-3",
+   "violated",
+   1453
+  ],
+  [
+   "CIC-4",
+   "held, ratings decreased",
+   855
+  ],
+  [
+   "CIC-4",
+   "held, ratings increased",
+   962
+  ],
+  [
+   "CIC-4",
+   "ratings unchanged",
+   36226
+  ],
+  [
+   "CIC-4",
+   "violated",
+   1323
+  ],
+  [
+   "CIC-5",
+   "held, ratings decreased",
+   754
+  ],
+  [
+   "CIC-5",
+   "held, ratings increased",
+   870
+  ],
+  [
+   "CIC-5",
+   "ratings unchanged",
+   36285
+  ],
+  [
+   "CIC-5",
+   "violated",
+   1457
+  ],
+  [
+   "CIC-6",
+   "held, ratings decreased",
+   850
+  ],
+  [
+   "CIC-6",
+   "held, ratings increased",
+   856
+  ],
+  [
+   "CIC-6",
+   "ratings unchanged",
+   36181
+  ],
+  [
+   "CIC-6",
+   "violated",
+   1479
+  ],
+  [
+   "CRM-1",
+   "held, ratings decreased",
+   313
+  ],
+  [
+   "CRM-1",
+   "held, ratings increased",
+   419
+  ],
+  [
+   "CRM-1",
+   "ratings unchanged",
+   38241
+  ],
+  [
+   "CRM-1",
+   "violated",
+   393
+  ],
+  [
+   "CRM-2",
+   "held, ratings decreased",
+   313
+  ],
+  [
+   "CRM-2",
+   "held, ratings increased",
+   419
+  ],
+  [
+   "CRM-2",
+   "ratings unchanged",
+   38241
+  ],
+  [
+   "CRM-2",
+   "violated",
+   393
+  ],
+  [
+   "CRM-3",
+   "held, ratings decreased",
+   389
+  ],
+  [
+   "CRM-3",
+   "held, ratings increased",
+   507
+  ],
+  [
+   "CRM-3",
+   "ratings unchanged",
+   38013
+  ],
+  [
+   "CRM-3",
+   "violated",
+   457
+  ],
+  [
+   "CRM-4",
+   "held, ratings decreased",
+   321
+  ],
+  [
+   "CRM-4",
+   "held, ratings increased",
+   441
+  ],
+  [
+   "CRM-4",
+   "ratings unchanged",
+   38211
+  ],
+  [
+   "CRM-4",
+   "violated",
+   393
+  ],
+  [
+   "HIS-1",
+   "held, ratings decreased",
+   408
+  ],
+  [
+   "HIS-1",
+   "held, ratings increased",
+   628
+  ],
+  [
+   "HIS-1",
+   "ratings unchanged",
+   37033
+  ],
+  [
+   "HIS-1",
+   "violated",
+   1297
+  ],
+  [
+   "HIS-2",
+   "held, ratings decreased",
+   406
+  ],
+  [
+   "HIS-2",
+   "held, ratings increased",
+   626
+  ],
+  [
+   "HIS-2",
+   "ratings unchanged",
+   37014
+  ],
+  [
+   "HIS-2",
+   "violated",
+   1320
+  ],
+  [
+   "HIS-3",
+   "held, ratings decreased",
+   264
+  ],
+  [
+   "HIS-3",
+   "held, ratings increased",
+   393
+  ],
+  [
+   "HIS-3",
+   "ratings unchanged",
+   37446
+  ],
+  [
+   "HIS-3",
+   "violated",
+   1263
+  ],
+  [
+   "IMG-1",
+   "held, ratings decreased",
+   1022
+  ],
+  [
+   "IMG-1",
+   "held, ratings increased",
+   1300
+  ],
+  [
+   "IMG-1",
+   "ratings unchanged",
+   35060
+  ],
+  [
+   "IMG-1",
+   "violated",
+   1984
+  ],
+  [
+   "IMG-2",
+   "held, ratings decreased",
+   1031
+  ],
+  [
+   "IMG-2",
+   "held, ratings increased",
+   1096
+  ],
+  [
+   "IMG-2",
+   "ratings unchanged",
+   36126
+  ],
+  [
+   "IMG-2",
+   "violated",
+   1113
+  ],
+  [
+   "IMG-3",
+   "held, ratings decreased",
+   1062
+  ],
+  [
+   "IMG-3",
+   "held, ratings increased",
+   1142
+  ],
+  [
+   "IMG-3",
+   "ratings unchanged",
+   36215
+  ],
+  [
+   "IMG-3",
+   "violated",
+   947
+  ],
+  [
+   "IMG-4",
+   "held, ratings decreased",
+   1034
+  ],
+  [
+   "IMG-4",
+   "held, ratings increased",
+   1094
+  ],
+  [
+   "IMG-4",
+   "ratings unchanged",
+   36191
+  ],
+  [
+   "IMG-4",
+   "violated",
+   1047
+  ],
+  [
+   "IMG-5",
+   "held, ratings decreased",
+   1031
+  ],
+  [
+   "IMG-5",
+   "held, ratings increased",
+   1096
+  ],
+  [
+   "IMG-5",
+   "ratings unchanged",
+   36126
+  ],
+  [
+   "IMG-5",
+   "violated",
+   1113
+  ],
+  [
+   "IMG-6",
+   "held, ratings decreased",
+   1062
+  ],
+  [
+   "IMG-6",
+   "held, ratings increased",
+   1142
+  ],
+  [
+   "IMG-6",
+   "ratings unchanged",
+   36215
+  ],
+  [
+   "IMG-6",
+   "violated",
+   947
+  ],
+  [
+   "MON-1",
+   "held, ratings decreased",
+   1704
+  ],
+  [
+   "MON-1",
+   "held, ratings increased",
+   794
+  ],
+  [
+   "MON-1",
+   "ratings unchanged",
+   35107
+  ],
+  [
+   "MON-1",
+   "violated",
+   1761
+  ],
+  [
+   "MON-2",
+   "held, ratings decreased",
+   1089
+  ],
+  [
+   "MON-2",
+   "held, ratings increased",
+   746
+  ],
+  [
+   "MON-2",
+   "ratings unchanged",
+   35803
+  ],
+  [
+   "MON-2",
+   "violated",
+   1728
+  ],
+  [
+   "MON-3",
+   "held, ratings decreased",
+   1110
+  ],
+  [
+   "MON-3",
+   "held, ratings increased",
+   746
+  ],
+  [
+   "MON-3",
+   "ratings unchanged",
+   35782
+  ],
+  [
+   "MON-3",
+   "violated",
+   1728
+  ],
+  [
+   "MON-4",
+   "held, ratings decreased",
+   1110
+  ],
+  [
+   "MON-4",
+   "held, ratings increased",
+   746
+  ],
+  [
+   "MON-4",
+   "ratings unchanged",
+   35782
+  ],
+  [
+   "MON-4",
+   "violated",
+   1728
+  ],
+  [
+   "MON-5",
+   "held, ratings decreased",
+   1192
+  ],
+  [
+   "MON-5",
+   "held, ratings increased",
+   732
+  ],
+  [
+   "MON-5",
+   "ratings unchanged",
+   35638
+  ],
+  [
+   "MON-5",
+   "violated",
+   1804
+  ],
+  [
+   "MON-6",
+   "held, ratings decreased",
+   1089
+  ],
+  [
+   "MON-6",
+   "held, ratings increased",
+   746
+  ],
+  [
+   "MON-6",
+   "ratings unchanged",
+   35803
+  ],
+  [
+   "MON-6",
+   "violated",
+   1728
+  ],
+  [
+   "MON-7",
+   "held, ratings decreased",
+   1089
+  ],
+  [
+   "MON-7",
+   "held, ratings increased",
+   746
+  ],
+  [
+   "MON-7",
+   "ratings unchanged",
+   35803
+  ],
+  [
+   "MON-7",
+   "violated",
+   1728
+  ],
+  [
+   "MON-8",
+   "held, ratings decreased",
+   1089
+  ],
+  [
+   "MON-8",
+   "held, ratings increased",
+   746
+  ],
+  [
+   "MON-8",
+   "ratings unchanged",
+   35803
+  ],
+  [
+   "MON-8",
+   "violated",
+   1728
+  ],
+  [
+   "NET-1",
+   "held, ratings decreased",
+   915
+  ],
+  [
+   "NET-1",
+   "held, ratings increased",
+   726
+  ],
+  [
+   "NET-1",
+   "ratings unchanged",
+   35497
+  ],
+  [
+   "NET-1",
+   "violated",
+   2228
+  ],
+  [
+   "NET-2",
+   "held, ratings decreased",
+   826
+  ],
+  [
+   "NET-2",
+   "held, ratings increased",
+   660
+  ],
+  [
+   "NET-2",
+   "ratings unchanged",
+   35804
+  ],
+  [
+   "NET-2",
+   "violated",
+   2076
+  ],
+  [
+   "NET-3",
+   "held, ratings decreased",
+   787
+  ],
+  [
+   "NET-3",
+   "held, ratings increased",
+   392
+  ],
+  [
+   "NET-3",
+   "ratings unchanged",
+   36996
+  ],
+  [
+   "NET-3",
+   "violated",
+   1191
+  ],
+  [
+   "NET-4",
+   "held, ratings decreased",
+   809
+  ],
+  [
+   "NET-4",
+   "held, ratings increased",
+   416
+  ],
+  [
+   "NET-4",
+   "ratings unchanged",
+   36900
+  ],
+  [
+   "NET-4",
+   "violated",
+   1241
+  ],
+  [
+   "RTS-1",
+   "held, ratings decreased",
+   1462
+  ],
+  [
+   "RTS-1",
+   "held, ratings increased",
+   774
+  ],
+  [
+   "RTS-1",
+   "ratings unchanged",
+   34963
+  ],
+  [
+   "RTS-1",
+   "violated",
+   2167
+  ],
+  [
+   "RTS-2",
+   "held, ratings decreased",
+   885
+  ],
+  [
+   "RTS-2",
+   "held, ratings increased",
+   1059
+  ],
+  [
+   "RTS-2",
+   "ratings unchanged",
+   35574
+  ],
+  [
+   "RTS-2",
+   "violated",
+   1848
+  ],
+  [
+   "RTS-3",
+   "held, ratings decreased",
+   1333
+  ],
+  [
+   "RTS-3",
+   "held, ratings increased",
+   817
+  ],
+  [
+   "RTS-3",
+   "ratings unchanged",
+   34959
+  ],
+  [
+   "RTS-3",
+   "violated",
+   2257
+  ],
+  [
+   "RTS-4",
+   "held, ratings decreased",
+   1155
+  ],
+  [
+   "RTS-4",
+   "held, ratings increased",
+   1048
+  ],
+  [
+   "RTS-4",
+   "ratings unchanged",
+   35639
+  ],
+  [
+   "RTS-4",
+   "violated",
+   1524
+  ],
+  [
+   "RTS-5",
+   "held, ratings decreased",
+   1155
+  ],
+  [
+   "RTS-5",
+   "held, ratings increased",
+   1048
+  ],
+  [
+   "RTS-5",
+   "ratings unchanged",
+   35639
+  ],
+  [
+   "RTS-5",
+   "violated",
+   1524
+  ],
+  [
+   "RTS-6",
+   "held, ratings decreased",
+   1155
+  ],
+  [
+   "RTS-6",
+   "held, ratings increased",
+   1048
+  ],
+  [
+   "RTS-6",
+   "ratings unchanged",
+   35639
+  ],
+  [
+   "RTS-6",
+   "violated",
+   1524
+  ],
+  [
+   "RTS-7",
+   "held, ratings decreased",
+   1155
+  ],
+  [
+   "RTS-7",
+   "held, ratings increased",
+   1048
+  ],
+  [
+   "RTS-7",
+   "ratings unchanged",
+   35639
+  ],
+  [
+   "RTS-7",
+   "violated",
+   1524
+  ],
+  [
+   "SCM-1",
+   "held, ratings decreased",
+   765
+  ],
+  [
+   "SCM-1",
+   "held, ratings increased",
+   1306
+  ],
+  [
+   "SCM-1",
+   "ratings unchanged",
+   36846
+  ],
+  [
+   "SCM-1",
+   "violated",
+   449
+  ],
+  [
+   "SCM-2",
+   "held, ratings decreased",
+   440
+  ],
+  [
+   "SCM-2",
+   "held, ratings increased",
+   1180
+  ],
+  [
+   "SCM-2",
+   "ratings unchanged",
+   37351
+  ],
+  [
+   "SCM-2",
+   "violated",
+   395
+  ],
+  [
+   "SCM-3",
+   "held, ratings decreased",
+   440
+  ],
+  [
+   "SCM-3",
+   "held, ratings increased",
+   1176
+  ],
+  [
+   "SCM-3",
+   "ratings unchanged",
+   37336
+  ],
+  [
+   "SCM-3",
+   "violated",
+   414
+  ],
+  [
+   "SCM-4",
+   "held, ratings decreased",
+   398
+  ],
+  [
+   "SCM-4",
+   "held, ratings increased",
+   1056
+  ],
+  [
+   "SCM-4",
+   "ratings unchanged",
+   37414
+  ],
+  [
+   "SCM-4",
+   "violated",
+   498
+  ]
+ ],
+ "categories": [
+  "AUTH",
+  "CIC",
+  "CRM",
+  "HIS",
+  "IMG",
+  "MON",
+  "NET",
+  "RTS",
+  "SCM"
+ ],
+ "distance": {
+  "0": 13,
+  "3": 53,
+  "4": 80,
+  "5": 1,
+  "6": 102,
+  "7": 318,
+  "8": 173,
+  "9": 178,
+  "10": 567,
+  "11": 695,
+  "12": 394,
+  "13": 861,
+  "14": 1092,
+  "15": 745,
+  "16": 942,
+  "17": 1416,
+  "18": 1131,
+  "19": 858,
+  "20": 1299,
+  "21": 1174,
+  "22": 989,
+  "23": 993,
+  "24": 942,
+  "25": 815,
+  "26": 796,
+  "27": 645,
+  "28": 472,
+  "29": 525,
+  "30": 394,
+  "31": 248,
+  "32": 214,
+  "33": 206,
+  "34": 128,
+  "35": 72,
+  "36": 55,
+  "37": 45,
+  "38": 30,
+  "39": 10,
+  "40": 1,
+  "41": 10,
+  "42": 1
+ },
+ "margin": {
+  "0": 1516,
+  "1": 3168,
+  "2": 3211,
+  "3": 1743,
+  "4": 1531,
+  "5": 2521,
+  "6": 992,
+  "7": 679,
+  "8": 1197,
+  "9": 616,
+  "10": 318,
+  "11": 188,
+  "12": 423,
+  "13": 309,
+  "14": 120,
+  "15": 323,
+  "16": 300,
+  "17": 80,
+  "18": 113,
+  "19": 71,
+  "20": 264
+ },
+ "pairs": 1771470,
+ "pairs_by": [
+  [
+   "Dissatisfied->Satisfied",
+   false,
+   "ratings unchanged",
+   258005
+  ],
+  [
+   "Dissatisfied->Satisfied",
+   true,
+   "held, ratings decreased",
+   19282
+  ],
+  [
+   "Dissatisfied->Satisfied",
+   true,
+   "ratings unchanged",
+   4048
+  ],
+  [
+   "Dissatisfied->Satisfied",
+   true,
+   "violated",
+   13910
+  ],
+  [
+   "Dissatisfied->Unknown",
+   false,
+   "ratings unchanged",
+   270897
+  ],
+  [
+   "Dissatisfied->Unknown",
+   true,
+   "held, ratings decreased",
+   13340
+  ],
+  [
+   "Dissatisfied->Unknown",
+   true,
+   "ratings unchanged",
+   941
+  ],
+  [
+   "Dissatisfied->Unknown",
+   true,
+   "violated",
+   10067
+  ],
+  [
+   "Satisfied->Dissatisfied",
+   false,
+   "ratings unchanged",
+   258819
+  ],
+  [
+   "Satisfied->Dissatisfied",
+   true,
+   "held, ratings increased",
+   17967
+  ],
+  [
+   "Satisfied->Dissatisfied",
+   true,
+   "ratings unchanged",
+   5002
+  ],
+  [
+   "Satisfied->Dissatisfied",
+   true,
+   "violated",
+   13457
+  ],
+  [
+   "Satisfied->Unknown",
+   false,
+   "ratings unchanged",
+   265502
+  ],
+  [
+   "Satisfied->Unknown",
+   true,
+   "held, ratings increased",
+   14591
+  ],
+  [
+   "Satisfied->Unknown",
+   true,
+   "ratings unchanged",
+   3926
+  ],
+  [
+   "Satisfied->Unknown",
+   true,
+   "violated",
+   11226
+  ],
+  [
+   "Unknown->Dissatisfied",
+   false,
+   "ratings unchanged",
+   283662
+  ],
+  [
+   "Unknown->Dissatisfied",
+   true,
+   "held, ratings increased",
+   5093
+  ],
+  [
+   "Unknown->Dissatisfied",
+   true,
+   "ratings unchanged",
+   1136
+  ],
+  [
+   "Unknown->Dissatisfied",
+   true,
+   "violated",
+   5354
+  ],
+  [
+   "Unknown->Satisfied",
+   false,
+   "ratings unchanged",
+   277170
+  ],
+  [
+   "Unknown->Satisfied",
+   true,
+   "held, ratings decreased",
+   6885
+  ],
+  [
+   "Unknown->Satisfied",
+   true,
+   "ratings unchanged",
+   3726
+  ],
+  [
+   "Unknown->Satisfied",
+   true,
+   "violated",
+   7464
+  ]
+ ],
+ "postures": 19683,
+ "seconds": 1282,
+ "selection": {
+  "csro:AirGappedScenario": 1349,
+  "csro:BalancedContainerSecurityScenario": 455,
+  "csro:BasicScenario": 4227,
+  "csro:CICDSecurityScenario": 1338,
+  "csro:CISCompliantScenario": 14,
+  "csro:DevelopmentScenario": 347,
+  "csro:EdgeComputingScenario": 2009,
+  "csro:HardenedScenario": 1899,
+  "csro:HighRiskScenario": 112,
+  "csro:HybridCloudScenario": 296,
+  "csro:ImageSecurityFocusedScenario": 1925,
+  "csro:MicroservicesScenario": 1411,
+  "csro:MixedScenario": 1100,
+  "csro:NISTCompliantScenario": 51,
+  "csro:NetworkHardenedScenario": 473,
+  "csro:OWASPCheatSheetCompliantScenario": 150,
+  "csro:OWASPTop10CompliantScenario": 102,
+  "csro:OutdatedContainersScenario": 821,
+  "csro:ProductionScenario": 141,
+  "csro:RapidPrototypeScenario": 978,
+  "csro:RuntimeHardenedScenario": 485
+ },
+ "switch": [
+  [
+   "csro:AirGappedScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "held, ratings decreased",
+   230
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:BasicScenario",
+   "violated",
+   1674
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:DevelopmentScenario",
+   "held, ratings increased",
+   62
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   870
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:HighRiskScenario",
+   "held, ratings increased",
+   54
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   1280
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "violated",
+   270
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:MicroservicesScenario",
+   "violated",
+   2528
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:MixedScenario",
+   "violated",
+   132
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:NISTCompliantScenario",
+   "held, ratings decreased",
+   72
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:NISTCompliantScenario",
+   "violated",
+   6
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:NetworkHardenedScenario",
+   "violated",
+   242
+  ],
+  [
+   "csro:AirGappedScenario",
+   "csro:OutdatedContainersScenario",
+   "held, ratings increased",
+   1219
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:BasicScenario",
+   "held, ratings increased",
+   431
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings increased",
+   174
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:CICDSecurityScenario",
+   "violated",
+   54
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:CISCompliantScenario",
+   "ratings unchanged",
+   85
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:EdgeComputingScenario",
+   "held, ratings increased",
+   152
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:HardenedScenario",
+   "held, ratings increased",
+   2666
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:MixedScenario",
+   "held, ratings increased",
+   511
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:NetworkHardenedScenario",
+   "held, ratings increased",
+   322
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "held, ratings increased",
+   14
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "violated",
+   2
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings increased",
+   180
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "violated",
+   40
+  ],
+  [
+   "csro:BalancedContainerSecurityScenario",
+   "csro:RuntimeHardenedScenario",
+   "held, ratings increased",
+   542
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   3592
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings decreased",
+   827
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:DevelopmentScenario",
+   "held, ratings increased",
+   611
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   1664
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:HardenedScenario",
+   "ratings unchanged",
+   2841
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:HighRiskScenario",
+   "held, ratings increased",
+   154
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings decreased",
+   1237
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings decreased",
+   1407
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:MicroservicesScenario",
+   "violated",
+   1974
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:MixedScenario",
+   "ratings unchanged",
+   2848
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:NetworkHardenedScenario",
+   "violated",
+   590
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:OutdatedContainersScenario",
+   "held, ratings increased",
+   793
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:OutdatedContainersScenario",
+   "violated",
+   32
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:RapidPrototypeScenario",
+   "held, ratings increased",
+   750
+  ],
+  [
+   "csro:BasicScenario",
+   "csro:RuntimeHardenedScenario",
+   "violated",
+   260
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:AirGappedScenario",
+   "held, ratings increased",
+   54
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "held, ratings decreased",
+   238
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "violated",
+   348
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:BasicScenario",
+   "held, ratings increased",
+   3202
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:DevelopmentScenario",
+   "held, ratings increased",
+   84
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:HardenedScenario",
+   "held, ratings increased",
+   80
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:HardenedScenario",
+   "violated",
+   40
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings increased",
+   1190
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   150
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:MicroservicesScenario",
+   "held, ratings increased",
+   2190
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:MicroservicesScenario",
+   "violated",
+   518
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:NISTCompliantScenario",
+   "held, ratings decreased",
+   162
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:NetworkHardenedScenario",
+   "held, ratings increased",
+   107
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:NetworkHardenedScenario",
+   "violated",
+   22
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "violated",
+   184
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings increased",
+   262
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "violated",
+   44
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:ProductionScenario",
+   "held, ratings decreased",
+   136
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:RapidPrototypeScenario",
+   "held, ratings increased",
+   168
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:RuntimeHardenedScenario",
+   "held, ratings increased",
+   530
+  ],
+  [
+   "csro:CICDSecurityScenario",
+   "csro:RuntimeHardenedScenario",
+   "violated",
+   84
+  ],
+  [
+   "csro:CISCompliantScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "ratings unchanged",
+   36
+  ],
+  [
+   "csro:CISCompliantScenario",
+   "csro:EdgeComputingScenario",
+   "held, ratings increased",
+   56
+  ],
+  [
+   "csro:CISCompliantScenario",
+   "csro:HardenedScenario",
+   "held, ratings increased",
+   54
+  ],
+  [
+   "csro:CISCompliantScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings increased",
+   66
+  ],
+  [
+   "csro:CISCompliantScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "held, ratings increased",
+   96
+  ],
+  [
+   "csro:CISCompliantScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "violated",
+   9
+  ],
+  [
+   "csro:CISCompliantScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings increased",
+   52
+  ],
+  [
+   "csro:CISCompliantScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "violated",
+   4
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:AirGappedScenario",
+   "held, ratings decreased",
+   12
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   24
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:BasicScenario",
+   "held, ratings decreased",
+   1268
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:BasicScenario",
+   "violated",
+   144
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings decreased",
+   140
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:EdgeComputingScenario",
+   "held, ratings decreased",
+   180
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   36
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:HardenedScenario",
+   "held, ratings decreased",
+   38
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings decreased",
+   7
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings decreased",
+   844
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:MicroservicesScenario",
+   "held, ratings decreased",
+   248
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:MicroservicesScenario",
+   "violated",
+   60
+  ],
+  [
+   "csro:DevelopmentScenario",
+   "csro:RapidPrototypeScenario",
+   "violated",
+   1560
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   817
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "held, ratings decreased",
+   88
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:BasicScenario",
+   "violated",
+   1168
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:CISCompliantScenario",
+   "held, ratings decreased",
+   35
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:DevelopmentScenario",
+   "held, ratings increased",
+   345
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:HardenedScenario",
+   "violated",
+   4864
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:HighRiskScenario",
+   "held, ratings increased",
+   77
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   303
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings decreased",
+   758
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "violated",
+   174
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:MicroservicesScenario",
+   "violated",
+   11
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:MixedScenario",
+   "violated",
+   1658
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:NetworkHardenedScenario",
+   "violated",
+   50
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "held, ratings decreased",
+   468
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "violated",
+   24
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings decreased",
+   267
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "violated",
+   18
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:OutdatedContainersScenario",
+   "held, ratings increased",
+   1097
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:RapidPrototypeScenario",
+   "held, ratings increased",
+   123
+  ],
+  [
+   "csro:EdgeComputingScenario",
+   "csro:RuntimeHardenedScenario",
+   "violated",
+   39
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   1988
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "held, ratings decreased",
+   378
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:BasicScenario",
+   "ratings unchanged",
+   3228
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings decreased",
+   530
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:CICDSecurityScenario",
+   "violated",
+   188
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:CISCompliantScenario",
+   "held, ratings decreased",
+   72
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   1238
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings decreased",
+   875
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   164
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings decreased",
+   472
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "violated",
+   737
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:MicroservicesScenario",
+   "violated",
+   72
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:MixedScenario",
+   "ratings unchanged",
+   2464
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:NetworkHardenedScenario",
+   "violated",
+   216
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "held, ratings decreased",
+   298
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings decreased",
+   692
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "violated",
+   117
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:OutdatedContainersScenario",
+   "held, ratings increased",
+   162
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:ProductionScenario",
+   "held, ratings decreased",
+   28
+  ],
+  [
+   "csro:HardenedScenario",
+   "csro:RuntimeHardenedScenario",
+   "violated",
+   488
+  ],
+  [
+   "csro:HighRiskScenario",
+   "csro:AirGappedScenario",
+   "held, ratings decreased",
+   152
+  ],
+  [
+   "csro:HighRiskScenario",
+   "csro:BasicContainerSecurityScenario",
+   "held, ratings decreased",
+   15
+  ],
+  [
+   "csro:HighRiskScenario",
+   "csro:BasicScenario",
+   "held, ratings decreased",
+   243
+  ],
+  [
+   "csro:HighRiskScenario",
+   "csro:EdgeComputingScenario",
+   "held, ratings decreased",
+   371
+  ],
+  [
+   "csro:HighRiskScenario",
+   "csro:MicroservicesScenario",
+   "held, ratings decreased",
+   28
+  ],
+  [
+   "csro:HighRiskScenario",
+   "csro:MixedScenario",
+   "held, ratings decreased",
+   4
+  ],
+  [
+   "csro:HighRiskScenario",
+   "csro:NetworkHardenedScenario",
+   "held, ratings decreased",
+   37
+  ],
+  [
+   "csro:HighRiskScenario",
+   "csro:RuntimeHardenedScenario",
+   "held, ratings decreased",
+   26
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   136
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "held, ratings decreased",
+   159
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:BasicScenario",
+   "held, ratings increased",
+   1075
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings decreased",
+   44
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:CICDSecurityScenario",
+   "violated",
+   16
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:DevelopmentScenario",
+   "held, ratings increased",
+   8
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   84
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:HardenedScenario",
+   "held, ratings increased",
+   628
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:HardenedScenario",
+   "violated",
+   220
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings decreased",
+   270
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "violated",
+   432
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:MicroservicesScenario",
+   "violated",
+   132
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:MixedScenario",
+   "held, ratings increased",
+   42
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:NetworkHardenedScenario",
+   "violated",
+   1
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "held, ratings decreased",
+   72
+  ],
+  [
+   "csro:HybridCloudScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings decreased",
+   48
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   108
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:BasicContainerSecurityScenario",
+   "held, ratings increased",
+   10
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:BasicContainerSecurityScenario",
+   "violated",
+   5
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:BasicScenario",
+   "held, ratings increased",
+   4350
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:DevelopmentScenario",
+   "held, ratings increased",
+   851
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:EdgeComputingScenario",
+   "held, ratings increased",
+   1136
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   120
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:HardenedScenario",
+   "held, ratings increased",
+   2339
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:HardenedScenario",
+   "violated",
+   375
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings increased",
+   32
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   12
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:MicroservicesScenario",
+   "violated",
+   264
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:MixedScenario",
+   "held, ratings increased",
+   92
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:MixedScenario",
+   "violated",
+   86
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "held, ratings decreased",
+   332
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "violated",
+   492
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:OutdatedContainersScenario",
+   "held, ratings increased",
+   54
+  ],
+  [
+   "csro:ImageSecurityFocusedScenario",
+   "csro:RapidPrototypeScenario",
+   "held, ratings increased",
+   760
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   588
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "held, ratings decreased",
+   452
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:BasicScenario",
+   "violated",
+   6063
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings decreased",
+   2212
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:CICDSecurityScenario",
+   "violated",
+   558
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:DevelopmentScenario",
+   "held, ratings increased",
+   49
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   528
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:HardenedScenario",
+   "violated",
+   718
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   842
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:MixedScenario",
+   "violated",
+   261
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:NISTCompliantScenario",
+   "held, ratings decreased",
+   60
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:NISTCompliantScenario",
+   "violated",
+   4
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:NetworkHardenedScenario",
+   "held, ratings increased",
+   570
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "violated",
+   8
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:ProductionScenario",
+   "held, ratings decreased",
+   14
+  ],
+  [
+   "csro:MicroservicesScenario",
+   "csro:RuntimeHardenedScenario",
+   "violated",
+   28
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   938
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:BasicScenario",
+   "ratings unchanged",
+   2914
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   561
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:HardenedScenario",
+   "ratings unchanged",
+   2972
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:HighRiskScenario",
+   "held, ratings increased",
+   14
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings decreased",
+   219
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   34
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings decreased",
+   264
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "violated",
+   176
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:NISTCompliantScenario",
+   "held, ratings decreased",
+   128
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:NetworkHardenedScenario",
+   "violated",
+   30
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "held, ratings decreased",
+   172
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings decreased",
+   52
+  ],
+  [
+   "csro:MixedScenario",
+   "csro:RuntimeHardenedScenario",
+   "violated",
+   515
+  ],
+  [
+   "csro:NISTCompliantScenario",
+   "csro:AirGappedScenario",
+   "held, ratings increased",
+   104
+  ],
+  [
+   "csro:NISTCompliantScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   2
+  ],
+  [
+   "csro:NISTCompliantScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "ratings unchanged",
+   281
+  ],
+  [
+   "csro:NISTCompliantScenario",
+   "csro:CISCompliantScenario",
+   "ratings unchanged",
+   42
+  ],
+  [
+   "csro:NISTCompliantScenario",
+   "csro:HardenedScenario",
+   "held, ratings increased",
+   184
+  ],
+  [
+   "csro:NISTCompliantScenario",
+   "csro:HardenedScenario",
+   "violated",
+   4
+  ],
+  [
+   "csro:NISTCompliantScenario",
+   "csro:MixedScenario",
+   "held, ratings increased",
+   17
+  ],
+  [
+   "csro:NISTCompliantScenario",
+   "csro:RuntimeHardenedScenario",
+   "held, ratings increased",
+   7
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   1200
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "held, ratings decreased",
+   323
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:BasicScenario",
+   "violated",
+   1966
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings decreased",
+   310
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:CICDSecurityScenario",
+   "violated",
+   70
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   16
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:HardenedScenario",
+   "violated",
+   1026
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:HighRiskScenario",
+   "held, ratings increased",
+   68
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   261
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:MixedScenario",
+   "violated",
+   224
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings decreased",
+   4
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "violated",
+   36
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:OutdatedContainersScenario",
+   "held, ratings increased",
+   24
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:ProductionScenario",
+   "held, ratings decreased",
+   44
+  ],
+  [
+   "csro:NetworkHardenedScenario",
+   "csro:RuntimeHardenedScenario",
+   "violated",
+   794
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:AirGappedScenario",
+   "held, ratings increased",
+   9
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:CISCompliantScenario",
+   "held, ratings decreased",
+   32
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:CISCompliantScenario",
+   "violated",
+   52
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:DevelopmentScenario",
+   "held, ratings increased",
+   3
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:EdgeComputingScenario",
+   "held, ratings increased",
+   412
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   28
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:HardenedScenario",
+   "held, ratings increased",
+   746
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings increased",
+   108
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings increased",
+   830
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "violated",
+   36
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:MixedScenario",
+   "held, ratings increased",
+   343
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:NISTCompliantScenario",
+   "held, ratings decreased",
+   16
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "violated",
+   688
+  ],
+  [
+   "csro:OWASPCheatSheetCompliantScenario",
+   "csro:ProductionScenario",
+   "held, ratings decreased",
+   14
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings decreased",
+   26
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:CICDSecurityScenario",
+   "violated",
+   226
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:CISCompliantScenario",
+   "held, ratings decreased",
+   40
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:EdgeComputingScenario",
+   "held, ratings increased",
+   56
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:HardenedScenario",
+   "held, ratings increased",
+   920
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:HardenedScenario",
+   "violated",
+   12
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings increased",
+   63
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   6
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings increased",
+   72
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "violated",
+   16
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:MixedScenario",
+   "held, ratings increased",
+   53
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:NISTCompliantScenario",
+   "held, ratings decreased",
+   126
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:NISTCompliantScenario",
+   "violated",
+   22
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:NetworkHardenedScenario",
+   "held, ratings increased",
+   26
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:NetworkHardenedScenario",
+   "violated",
+   4
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "violated",
+   320
+  ],
+  [
+   "csro:OWASPTop10CompliantScenario",
+   "csro:ProductionScenario",
+   "held, ratings decreased",
+   32
+  ],
+  [
+   "csro:OutdatedContainersScenario",
+   "csro:AirGappedScenario",
+   "held, ratings decreased",
+   2800
+  ],
+  [
+   "csro:OutdatedContainersScenario",
+   "csro:BasicContainerSecurityScenario",
+   "violated",
+   35
+  ],
+  [
+   "csro:OutdatedContainersScenario",
+   "csro:BasicScenario",
+   "held, ratings decreased",
+   2386
+  ],
+  [
+   "csro:OutdatedContainersScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings decreased",
+   18
+  ],
+  [
+   "csro:OutdatedContainersScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings decreased",
+   210
+  ],
+  [
+   "csro:OutdatedContainersScenario",
+   "csro:MicroservicesScenario",
+   "held, ratings decreased",
+   820
+  ],
+  [
+   "csro:OutdatedContainersScenario",
+   "csro:NetworkHardenedScenario",
+   "held, ratings decreased",
+   48
+  ],
+  [
+   "csro:OutdatedContainersScenario",
+   "csro:RapidPrototypeScenario",
+   "held, ratings decreased",
+   1584
+  ],
+  [
+   "csro:OutdatedContainersScenario",
+   "csro:RapidPrototypeScenario",
+   "violated",
+   288
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:AirGappedScenario",
+   "held, ratings increased",
+   30
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "ratings unchanged",
+   756
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:BasicScenario",
+   "held, ratings increased",
+   8
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings increased",
+   1682
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:CISCompliantScenario",
+   "ratings unchanged",
+   72
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:HardenedScenario",
+   "held, ratings increased",
+   24
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:HybridCloudScenario",
+   "held, ratings increased",
+   218
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:MicroservicesScenario",
+   "held, ratings increased",
+   34
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:MixedScenario",
+   "held, ratings increased",
+   87
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:NISTCompliantScenario",
+   "ratings unchanged",
+   240
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:NetworkHardenedScenario",
+   "held, ratings increased",
+   2
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:OWASPCheatSheetCompliantScenario",
+   "held, ratings increased",
+   192
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings increased",
+   536
+  ],
+  [
+   "csro:ProductionScenario",
+   "csro:RuntimeHardenedScenario",
+   "held, ratings increased",
+   22
+  ],
+  [
+   "csro:RapidPrototypeScenario",
+   "csro:AirGappedScenario",
+   "held, ratings decreased",
+   137
+  ],
+  [
+   "csro:RapidPrototypeScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   48
+  ],
+  [
+   "csro:RapidPrototypeScenario",
+   "csro:BasicScenario",
+   "held, ratings decreased",
+   9463
+  ],
+  [
+   "csro:RapidPrototypeScenario",
+   "csro:EdgeComputingScenario",
+   "held, ratings decreased",
+   354
+  ],
+  [
+   "csro:RapidPrototypeScenario",
+   "csro:HardenedScenario",
+   "held, ratings decreased",
+   955
+  ],
+  [
+   "csro:RapidPrototypeScenario",
+   "csro:HighRiskScenario",
+   "held, ratings increased",
+   120
+  ],
+  [
+   "csro:RapidPrototypeScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings decreased",
+   1069
+  ],
+  [
+   "csro:RapidPrototypeScenario",
+   "csro:MicroservicesScenario",
+   "held, ratings decreased",
+   333
+  ],
+  [
+   "csro:RapidPrototypeScenario",
+   "csro:MixedScenario",
+   "held, ratings decreased",
+   176
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:AirGappedScenario",
+   "violated",
+   416
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "held, ratings decreased",
+   211
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:BalancedContainerSecurityScenario",
+   "violated",
+   6
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:BasicScenario",
+   "violated",
+   564
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:CICDSecurityScenario",
+   "held, ratings decreased",
+   470
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:CICDSecurityScenario",
+   "violated",
+   70
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:EdgeComputingScenario",
+   "violated",
+   637
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:HardenedScenario",
+   "violated",
+   1976
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:HybridCloudScenario",
+   "violated",
+   45
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:ImageSecurityFocusedScenario",
+   "held, ratings decreased",
+   36
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:MicroservicesScenario",
+   "violated",
+   820
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:MixedScenario",
+   "violated",
+   1822
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:NISTCompliantScenario",
+   "held, ratings decreased",
+   24
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:NetworkHardenedScenario",
+   "violated",
+   592
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "held, ratings decreased",
+   65
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:OWASPTop10CompliantScenario",
+   "violated",
+   44
+  ],
+  [
+   "csro:RuntimeHardenedScenario",
+   "csro:OutdatedContainersScenario",
+   "held, ratings increased",
+   11
+  ]
+ ],
+ "tie_base": {
+  "exact_matches": 1498,
+  "none": 18167,
+  "order": 18
+ },
+ "tie_changed": {
+  "exact_matches": 129971,
+  "none": 1639755,
+  "order": 1744
+ },
+ "violation_sample": [
+  {
+   "assumption": "CIC-2",
+   "base": "SDUSDSUDD",
+   "from": "csro:AirGappedScenario",
+   "to": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "NET-4",
+   "base": "UUDSDSSUD",
+   "from": "csro:NetworkHardenedScenario",
+   "to": "csro:BasicScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "MON-3",
+   "base": "DDUSUDSSD",
+   "from": "csro:EdgeComputingScenario",
+   "to": "csro:HardenedScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "RTS-2",
+   "base": "DSSUSDSSD",
+   "from": "csro:HardenedScenario",
+   "to": "csro:ImageSecurityFocusedScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "NET-1",
+   "base": "SSUUUDSDS",
+   "from": "csro:HybridCloudScenario",
+   "to": "csro:ImageSecurityFocusedScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "CIC-6",
+   "base": "UUUSDUSUU",
+   "from": "csro:BasicScenario",
+   "to": "csro:AirGappedScenario",
+   "transition": "Unknown->Dissatisfied"
+  },
+  {
+   "assumption": "CIC-2",
+   "base": "SDUSDSDDD",
+   "from": "csro:AirGappedScenario",
+   "to": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "IMG-1",
+   "base": "DUSUDSUDD",
+   "from": "csro:BasicScenario",
+   "to": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "CIC-1",
+   "base": "SSSSSUSSS",
+   "from": "csro:OWASPCheatSheetCompliantScenario",
+   "to": "csro:CISCompliantScenario",
+   "transition": "Satisfied->Unknown"
+  },
+  {
+   "assumption": "AUTH-3",
+   "base": "SUSDSDSUS",
+   "from": "csro:EdgeComputingScenario",
+   "to": "csro:HybridCloudScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "RTS-1",
+   "base": "UDSDUDUUU",
+   "from": "csro:BasicScenario",
+   "to": "csro:EdgeComputingScenario",
+   "transition": "Unknown->Satisfied"
+  },
+  {
+   "assumption": "IMG-2",
+   "base": "SDSUDSDDD",
+   "from": "csro:AirGappedScenario",
+   "to": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "assumption": "NET-4",
+   "base": "USSUDSSDS",
+   "from": "csro:MicroservicesScenario",
+   "to": "csro:CICDSecurityScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "MON-1",
+   "base": "SUSDDUUSS",
+   "from": "csro:MixedScenario",
+   "to": "csro:EdgeComputingScenario",
+   "transition": "Unknown->Dissatisfied"
+  },
+  {
+   "assumption": "HIS-3",
+   "base": "UUUDUSSUD",
+   "from": "csro:MicroservicesScenario",
+   "to": "csro:HardenedScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "assumption": "NET-3",
+   "base": "SUUSDSSUS",
+   "from": "csro:AirGappedScenario",
+   "to": "csro:HybridCloudScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "MON-7",
+   "base": "SUSDUDDUD",
+   "from": "csro:EdgeComputingScenario",
+   "to": "csro:BasicScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "AUTH-3",
+   "base": "SDSDSSUUD",
+   "from": "csro:NetworkHardenedScenario",
+   "to": "csro:RuntimeHardenedScenario",
+   "transition": "Satisfied->Unknown"
+  },
+  {
+   "assumption": "IMG-2",
+   "base": "SSUSDUSDS",
+   "from": "csro:AirGappedScenario",
+   "to": "csro:ImageSecurityFocusedScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "assumption": "RTS-1",
+   "base": "SUUUSSUUD",
+   "from": "csro:CICDSecurityScenario",
+   "to": "csro:HybridCloudScenario",
+   "transition": "Unknown->Satisfied"
+  },
+  {
+   "assumption": "RTS-3",
+   "base": "DDSDDUUSU",
+   "from": "csro:MixedScenario",
+   "to": "csro:AirGappedScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "NET-3",
+   "base": "DSSDDSSUD",
+   "from": "csro:MicroservicesScenario",
+   "to": "csro:BasicScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "NET-1",
+   "base": "DDUUDUDSU",
+   "from": "csro:MixedScenario",
+   "to": "csro:AirGappedScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "assumption": "CIC-1",
+   "base": "SUUUSDSDU",
+   "from": "csro:HardenedScenario",
+   "to": "csro:HybridCloudScenario",
+   "transition": "Unknown->Dissatisfied"
+  },
+  {
+   "assumption": "IMG-3",
+   "base": "SSSSDSSUU",
+   "from": "csro:AirGappedScenario",
+   "to": "csro:HybridCloudScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "HIS-1",
+   "base": "UUDDSSDUD",
+   "from": "csro:RuntimeHardenedScenario",
+   "to": "csro:BasicScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "assumption": "NET-3",
+   "base": "SSUDSSSDS",
+   "from": "csro:MicroservicesScenario",
+   "to": "csro:CICDSecurityScenario",
+   "transition": "Satisfied->Unknown"
+  },
+  {
+   "assumption": "AUTH-3",
+   "base": "USUSUSSSS",
+   "from": "csro:OWASPTop10CompliantScenario",
+   "to": "csro:OWASPCheatSheetCompliantScenario",
+   "transition": "Unknown->Satisfied"
+  },
+  {
+   "assumption": "HIS-1",
+   "base": "USDDDSDSD",
+   "from": "csro:RuntimeHardenedScenario",
+   "to": "csro:MixedScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "MON-6",
+   "base": "DUSSUSUDD",
+   "from": "csro:MicroservicesScenario",
+   "to": "csro:BasicScenario",
+   "transition": "Satisfied->Unknown"
+  },
+  {
+   "assumption": "NET-2",
+   "base": "UDSUDDDUS",
+   "from": "csro:BasicScenario",
+   "to": "csro:AirGappedScenario",
+   "transition": "Dissatisfied->Satisfied"
+  },
+  {
+   "assumption": "IMG-1",
+   "base": "DUSDSUSSS",
+   "from": "csro:HardenedScenario",
+   "to": "csro:OWASPTop10CompliantScenario",
+   "transition": "Satisfied->Unknown"
+  },
+  {
+   "assumption": "CIC-5",
+   "base": "SSSDSUDSU",
+   "from": "csro:ImageSecurityFocusedScenario",
+   "to": "csro:OWASPCheatSheetCompliantScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "IMG-1",
+   "base": "DUSUDSUDS",
+   "from": "csro:BasicScenario",
+   "to": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "RTS-4",
+   "base": "SSSDUDSDD",
+   "from": "csro:MicroservicesScenario",
+   "to": "csro:EdgeComputingScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "RTS-7",
+   "base": "UDUDSDUUU",
+   "from": "csro:BasicScenario",
+   "to": "csro:EdgeComputingScenario",
+   "transition": "Unknown->Satisfied"
+  },
+  {
+   "assumption": "MON-6",
+   "base": "DSDUUDSSD",
+   "from": "csro:EdgeComputingScenario",
+   "to": "csro:HardenedScenario",
+   "transition": "Dissatisfied->Unknown"
+  },
+  {
+   "assumption": "MON-4",
+   "base": "SSUDDSSUD",
+   "from": "csro:MicroservicesScenario",
+   "to": "csro:AirGappedScenario",
+   "transition": "Satisfied->Dissatisfied"
+  },
+  {
+   "assumption": "NET-2",
+   "base": "UUDSDSSUD",
+   "from": "csro:NetworkHardenedScenario",
+   "to": "csro:BasicScenario",
+   "transition": "Satisfied->Unknown"
+  },
+  {
+   "assumption": "IMG-6",
+   "base": "SDUSDSDDD",
+   "from": "csro:AirGappedScenario",
+   "to": "csro:MicroservicesScenario",
+   "transition": "Dissatisfied->Unknown"
+  }
+ ],
+ "violation_size": {
+  "1": 51078,
+  "2": 8529,
+  "3": 1806,
+  "4": 65
+ }
+}

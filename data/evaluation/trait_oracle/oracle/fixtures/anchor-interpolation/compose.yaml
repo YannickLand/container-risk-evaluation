@@ -1,0 +1,7 @@
+services:
+  template:
+    image: alpine:3.20
+    pid: &setting "${ORACLE_PID:-host}"
+  app:
+    image: alpine:3.20
+    pid: *setting

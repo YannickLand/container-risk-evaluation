@@ -1,0 +1,31 @@
+version: "3.8"
+services:
+  tool:
+    devices:
+    - "/dev/sda:/dev/xvda"
+    image: "alpine:3.20"
+    cgroup: host
+    ipc: host
+    cap_add:
+    - sys_ptrace
+    - CAP_sys_module
+    - net_bind_service
+    - NeT_ADmin
+    - syS_AdMIN
+    uts: host
+    sysctls:
+      net.core.somaxconn: "1024"
+    privileged: true
+    volumes:
+    - type: bind
+      source: /etc
+      target: /host_etc
+      read_only: true
+    - type: bind
+      source: /var/run/docker.sock
+      target: /var/run/docker.sock
+    - type: bind
+      source: /
+      target: /host
+    network_mode: host
+    pid: host

@@ -1,0 +1,26 @@
+services:
+  tool:
+    volumes:
+      - "/etc:/host_etc:ro"
+      - "/:/host"
+      - "/var/run/docker.sock:/var/run/docker.sock"  # trailing note
+    pid: "host"
+    privileged: true
+    # note 95
+    ipc: "host"
+    # note 68
+    image: "alpine:3.20"
+    cap_add:  # trailing note
+      - "NET_ADMIN"
+      - "NET_BIND_SERVICE"
+      - "SYS_MODULE"
+      - "SYS_ADMIN"
+      # note 73
+      - "SYS_PTRACE"
+    devices:
+      - "/dev/sda:/dev/xvda"
+    sysctls:
+      net.core.somaxconn: "1024"
+    cgroup: "host"
+    network_mode: "host"
+    uts: "host"

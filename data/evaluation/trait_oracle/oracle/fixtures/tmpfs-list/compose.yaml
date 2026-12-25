@@ -1,0 +1,4 @@
+services:
+  app:
+    image: alpine:3.20
+    tmpfs: ["/mnt/fixture:mode=755,uid=1009,gid=1009"]

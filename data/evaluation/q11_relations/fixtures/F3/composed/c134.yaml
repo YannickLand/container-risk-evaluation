@@ -1,0 +1,36 @@
+---
+x-base1: &base1
+    pid: host
+    devices:
+        - "/dev/sda:/dev/xvda"
+version: "3.9"
+services:
+    # note 46
+    tool:
+        <<: *base1
+        # note 33
+        privileged: true
+        ipc: host
+        volumes:
+            - "/var/run/docker.sock:/var/run/docker.sock"
+            - "/etc:/host_etc:ro"
+            - "/:/host"
+        image: "alpine:3.20"
+        # note 2
+        uts: host
+        healthcheck:  # trailing note
+            test:
+                - CMD  # trailing note
+                - "true"
+            interval: "30s"
+        sysctls:
+            net.core.somaxconn: "1024"
+        cgroup: host
+        cap_add:  # trailing note
+            # note 30
+            - SYS_ADMIN
+            - SYS_PTRACE
+            - NET_BIND_SERVICE
+            - NET_ADMIN
+            - SYS_MODULE  # trailing note
+        network_mode: host

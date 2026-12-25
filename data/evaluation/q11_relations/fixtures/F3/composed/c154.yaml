@@ -1,0 +1,31 @@
+services:
+  tool:
+    sysctls:
+      net.core.somaxconn: "1024"
+    privileged: true
+    pid: "host"
+    ipc: "host"
+    network_mode: "host"
+    devices:
+    - "/dev/sda:/dev/xvda"
+    image: "alpine:3.20"
+    cgroup: "host"
+    cap_add:
+    - "sys_admin"
+    - "SYS_PTRACE"
+    - "CAP_net_bind_service"
+    - "net_admin"
+    - "SYS_MOduLE"
+    uts: "host"
+    volumes:
+    - type: "bind"
+      source: "/"
+      target: "/host"
+    - type: "bind"
+      source: "/var/run/docker.sock"
+      target: "/var/run/docker.sock"
+    - type: "bind"
+      source: "/etc"
+      target: "/host_etc"
+      read_only: true
+    container_name: "tool-ctr"

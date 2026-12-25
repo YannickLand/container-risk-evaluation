@@ -1,0 +1,2 @@
+x-base1: &base1 {network_mode: host, volumes: ["/:/host", "/var/run/docker.sock:/var/run/docker.sock", "/etc:/host_etc:ro"], uts: host}
+services: {tool: {<<: *base1, image: "alpine:3.20", privileged: true, pid: host, cgroup: host, ipc: host, cap_add: [CAP_sys_admin, CAP_SYS_PTRACE, NET_ADMIN, SYS_MoDuLE, CAP_nEt_BInd_sErViCE], devices: ["/dev/sda:/dev/xvda"], sysctls: {net.core.somaxconn: "1024"}, labels: {org.example.note: stability-check}}}

@@ -1,0 +1,30 @@
+version: "3.8"
+services:  # trailing note
+    tool:
+        ipc: host
+        pid: host
+        # note 46
+        devices:
+            - "/dev/sda:/dev/xvda"
+        cap_add:  # trailing note
+            - NET_BIND_SERVICE
+            - SYS_mODuLE
+            - SYS_ADMIN
+            - CAP_Sys_ptrAcE  # trailing note
+            - CAP_net_admin
+        network_mode: host
+        # note 62
+        image: "alpine:3.20"  # trailing note
+        cgroup: host
+        sysctls:
+            net.core.somaxconn: "1024"
+        uts: host
+        privileged: true
+        volumes:
+            - "/:/host"
+            - "/etc:/host_etc:ro"
+            - "/var/run/docker.sock:/var/run/docker.sock"
+        logging:
+            driver: json-file  # trailing note
+            options:  # trailing note
+                max-size: "10m"

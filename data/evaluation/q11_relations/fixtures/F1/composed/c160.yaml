@@ -1,0 +1,31 @@
+---
+x-base1: &base1
+  volumes:
+  - type: "bind"
+    source: "/var"
+    target: "/host-var"
+  ports:
+  # note 85
+  - "3000:3000"
+version: "3.8"
+# note 43
+services:
+  # note 36
+  analyzer:  # trailing note
+    <<: *base1
+    image: "analyzer:latest"
+    user: "1001:1001"
+    pid: "host"
+    cgroup: "host"  # trailing note
+    cap_drop:  # trailing note
+    # note 32
+    - "ALL"
+    cap_add:
+    - "SYS_PTRACE"
+    networks:  # trailing note
+      reverse-proxy:
+# note 69
+networks:
+  # note 32
+  reverse-proxy:
+    external: true

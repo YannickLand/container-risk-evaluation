@@ -1,0 +1,4 @@
+include: [module/compose.yaml]
+services:
+  baseline:
+    image: alpine:3.20

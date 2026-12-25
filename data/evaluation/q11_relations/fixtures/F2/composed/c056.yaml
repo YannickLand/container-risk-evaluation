@@ -1,0 +1,20 @@
+x-base1: &base1
+    security_opt: ['no-new-privileges:true']
+    networks:  # trailing note
+        backend:
+services:
+    app:
+        <<: *base1
+        volumes: ['data:/data']
+        user: '10001:10001'  # trailing note
+        expose: ['8080']
+        cap_drop: ['CAP_ALL']
+        tmpfs: ['/tmp']
+        read_only: true
+        image: 'alpine:3.20'  # trailing note
+networks:
+    backend:
+        internal: true
+volumes:
+    # note 65
+    data: {}

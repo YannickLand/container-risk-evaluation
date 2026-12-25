@@ -1,0 +1,4 @@
+#!/bin/sh
+if [ "$1" = "--version" ]; then echo "Haskell Dockerfile Linter 2.12.0"; exit 0; fi
+echo "fatal: internal error" >&2
+exit 2

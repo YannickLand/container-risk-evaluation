@@ -1,0 +1,16 @@
+services:
+  app:
+    image: alpine:3.20
+    networks: [net]
+networks:
+  net:
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.0.2.0/24
+          ip_range: 192.0.2.0/26
+          gateway: 192.0.2.1
+          aux_addresses:
+            fixture: 192.0.2.2
+      options:
+        fixture: "0"

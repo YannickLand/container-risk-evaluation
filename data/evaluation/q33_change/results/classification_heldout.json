@@ -1,0 +1,1832 @@
+{
+ "set": "held-out",
+ "rules": "classify.py (fixed before the tool run)",
+ "counts": {
+  "service-level": 28,
+  "irrelevant": 52,
+  "identical": 13,
+  "unmodelled-relevant": 3,
+  "modelled-other": 25,
+  "mixed": 2,
+  "unresolved": 10,
+  "modelled-relevant": 3
+ },
+ "pairs": [
+  {
+   "id": "P0000",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "iot-agent.expose changed",
+    "iot-agent.networks changed",
+    "iot-agent.ports changed",
+    "iot-agent.volumes changed",
+    "iot-agent decision-relevant traits: +['privileged_host_volume'] -[]",
+    "service added: iotcarsrv",
+    "mongodb.networks changed",
+    "orion.networks changed",
+    "top-level networks changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0001",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0002",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0003",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "unmodelled-relevant",
+   "reason": "",
+   "details": [
+    "iot-agent.image pinning untagged -> tag"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0004",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "iot-agent.expose changed",
+    "mongodb.expose changed",
+    "mongodb.ports changed",
+    "orion.expose changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0005",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0006",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0007",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0008",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "unmodelled-relevant",
+   "reason": "",
+   "details": [
+    "orion.image pinning untagged -> tag"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0009",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0010",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0011",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0012",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0013",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0014",
+   "repo": "Engineering-Research-and-Development/iotagent-opcua",
+   "path": "test/docker-compose-test.yml",
+   "class": "unmodelled-relevant",
+   "reason": "",
+   "details": [
+    "orion.image pinning untagged -> tag"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0015",
+   "repo": "Gr33ndev/OpenAmpere",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0016",
+   "repo": "Gr33ndev/OpenAmpere",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0017",
+   "repo": "Gr33ndev/OpenAmpere",
+   "path": "docker-compose.yml",
+   "class": "mixed",
+   "reason": "",
+   "details": [
+    "openampere.cap_drop changed",
+    "openampere.security_opt changed",
+    "openampere decision-relevant traits: +['cap_drop_all'] -['cap_add_CAP_NET_BIND_SERVICE']"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0018",
+   "repo": "Gr33ndev/OpenAmpere",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0019",
+   "repo": "Gr33ndev/OpenAmpere",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0020",
+   "repo": "Gr33ndev/OpenAmpere",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0021",
+   "repo": "LGDiMaggio/predictive-maintenance-mcp",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "mcp-server.volumes changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0022",
+   "repo": "LGDiMaggio/predictive-maintenance-mcp",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0023",
+   "repo": "LGDiMaggio/predictive-maintenance-mcp",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "mcp-server.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0048",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "modbus-sim.ports changed",
+    "opcua-sim.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0049",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0050",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "prometheus.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0051",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0052",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "grafana.ports changed",
+    "service added: grafana-proxy"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0053",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0054",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0055",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0056",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "kafka.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0057",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0058",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0059",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0060",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0061",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0062",
+   "repo": "Navid-Moradimehr/Ravan",
+   "path": "docker/docker-compose.yml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "api-service.profiles changed"
+   ],
+   "flags": {
+    "feature_change": true,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0063",
+   "repo": "Veldkornet/ha-hyxi-cloud",
+   "path": "dev_env/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0064",
+   "repo": "Veldkornet/ha-hyxi-cloud",
+   "path": "dev_env/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "homeassistant.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0065",
+   "repo": "Veldkornet/ha-hyxi-cloud",
+   "path": "dev_env/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0066",
+   "repo": "Veldkornet/ha-hyxi-cloud",
+   "path": "dev_env/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0082",
+   "repo": "Zoel-Manchon/pyscan",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0110",
+   "repo": "com-pas/compas-sitipe-service",
+   "path": "docker/docker-compose-m1.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0168",
+   "repo": "ezhuk/bacnet-mcp",
+   "path": "docker-compose.yml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "bacnet-mcp.env_file changed"
+   ],
+   "flags": {
+    "feature_change": true,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0169",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose-ai.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0170",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose-ai.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0171",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose-ai.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: ai",
+    "service added: ai-train",
+    "service removed: crose-ai",
+    "service removed: crose-ai-train",
+    "service removed: crose-vllm",
+    "service added: vllm"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0172",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose-ai.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: volume-init"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0173",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "nodered-prod.volumes changed",
+    "nodered-staging.volumes changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0174",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "top-level networks changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0175",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: crose-volume-init",
+    "crose-web.volumes changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0176",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0177",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0178",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: crose-ai",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0179",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: crose-db",
+    "service removed: crose-volume-init",
+    "service removed: crose-web",
+    "service removed: crose-webdav",
+    "service added: db",
+    "service added: volume-init",
+    "service added: web",
+    "service added: webdav"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0180",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0181",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "db.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0182",
+   "repo": "feitasIoT/CRose",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "db.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0183",
+   "repo": "feitasIoT/CRose",
+   "path": "webdav/compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "app.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0184",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/docker-compose.clickhouse.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "clickhouse.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0185",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/docker-compose.cluster.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0186",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/docker-compose.cluster.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0187",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/docker-compose.vps-cluster.yml",
+   "class": "unresolved",
+   "reason": "not parsable",
+   "details": []
+  },
+  {
+   "id": "P0188",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/docker-compose.vps-cluster.yml",
+   "class": "unresolved",
+   "reason": "not parsable",
+   "details": []
+  },
+  {
+   "id": "P0189",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/docker-compose.vps-cluster.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: ispf-server-2",
+    "service added: ispf-server-3",
+    "service added: ispf-server-worker-1",
+    "service added: nats"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0190",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0191",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "modbus-tcp.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0192",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: http",
+    "service added: snmp"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0193",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: iec104"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0194",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: ethernet-ip"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0195",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: dlms"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0196",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: modbus-udp"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0197",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/driver-interop/docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: modbus-rtu"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0198",
+   "repo": "iot-solutions-ru/ispf",
+   "path": "deploy/edge/arm64/docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0199",
+   "repo": "iplus-framework/iPlus",
+   "path": "deploy/docker/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0200",
+   "repo": "lgustavopalmieri/microbroker-mqtt-edge",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "microbroker-mqtt-edge.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0201",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.external-llm.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0202",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "mixed",
+   "reason": "",
+   "details": [
+    "honeyai.cap_drop changed",
+    "honeyai.networks changed",
+    "honeyai.read_only changed",
+    "honeyai.security_opt changed",
+    "honeyai.tmpfs changed",
+    "honeyai.volumes changed",
+    "honeyai decision-relevant traits: +['cap_drop_all', 'privileged_host_volume', 'read_only_filesystem'] -['cap_add_CAP_NET_BIND_SERVICE']",
+    "ollama.networks changed",
+    "ollama decision-relevant traits: +[] -['external_network']",
+    "ollama-pull.networks changed",
+    "ollama-pull decision-relevant traits: +[] -['external_network']",
+    "top-level networks changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0203",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0204",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "honeyai.ports changed (interpolated)"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": true
+   }
+  },
+  {
+   "id": "P0205",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "honeyai.ports changed (interpolated)"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": true
+   }
+  },
+  {
+   "id": "P0206",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0207",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "honeyai.volumes changed",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0208",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0209",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0210",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0211",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "honeyai.ports changed (interpolated)"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": true
+   }
+  },
+  {
+   "id": "P0212",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "unresolved",
+   "reason": "",
+   "details": [
+    "honeyai.ports changed (interpolated)"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": true
+   }
+  },
+  {
+   "id": "P0213",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "honeyai.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0214",
+   "repo": "martidu4/honey-ai",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "honeyai.ports changed (interpolated)",
+    "honeyai.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": true
+   }
+  },
+  {
+   "id": "P0215",
+   "repo": "martidu4/honey-ai",
+   "path": "honeyfs/opt/app/docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0216",
+   "repo": "mehmetemredereli9-glitch/FabrikaVerimlilik",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: aspire-dashboard"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0217",
+   "repo": "mehmetemredereli9-glitch/FabrikaVerimlilik",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: postgres",
+    "top-level volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0218",
+   "repo": "mehmetemredereli9-glitch/FabrikaVerimlilik",
+   "path": "docker-compose.yml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0219",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: broker-observed",
+    "service added: postgres-observed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0220",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0221",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0222",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0223",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/andromeda/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: broker-retiring",
+    "service added: postgres-retiring"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0224",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/base/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0225",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/base/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0226",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/multi/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "broker-a.extends changed",
+    "broker-b.extends changed",
+    "service removed: broker-bounded",
+    "broker-c.extends changed",
+    "broker-d.extends changed",
+    "broker-e.extends changed",
+    "broker-f.extends changed",
+    "service removed: broker-g",
+    "postgres-a.extends changed",
+    "postgres-b.extends changed",
+    "service removed: postgres-bounded",
+    "postgres-c.extends changed",
+    "postgres-d.extends changed",
+    "postgres-e.extends changed",
+    "postgres-f.extends changed",
+    "service removed: postgres-g",
+    "runner.extends changed",
+    "runner.image pinning tag -> untagged",
+    "runner.profiles changed",
+    "runner.volumes changed",
+    "runner decision-relevant traits: +[] -['privileged_host_volume']"
+   ],
+   "flags": {
+    "feature_change": true,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0227",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/multi/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0228",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/multi/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0229",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: broker-burst-direct",
+    "service added: broker-burst-pooled",
+    "service added: broker-concurrency",
+    "service added: broker-crowded",
+    "service added: broker-direct",
+    "service added: broker-dormant",
+    "service added: broker-pooled-durable",
+    "service added: broker-provisioning",
+    "service added: broker-resilience",
+    "service added: broker-thrash",
+    "service added: broker-wide",
+    "service added: broker-zipf",
+    "service added: pgbouncer-burst-pooled",
+    "service added: pgbouncer-concurrency",
+    "service added: pgbouncer-crowded",
+    "service added: pgbouncer-dormant",
+    "service added: pgbouncer-pooled-durable",
+    "service added: pgbouncer-provisioning",
+    "service added: pgbouncer-resilience",
+    "service added: pgbouncer-thrash",
+    "service added: pgbouncer-wide",
+    "service added: pgbouncer-zipf",
+    "service added: postgres-burst-direct",
+    "service added: postgres-burst-pooled",
+    "service added: postgres-concurrency",
+    "service added: postgres-crowded",
+    "service added: postgres-direct",
+    "service added: postgres-dormant",
+    "service added: postgres-pooled-durable",
+    "service added: postgres-provisioning",
+    "service added: postgres-resilience",
+    "service added: postgres-thrash",
+    "service added: postgres-wide",
+    "service added: postgres-zipf"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0230",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0231",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0232",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/pgbouncer/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0233",
+   "repo": "mskvarc/andromeda",
+   "path": "tools/andromeda-test-suite/stacks/templates/docker-compose.yaml",
+   "class": "identical",
+   "reason": "parsed configurations equal",
+   "details": []
+  },
+  {
+   "id": "P0251",
+   "repo": "quentinnippert/bacnet-simulator",
+   "path": "docker-compose.dev.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "bacnet-lab.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0252",
+   "repo": "radikonreturn/manufacture-balance",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "dashboard.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0253",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose-host.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: app",
+    "service added: ohp"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0254",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose-host.yml",
+   "class": "modelled-relevant",
+   "reason": "",
+   "details": [
+    "ohp.network_mode changed",
+    "ohp.volumes changed",
+    "ohp decision-relevant traits: +['host_network'] -[]"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0255",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose-host.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "ohp.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0256",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose-host.yml",
+   "class": "modelled-relevant",
+   "reason": "",
+   "details": [
+    "ohp.network_mode changed",
+    "ohp.ports changed",
+    "ohp decision-relevant traits: +[] -['host_network']"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0257",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: docker_service"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0258",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: modules"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0259",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "modelled-relevant",
+   "reason": "",
+   "details": [
+    "modules.ports changed",
+    "modules.volumes changed",
+    "modules decision-relevant traits: +['privileged_host_volume'] -[]"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0260",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "modelled-other",
+   "reason": "",
+   "details": [
+    "modules.ports changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0261",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0262",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: modules"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0263",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0264",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: elasticsearch",
+    "service removed: mongodb"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0265",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service added: grafana"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0266",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0267",
+   "repo": "referefref/Python-Honeypot-nx",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0283",
+   "repo": "sagoo-cloud/sagooiot",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "service removed: nginx"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0284",
+   "repo": "sagoo-cloud/sagooiot",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0285",
+   "repo": "sagoo-cloud/sagooiot",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "class": "service-level",
+   "reason": "",
+   "details": [
+    "emqx.volumes changed",
+    "mysql.volumes changed",
+    "service added: nginx",
+    "service added: sagoo-iot-open",
+    "tdengine.volumes changed"
+   ],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0286",
+   "repo": "sagoo-cloud/sagooiot",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "class": "unresolved",
+   "reason": "not parsable",
+   "details": []
+  },
+  {
+   "id": "P0287",
+   "repo": "sagoo-cloud/sagooiot",
+   "path": "manifest/docker-compose/docker-compose.yaml",
+   "class": "unresolved",
+   "reason": "not parsable",
+   "details": []
+  },
+  {
+   "id": "P0288",
+   "repo": "silverlabs-dev/Silver-OPCUA-Toolkit",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0289",
+   "repo": "silverlabs-dev/Silver-OPCUA-Toolkit",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  },
+  {
+   "id": "P0290",
+   "repo": "silverlabs-dev/Silver-OPCUA-Toolkit",
+   "path": "docker-compose.yml",
+   "class": "irrelevant",
+   "reason": "",
+   "details": [],
+   "flags": {
+    "feature_change": false,
+    "interpolated_change": false
+   }
+  }
+ ]
+}

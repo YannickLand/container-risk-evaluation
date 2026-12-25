@@ -1,0 +1,7 @@
+services:
+  app:
+    image: alpine:3.20
+    pid: host
+    profiles: [oracle-eval, oracle-other]
+  baseline:
+    image: alpine:3.20

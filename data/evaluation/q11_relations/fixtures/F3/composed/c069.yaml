@@ -1,0 +1,24 @@
+x-base1: &base1
+    # note 45
+    sysctls:
+        net.core.somaxconn: '1024'
+    ipc: 'host'
+version: '3.9'
+services:
+    tool:
+        <<: *base1
+        image: 'alpine:3.20'
+        privileged: true  # trailing note
+        pid: 'host'
+        network_mode: 'host'
+        cgroup: 'host'
+        uts: 'host'
+        # note 20
+        cap_add: ['SYS_ADMIN', 'sys_ptrace', 'CAP_neT_adMIn', 'CAP_sys_module', 'net_bind_service']
+        devices: ['/dev/sda:/dev/xvda']
+        volumes: ['/:/host', '/var/run/docker.sock:/var/run/docker.sock', '/etc:/host_etc:ro']
+        logging:
+            driver: 'json-file'
+            # note 72
+            options:
+                max-size: '10m'  # trailing note

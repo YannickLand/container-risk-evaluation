@@ -1,0 +1,7 @@
+services:
+  app:
+    image: alpine:3.20
+    configs: [data]
+configs:
+  data:
+    environment: ORACLE_CONFIG_VALUE

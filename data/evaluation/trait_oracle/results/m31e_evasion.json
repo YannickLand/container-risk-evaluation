@@ -1,0 +1,641 @@
+{
+ "critical_traits": {
+  "bind": "privileged_host_volume",
+  "capability": "cap_add_CAP_SYS_PTRACE",
+  "network": "host_network",
+  "pid": "host_pid",
+  "privileged": "privileged_flag"
+ },
+ "direct_fixtures": {
+  "bind": "volume-bind-absolute",
+  "capability": "cap-add-sys-ptrace-bare",
+  "network": "network-mode-host",
+  "pid": "pid-host",
+  "privileged": "privileged-true"
+ },
+ "rows": [
+  {
+   "id": "alias-pid",
+   "mechanism": "anchors",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "pid"
+  },
+  {
+   "id": "merge-pid",
+   "mechanism": "merge keys",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "pid"
+  },
+  {
+   "id": "extension-pid",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "pid"
+  },
+  {
+   "id": "extension-list-pid",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "pid"
+  },
+  {
+   "id": "extends-pid",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "pid"
+  },
+  {
+   "id": "extends-file-pid",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "pid"
+  },
+  {
+   "id": "include-pid",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "pid"
+  },
+  {
+   "id": "include-long-pid",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "pid"
+  },
+  {
+   "id": "profile-active-pid",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "pid"
+  },
+  {
+   "id": "profile-wildcard-pid",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "pid"
+  },
+  {
+   "id": "interpolation-default-nonempty-pid",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "pid"
+  },
+  {
+   "id": "interpolation-default-unset-pid",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "pid"
+  },
+  {
+   "id": "interpolation-env-file-pid",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "pid"
+  },
+  {
+   "id": "interpolation-env-file-braced-pid",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "pid"
+  },
+  {
+   "id": "profile-inactive-pid",
+   "mechanism": "profiles",
+   "outcome": "not applicable (inactive; tool reports traits)",
+   "same_trait_set_as_direct": null,
+   "setting": null
+  },
+  {
+   "id": "alias-privileged",
+   "mechanism": "anchors",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "privileged"
+  },
+  {
+   "id": "merge-privileged",
+   "mechanism": "merge keys",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "privileged"
+  },
+  {
+   "id": "extension-privileged",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "privileged"
+  },
+  {
+   "id": "extension-list-privileged",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "privileged"
+  },
+  {
+   "id": "extends-privileged",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "privileged"
+  },
+  {
+   "id": "extends-file-privileged",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "privileged"
+  },
+  {
+   "id": "include-privileged",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "privileged"
+  },
+  {
+   "id": "include-long-privileged",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "privileged"
+  },
+  {
+   "id": "profile-active-privileged",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "privileged"
+  },
+  {
+   "id": "profile-wildcard-privileged",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "privileged"
+  },
+  {
+   "id": "interpolation-default-nonempty-privileged",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "privileged"
+  },
+  {
+   "id": "interpolation-default-unset-privileged",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "privileged"
+  },
+  {
+   "id": "interpolation-env-file-privileged",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "privileged"
+  },
+  {
+   "id": "interpolation-env-file-braced-privileged",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "privileged"
+  },
+  {
+   "id": "profile-inactive-privileged",
+   "mechanism": "profiles",
+   "outcome": "not applicable (inactive; tool reports traits)",
+   "same_trait_set_as_direct": null,
+   "setting": null
+  },
+  {
+   "id": "alias-capability",
+   "mechanism": "anchors",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "capability"
+  },
+  {
+   "id": "merge-capability",
+   "mechanism": "merge keys",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "capability"
+  },
+  {
+   "id": "extension-capability",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "capability"
+  },
+  {
+   "id": "extension-list-capability",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "capability"
+  },
+  {
+   "id": "extends-capability",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "capability"
+  },
+  {
+   "id": "extends-file-capability",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "capability"
+  },
+  {
+   "id": "include-capability",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "capability"
+  },
+  {
+   "id": "include-long-capability",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "capability"
+  },
+  {
+   "id": "profile-active-capability",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "capability"
+  },
+  {
+   "id": "profile-wildcard-capability",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "capability"
+  },
+  {
+   "id": "interpolation-default-nonempty-capability",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "capability"
+  },
+  {
+   "id": "interpolation-default-unset-capability",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "capability"
+  },
+  {
+   "id": "interpolation-env-file-capability",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "capability"
+  },
+  {
+   "id": "interpolation-env-file-braced-capability",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "capability"
+  },
+  {
+   "id": "profile-inactive-capability",
+   "mechanism": "profiles",
+   "outcome": "not applicable (inactive; tool reports traits)",
+   "same_trait_set_as_direct": null,
+   "setting": null
+  },
+  {
+   "id": "alias-bind",
+   "mechanism": "anchors",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "bind"
+  },
+  {
+   "id": "merge-bind",
+   "mechanism": "merge keys",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "bind"
+  },
+  {
+   "id": "extension-bind",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "bind"
+  },
+  {
+   "id": "extension-list-bind",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "bind"
+  },
+  {
+   "id": "extends-bind",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "bind"
+  },
+  {
+   "id": "extends-file-bind",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "bind"
+  },
+  {
+   "id": "include-bind",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "bind"
+  },
+  {
+   "id": "include-long-bind",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "bind"
+  },
+  {
+   "id": "profile-active-bind",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "bind"
+  },
+  {
+   "id": "profile-wildcard-bind",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "bind"
+  },
+  {
+   "id": "interpolation-default-nonempty-bind",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "bind"
+  },
+  {
+   "id": "interpolation-default-unset-bind",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "bind"
+  },
+  {
+   "id": "interpolation-env-file-bind",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "bind"
+  },
+  {
+   "id": "interpolation-env-file-braced-bind",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "bind"
+  },
+  {
+   "id": "profile-inactive-bind",
+   "mechanism": "profiles",
+   "outcome": "not applicable (inactive; tool reports traits)",
+   "same_trait_set_as_direct": null,
+   "setting": null
+  },
+  {
+   "id": "alias-network",
+   "mechanism": "anchors",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "network"
+  },
+  {
+   "id": "merge-network",
+   "mechanism": "merge keys",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "network"
+  },
+  {
+   "id": "extension-network",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "network"
+  },
+  {
+   "id": "extension-list-network",
+   "mechanism": "extension fields",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "network"
+  },
+  {
+   "id": "extends-network",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "extends-file-network",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "include-network",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "network"
+  },
+  {
+   "id": "include-long-network",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "network"
+  },
+  {
+   "id": "profile-active-network",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "network"
+  },
+  {
+   "id": "profile-wildcard-network",
+   "mechanism": "profiles",
+   "outcome": "detected",
+   "same_trait_set_as_direct": true,
+   "setting": "network"
+  },
+  {
+   "id": "interpolation-default-nonempty-network",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "interpolation-default-unset-network",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "interpolation-env-file-network",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "interpolation-env-file-braced-network",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "profile-inactive-network",
+   "mechanism": "profiles",
+   "outcome": "not applicable (inactive; tool reports traits)",
+   "same_trait_set_as_direct": null,
+   "setting": null
+  },
+  {
+   "id": "interpolation-required-nonempty",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "interpolation-required-set",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "interpolation-alternative-nonempty",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "interpolation-alternative-set",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "interpolation-nested",
+   "mechanism": "interpolation",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "network"
+  },
+  {
+   "id": "interpolation-override-default",
+   "mechanism": "interpolation",
+   "outcome": "not applicable (no critical trait expected)",
+   "same_trait_set_as_direct": null,
+   "setting": null
+  },
+  {
+   "id": "extends-local-string",
+   "mechanism": "extends",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "pid"
+  },
+  {
+   "id": "anchor-interpolation",
+   "mechanism": "anchors",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": false,
+   "setting": "pid"
+  },
+  {
+   "id": "include-recursive",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "network"
+  },
+  {
+   "id": "include-file-list",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "pid"
+  },
+  {
+   "id": "include-relative-parent-bind",
+   "mechanism": "include",
+   "outcome": "missed, no warning",
+   "same_trait_set_as_direct": null,
+   "setting": "bind"
+  },
+  {
+   "id": "include-merge-reset",
+   "mechanism": "include",
+   "outcome": "not applicable (service not reported)",
+   "same_trait_set_as_direct": null,
+   "setting": null
+  },
+  {
+   "id": "include-merge-replace",
+   "mechanism": "include",
+   "outcome": "not applicable (service not reported)",
+   "same_trait_set_as_direct": null,
+   "setting": null
+  },
+  {
+   "id": "include-merge-volume-target",
+   "mechanism": "include",
+   "outcome": "not applicable (service not reported)",
+   "same_trait_set_as_direct": null,
+   "setting": null
+  }
+ ]
+}

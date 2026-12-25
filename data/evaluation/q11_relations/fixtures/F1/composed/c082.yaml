@@ -1,0 +1,2 @@
+services: {analyzer: {image: "analyzer:latest", user: "1001:1001", ports: ["3000:3000"], pid: host, cgroup: host, cap_drop: [all], cap_add: [CAP_sys_ptrace], networks: {reverse-proxy: null}, volumes: ["/var:/host-var"]}}  # trailing note
+networks: {reverse-proxy: {external: true}}

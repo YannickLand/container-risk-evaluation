@@ -1,0 +1,6 @@
+x-settings: &settings
+  cap_add: ["SYS_PTRACE"]
+services:
+  app:
+    image: alpine:3.20
+    <<: *settings

@@ -1,0 +1,4 @@
+x-base1: &base1 {cap_drop: [ALL], networks: {lan: null}, logging: {driver: json-file, options: {max-size: "10m"}}}
+networks: {front: {}, back: {internal: true}, lan: {driver: macvlan, driver_opts: {parent: eth0}}, ext: {external: true, name: shared-net}}
+services: {web: {cap_drop: &v2 [ALL], read_only: true, image: "nginx:1.27-alpine", ports: ["80:80", "127.0.0.1:8443:443/tcp"], cap_add: [NET_BIND_SERVICE], networks: {front: null, back: null}, healthcheck: {test: [CMD, "true"], interval: "30s"}}, api: {user: "1000:1000", networks: {back: {aliases: [api]}, ext: null}, image: "alpine:3.20", expose: ["8000"], restart: always}, edge: {<<: *base1, cap_add: [NET_ADMIN, NET_RAW], image: "alpine:3.20"}, db: {user: "999:999", volumes: ["db:/var/lib/data", "./conf:/conf", "/srv/backup:/backup:ro"], cap_drop: *v2, image: "alpine:3.20", networks: {back: null}, restart: unless-stopped}}
+volumes: {db: {}}

@@ -1,0 +1,79 @@
+x-base1: &base1
+    user: "1000:1000"
+    # note 23
+    expose:
+    - "8000"
+services:
+    web:
+        image: "nginx:1.27-alpine"
+        # note 62
+        ports:
+        # note 22
+        -   target: 80
+            published: "80"  # trailing note
+        -   target: 443
+            published: "8443"  # trailing note
+            # note 44
+            host_ip: "127.0.0.1"
+            protocol: "tcp"
+        networks:  # trailing note
+        - "front"
+        - "back"
+        cap_drop: &v2
+        - "ALL"
+        cap_add:
+        - "NET_BIND_SERVICE"
+        # note 22
+        read_only: true
+        labels:
+            org.example.note: "stability-check"
+    api:
+        # note 86
+        <<: *base1
+        image: "alpine:3.20"
+        networks:
+            back:
+                aliases:
+                - "api"  # trailing note
+            ext:
+        container_name: "api-ctr"
+    # note 80
+    db:
+        image: "alpine:3.20"
+        user: "999:999"
+        networks:
+        - "back"
+        volumes:
+        - "db:/var/lib/data"
+        - "/srv/backup:/backup:ro"
+        - "./conf:/conf"  # trailing note
+        cap_drop: *v2  # trailing note
+        container_name: "db-ctr"
+    # note 75
+    edge:
+        image: "alpine:3.20"  # trailing note
+        # note 89
+        networks:
+        - "lan"  # trailing note
+        cap_add:
+        - "NET_ADMIN"
+        - "NET_RAW"
+        cap_drop: *v2
+        logging:
+            driver: "json-file"
+            options:
+                max-size: "10m"  # trailing note
+networks:
+    front: {}
+    back:
+        internal: true
+    # note 37
+    lan:
+        driver: "macvlan"
+        driver_opts:
+            parent: "eth0"
+    ext:
+        external: true
+        name: "shared-net"
+volumes:
+    db: {}

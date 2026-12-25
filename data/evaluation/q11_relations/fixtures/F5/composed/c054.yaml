@@ -1,0 +1,67 @@
+# note 75
+x-base1: &base1
+    networks:
+        front:  # trailing note
+        back:
+    ports:
+    -   target: 80
+        published: '8080'
+        protocol: 'tcp'
+        # note 37
+        mode: 'ingress'
+    -   target: 53
+        published: '5353'
+        host_ip: '127.0.0.1'
+        protocol: 'udp'
+services:
+    app:
+        <<: *base1  # trailing note
+        image: 'alpine:3.20'
+        # note 51
+        user: '1000:1000'
+        # note 35
+        volumes:
+        -   type: 'bind'
+            source: '/srv/data'
+            target: '/data'
+            read_only: true
+        -   type: 'bind'
+            source: '/var/log/app'
+            # note 0
+            target: '/logs'
+        -   type: 'bind'
+            source: './conf'  # trailing note
+            target: '/conf'
+            read_only: true
+        -   type: 'volume'
+            source: 'cache'  # trailing note
+            target: '/cache'
+        -   type: 'tmpfs'
+            target: '/run'
+        cap_add:  # trailing note
+        # note 7
+        - 'SYS_PTRACE'
+        cap_drop:  # trailing note
+        - 'CAP_ALL'
+        # note 40
+        restart: 'always'
+    worker:
+        image: 'alpine:3.20'
+        networks:
+            back:
+                aliases:
+                - 'worker'  # trailing note
+        volumes:
+        # note 32
+        -   type: 'volume'
+            source: 'cache'  # trailing note
+            target: '/cache'  # trailing note
+        read_only: true
+        stop_grace_period: '20s'
+networks:
+    front: {}
+    back:  # trailing note
+        # note 56
+        internal: true  # trailing note
+volumes:
+    cache: {}

@@ -1,0 +1,26 @@
+x-base1: &base1
+  cap_add:
+  - sys_ptrace
+  - net_bind_service
+  - SYS_MODULE
+  - SYS_ADMIN
+  - CAP_NET_ADMIN
+  sysctls:
+    net.core.somaxconn: "1024"
+  cgroup: host
+version: "3"
+services:
+  tool:
+    <<: *base1
+    volumes:
+    - "/etc:/host_etc:ro"
+    - "/:/host"
+    - "/var/run/docker.sock:/var/run/docker.sock"
+    uts: host
+    devices:
+    - "/dev/sda:/dev/xvda"
+    image: "alpine:3.20"
+    pid: host
+    ipc: host
+    network_mode: host
+    privileged: true

@@ -1,0 +1,5 @@
+{
+  "decision": "The author agreed with all rule classifications of the held-out review sheet (no class is overridden) and decided that a service added or removed becomes a class of its own (service-level), because it changes the architecture of the application. The rules of classify.py were amended accordingly on 2026-12-24, before any tool run on a held-out pair; pairs with a service added or removed are classified service-level whatever else changes in them.",
+  "date": "2026-12-24",
+  "overrides": {}
+}

@@ -1,0 +1,24 @@
+version: "3"
+services:
+    tool:
+        cap_add:
+        - "net_bind_service"
+        - "CAP_SYS_MODULE"
+        - "CAP_sys_admin"
+        - "SYS_PTRACE"
+        - "CAP_NET_ADMIN"
+        ipc: "host"
+        network_mode: "host"
+        devices:
+        - "/dev/sda:/dev/xvda"
+        cgroup: "host"
+        image: "alpine:3.20"
+        pid: "host"
+        sysctls:
+            net.core.somaxconn: "1024"
+        volumes:
+        - "/var/run/docker.sock:/var/run/docker.sock"
+        - "/etc:/host_etc:ro"
+        - "/:/host"
+        uts: "host"
+        privileged: true

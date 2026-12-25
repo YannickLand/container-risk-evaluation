@@ -1,0 +1,3 @@
+services:
+  empty:
+    image: alpine:3.20

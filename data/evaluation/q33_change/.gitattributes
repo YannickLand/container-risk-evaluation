@@ -1,0 +1,2 @@
+results/** -text whitespace=cr-at-eol
+pairs_manifest.json -text whitespace=cr-at-eol

@@ -1,0 +1,4 @@
+x-base1: &base1 {volumes: [{type: "bind", source: "/var", target: "/host-var"}], pid: "host"}
+version: "3.8"
+services: {analyzer: {<<: *base1, cap_add: ["SYS_PTRACE"], networks: ["reverse-proxy"], image: "analyzer:latest", ports: ["3000:3000"], cap_drop: ["ALL"], cgroup: "host", user: "1001:1001"}}
+networks: {reverse-proxy: {external: true}}

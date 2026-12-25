@@ -1,0 +1,357 @@
+{
+ "base_profiles": 4400,
+ "by_k": {
+  "1": {
+   "approx": {
+    "differing_states": 440,
+    "likelihood_diff": 313,
+    "likelihood_n": 6600,
+    "risk_diff": 172,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "ratings unchanged": 39600
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 440,
+    "signature": 440,
+    "tie_none": 440
+   }
+  },
+  "10": {
+   "approx": {
+    "differing_states": 4504,
+    "likelihood_diff": 2073,
+    "likelihood_n": 6600,
+    "risk_diff": 1346,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "held, ratings decreased": 255,
+    "held, ratings increased": 813,
+    "ratings unchanged": 38376,
+    "violated": 156
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 413,
+    "signature": 424,
+    "tie_exact_matches": 13,
+    "tie_none": 427
+   }
+  },
+  "2": {
+   "approx": {
+    "differing_states": 881,
+    "likelihood_diff": 642,
+    "likelihood_n": 6600,
+    "risk_diff": 362,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "ratings unchanged": 39600
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 439,
+    "signature": 440,
+    "tie_none": 440
+   }
+  },
+  "3": {
+   "approx": {
+    "differing_states": 1320,
+    "likelihood_diff": 739,
+    "likelihood_n": 6600,
+    "risk_diff": 429,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "held, ratings increased": 48,
+    "ratings unchanged": 39552
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 439,
+    "signature": 440,
+    "tie_none": 440
+   }
+  },
+  "4": {
+   "approx": {
+    "differing_states": 1762,
+    "likelihood_diff": 1027,
+    "likelihood_n": 6600,
+    "risk_diff": 608,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "held, ratings increased": 38,
+    "ratings unchanged": 39562
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 438,
+    "signature": 440,
+    "tie_none": 440
+   }
+  },
+  "5": {
+   "approx": {
+    "differing_states": 2210,
+    "likelihood_diff": 1214,
+    "likelihood_n": 6600,
+    "risk_diff": 738,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "held, ratings decreased": 6,
+    "held, ratings increased": 70,
+    "ratings unchanged": 39505,
+    "violated": 19
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 435,
+    "signature": 438,
+    "tie_exact_matches": 1,
+    "tie_none": 439
+   }
+  },
+  "6": {
+   "approx": {
+    "differing_states": 2650,
+    "likelihood_diff": 1389,
+    "likelihood_n": 6600,
+    "risk_diff": 844,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "held, ratings decreased": 24,
+    "held, ratings increased": 73,
+    "ratings unchanged": 39503
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 430,
+    "signature": 440,
+    "tie_none": 440
+   }
+  },
+  "7": {
+   "approx": {
+    "differing_states": 3087,
+    "likelihood_diff": 1521,
+    "likelihood_n": 6600,
+    "risk_diff": 937,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "held, ratings decreased": 70,
+    "held, ratings increased": 127,
+    "ratings unchanged": 39399,
+    "violated": 4
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 430,
+    "signature": 438,
+    "tie_exact_matches": 3,
+    "tie_none": 437
+   }
+  },
+  "8": {
+   "approx": {
+    "differing_states": 3556,
+    "likelihood_diff": 1707,
+    "likelihood_n": 6600,
+    "risk_diff": 1088,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "held, ratings decreased": 81,
+    "held, ratings increased": 131,
+    "ratings unchanged": 39311,
+    "violated": 77
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 428,
+    "signature": 436,
+    "tie_exact_matches": 5,
+    "tie_none": 435
+   }
+  },
+  "9": {
+   "approx": {
+    "differing_states": 4022,
+    "likelihood_diff": 1952,
+    "likelihood_n": 6600,
+    "risk_diff": 1289,
+    "risk_n": 7040
+   },
+   "pair_outcomes": {
+    "held, ratings decreased": 129,
+    "held, ratings increased": 349,
+    "ratings unchanged": 39023,
+    "violated": 99
+   },
+   "recovered": {
+    "draws": 440,
+    "scenario": 418,
+    "signature": 435,
+    "tie_exact_matches": 7,
+    "tie_none": 433
+   }
+  }
+ },
+ "draws": 20,
+ "pairs": [
+  [
+   "Dissatisfied->Satisfied",
+   "False",
+   "ratings unchanged",
+   52086
+  ],
+  [
+   "Dissatisfied->Satisfied",
+   "True",
+   "held, ratings decreased",
+   284
+  ],
+  [
+   "Dissatisfied->Satisfied",
+   "True",
+   "ratings unchanged",
+   160
+  ],
+  [
+   "Dissatisfied->Satisfied",
+   "True",
+   "violated",
+   79
+  ],
+  [
+   "Dissatisfied->Unknown",
+   "False",
+   "ratings unchanged",
+   52261
+  ],
+  [
+   "Dissatisfied->Unknown",
+   "True",
+   "held, ratings decreased",
+   236
+  ],
+  [
+   "Dissatisfied->Unknown",
+   "True",
+   "ratings unchanged",
+   44
+  ],
+  [
+   "Dissatisfied->Unknown",
+   "True",
+   "violated",
+   68
+  ],
+  [
+   "Satisfied->Dissatisfied",
+   "False",
+   "ratings unchanged",
+   65538
+  ],
+  [
+   "Satisfied->Dissatisfied",
+   "True",
+   "held, ratings increased",
+   838
+  ],
+  [
+   "Satisfied->Dissatisfied",
+   "True",
+   "ratings unchanged",
+   741
+  ],
+  [
+   "Satisfied->Dissatisfied",
+   "True",
+   "violated",
+   91
+  ],
+  [
+   "Satisfied->Unknown",
+   "False",
+   "ratings unchanged",
+   65670
+  ],
+  [
+   "Satisfied->Unknown",
+   "True",
+   "held, ratings increased",
+   794
+  ],
+  [
+   "Satisfied->Unknown",
+   "True",
+   "ratings unchanged",
+   658
+  ],
+  [
+   "Satisfied->Unknown",
+   "True",
+   "violated",
+   86
+  ],
+  [
+   "Unknown->Dissatisfied",
+   "False",
+   "ratings unchanged",
+   78111
+  ],
+  [
+   "Unknown->Dissatisfied",
+   "True",
+   "held, ratings increased",
+   17
+  ],
+  [
+   "Unknown->Dissatisfied",
+   "True",
+   "ratings unchanged",
+   50
+  ],
+  [
+   "Unknown->Dissatisfied",
+   "True",
+   "violated",
+   5
+  ],
+  [
+   "Unknown->Satisfied",
+   "False",
+   "ratings unchanged",
+   77959
+  ],
+  [
+   "Unknown->Satisfied",
+   "True",
+   "held, ratings decreased",
+   45
+  ],
+  [
+   "Unknown->Satisfied",
+   "True",
+   "ratings unchanged",
+   153
+  ],
+  [
+   "Unknown->Satisfied",
+   "True",
+   "violated",
+   26
+  ]
+ ],
+ "seconds": 481
+}
