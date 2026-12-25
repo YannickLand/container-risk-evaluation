@@ -45,4 +45,4 @@ Result files marked `development` or `pilot` come from the set that was used to 
 
 The material authored here is released under the MIT licence (`LICENSE`).
 The Compose reference pages in `data/evaluation/trait_oracle/reference_docs/` are copies of documentation of Docker, Inc. under the Apache License 2.0, and `data/evaluation/q11_relations/sources/` contains one public Compose file under the Apache License 2.0; see `NOTICE.md` and `LICENSES/`.
-See `CITATION.cff`; cite the archived release together with the thesis.
+See `CITATION.cff`; cite the archived release (version 0.1.0, DOI [10.5281/zenodo.25625685](https://doi.org/10.5281/zenodo.25625685)) together with the thesis.
